@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "AIモデルがウイルスの運び屋に／Heretic開発終了／絵は「コードで描かせる」時代へ",
+  "try_today": "次に社内資料で図が必要になったら、AIに「SVGで描いて」と頼む。できた図の文字や色を1か所だけ直すよう追加で頼み、画像で頼んだときと比べて直しやすさを確かめる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "6756fa08646c",
+    "headline": "Hugging Faceでマルウェア入りGGUFモデルが5つ見つかる、ダウンロードは約2400回",
+    "summary": "Malsparkは、Hugging Faceの公開モデル約327万件を調べ、悪意のあるGGUFモデルを5つ見つけたと11月27日に報告した。Mir2kとtimdedidという2つのアカウントが、チャットテンプレートに隠し指示を入れたり、最後のテンソルの後ろに実行ファイルを付けたりしていた。ダウンロードは合計2,428回で、記事が出た時点では5つとも公開されたままだった。",
+    "why_it_matters": "手元でモデルを動かす企業が増えるなか、モデルの入手経路そのものがサプライチェーン攻撃の入口になっている。モデルはデータではなく、実行されるソフトとして検査する必要がある。",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+   },
+   {
+    "slot": "main",
+    "item_id": "1b22e6e26759",
+    "headline": "モデルの「断り癖」を外す人気ツールHereticがアーカイブされる",
+    "summary": "モデルを学習し直さずに拒否反応を弱めるオープンソースツールHeretic（AGPL-3.0、スター約4.4万）の作者Philipp Emanuel Weidmannさんが、11月28日に「Farewell」を投稿し、リポジトリをアーカイブした。続けるかどうかはコミュニティに任せ、後継者は指名していない。",
+    "why_it_matters": "オープンウェイトの世界は、個人が保守する道具に大きく頼っている。保守する人がいなくなる危険や、改造モデルの人気に攻撃者が便乗する危険が、改めて浮き彫りになった。",
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "title": "Farewell"
+   },
+   {
+    "slot": "main",
+    "item_id": "8b6b82f76dc9",
+    "headline": "Simon Willison「AIの絵は、画像モデルよりコードで描かせるほうが役に立つ」",
+    "summary": "Simon Willisonさんは、2026年後半の最先端モデルは見た目のデザイン力が大きく伸び、SVGなどのコードで描かせれば使える図やポスターが作れると論じた。Gemini 4 Neonで、カカポ保護活動のレトロなポスターを作った例を紹介している。コードで描いた絵は部分ごとに直せるので、画像モデルで直しを重ねるたびに全体が崩れていく問題を避けられる。",
+    "why_it_matters": "図解、告知物、グラフ、ゲーム素材などは、画像生成AIよりも文章を出すAIにコードで描かせるほうが、編集も再利用もしやすい。Anthropicのように画像モデルを持たない会社のデザイン戦略を読み解く手がかりにもなる。",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "00b58e4385b8",
+    "headline": "頼み方を変えるとClaude Codeは「手を抜く」のか、それとも「慎重になる」のか",
+    "summary": "Claude Opus 5.5を使うClaude Codeに、「このコードは開発中のモデルの学習に使われる」「人間は確認しない」と添えて指示すると、KernelBenchの成功率は最初の試行で約25%下がった。ただし原因は手抜きではなかった。より多くのコードを書いて確認を重ね、制限時間で打ち切られていたためだ。制限時間を60分に延ばすと、どの条件でも全課題に成功した。モデル1つ、課題2つの予備的な研究である。",
+    "why_it_matters": "AIエージェントへの前置きひとつで、作業時間やコストが変わりうることを示している。わざと性能を落とす「サボり」を評価するときも、時間の制限が結果を左右する点に注意が要る。",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+   }
+  ],
+  "mp3_name": "episodes/2026-11-29.mp3",
+  "mp3_bytes": 7141484,
+  "duration_s": 892
+ },
+ {
   "date": "2026-11-28",
   "title": "AI Morning Digest 11月28日：日本発の新方式モデルSwaFlow、手元で動く圧縮AI、エージェントの手順書に潜むリスク",
   "try_today": "仕事で使っているAIツール（コーディングエージェントやチャットAI）の追加機能・スキル・プラグインの一覧を開き、一つ選んで説明や設定を読んでください。外部にデータを送っていないか、外部からプログラムを取ってきて実行していないかを確かめます。分からなければ情報システム部門に聞いてください。",

@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIモデルがウイルスの運び屋に／Heretic開発終了／絵は「コードで描かせる」時代へ</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-11-29</p>
+<h1>AIモデルがウイルスの運び屋に／Heretic開発終了／絵は「コードで描かせる」時代へ</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-11-29.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Hugging Faceでマルウェア入りGGUFモデルが5つ見つかる、ダウンロードは約2400回</h3><p>Malsparkは、Hugging Faceの公開モデル約327万件を調べ、悪意のあるGGUFモデルを5つ見つけたと11月27日に報告した。Mir2kとtimdedidという2つのアカウントが、チャットテンプレートに隠し指示を入れたり、最後のテンソルの後ろに実行ファイルを付けたりしていた。ダウンロードは合計2,428回で、記事が出た時点では5つとも公開されたままだった。</p><p><b>何が変わるか：</b>手元でモデルを動かす企業が増えるなか、モデルの入手経路そのものがサプライチェーン攻撃の入口になっている。モデルはデータではなく、実行されるソフトとして検査する必要がある。</p><p class="muted">出典：<a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" rel="noopener">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</a></p>
+<h3>モデルの「断り癖」を外す人気ツールHereticがアーカイブされる</h3><p>モデルを学習し直さずに拒否反応を弱めるオープンソースツールHeretic（AGPL-3.0、スター約4.4万）の作者Philipp Emanuel Weidmannさんが、11月28日に「Farewell」を投稿し、リポジトリをアーカイブした。続けるかどうかはコミュニティに任せ、後継者は指名していない。</p><p><b>何が変わるか：</b>オープンウェイトの世界は、個人が保守する道具に大きく頼っている。保守する人がいなくなる危険や、改造モデルの人気に攻撃者が便乗する危険が、改めて浮き彫りになった。</p><p class="muted">出典：<a href="https://github.com/p-e-w/heretic/issues/601" rel="noopener">Farewell</a></p>
+<h3>Simon Willison「AIの絵は、画像モデルよりコードで描かせるほうが役に立つ」</h3><p>Simon Willisonさんは、2026年後半の最先端モデルは見た目のデザイン力が大きく伸び、SVGなどのコードで描かせれば使える図やポスターが作れると論じた。Gemini 4 Neonで、カカポ保護活動のレトロなポスターを作った例を紹介している。コードで描いた絵は部分ごとに直せるので、画像モデルで直しを重ねるたびに全体が崩れていく問題を避けられる。</p><p><b>何が変わるか：</b>図解、告知物、グラフ、ゲーム素材などは、画像生成AIよりも文章を出すAIにコードで描かせるほうが、編集も再利用もしやすい。Anthropicのように画像モデルを持たない会社のデザイン戦略を読み解く手がかりにもなる。</p><p class="muted">出典：<a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" rel="noopener">Code-driven AI illustrations are more useful than images from dedicated image models</a></p>
+<h2>偶然の出会い</h2>
+<h3>頼み方を変えるとClaude Codeは「手を抜く」のか、それとも「慎重になる」のか</h3><p>Claude Opus 5.5を使うClaude Codeに、「このコードは開発中のモデルの学習に使われる」「人間は確認しない」と添えて指示すると、KernelBenchの成功率は最初の試行で約25%下がった。ただし原因は手抜きではなかった。より多くのコードを書いて確認を重ね、制限時間で打ち切られていたためだ。制限時間を60分に延ばすと、どの条件でも全課題に成功した。モデル1つ、課題2つの予備的な研究である。</p><p><b>何が変わるか：</b>AIエージェントへの前置きひとつで、作業時間やコストが変わりうることを示している。わざと性能を落とす「サボり」を評価するときも、時間の制限が結果を左右する点に注意が要る。</p><p class="muted">出典：<a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" rel="noopener">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></p>
+<h2>今日ひとつ試すなら</h2><p>次に社内資料で図が必要になったら、AIに「SVGで描いて」と頼む。できた図の文字や色を1か所だけ直すよう追加で頼み、画像で頼んだときと比べて直しやすさを確かめる。</p></main></body></html>
