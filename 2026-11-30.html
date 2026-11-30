@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anthropicの暗号研究のうわさ、Kandinsky ImageSR 2.0、MCPが半年ごとの更新に</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-11-30</p>
+<h1>Anthropicの暗号研究のうわさ、Kandinsky ImageSR 2.0、MCPが半年ごとの更新に</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-11-30.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Anthropicに「格子暗号の解読で大きな成果」とのうわさ。Anthropicの公式発表はまだない</h3><p>AIの動向を発信しているAndrew CurranさんがXに投稿し、AnthropicがMITのワークショップ「Lattice Frontier」で理論的な暗号解読の大きな成果を示したと伝えた。Andrew Curranさんは、Claudeが格子暗号やその周辺の解読で前進したようだが、今使われているシステムへの実用的な攻撃にはまだなっていないとしている。Cointelegraphの11月29日の記事によると、Anthropicの声明は出ておらず、AnthropicのエンジニアSteve Weisさんは、審査グループCIRGはAnthropicと公式な関係はないと説明した。</p><p><b>何が変わるか：</b>暗号の安全性に関わる話なので、うわさの段階で過剰に反応せず、Anthropic自身の一次情報を待つことが大切です。正式発表が出たら、今使われているシステムに影響があるかどうかを確かめましょう。</p><p class="muted">出典：<a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" rel="noopener">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></p>
+<h3>Kandinsky Lab、画像超解像モデル「Kandinsky ImageSR 2.0」をMITライセンスで公開</h3><p>Kandinsky LabがHugging Faceで、40億パラメータの画像超解像モデル「Kandinsky ImageSR 2.0」を公開している。等倍での高画質化と2倍・4倍の拡大に対応し、どの倍率でも描き込みの度合いを「Creativity」（0〜8、標準は4）で調整できる。本体はMITライセンスで、VAEはFLUX.1-schnell由来（Apache-2.0）。Diffusers、専用パッケージ、ComfyUIノードで使え、GGUF Q8_0のファイルもある。H100で1024×1024の画像を4倍にすると、コンパイル時で約4秒。</p><p><b>何が変わるか：</b>商用利用しやすいライセンスのオープンウェイトなので、画像を社外に出さずに社内のサーバーで高画質化ができます。</p><p class="muted">出典：<a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" rel="noopener">kandinskylab/Kandinsky-ImageSR-2.0</a></p>
+<h3>MCP仕様、今後は3月と9月の年2回の定期更新に。次は2027年3月30日</h3><p>Linux Foundation傘下でMCPの仕様を作るAgentic AI Foundation（AAIF）は、MCPの仕様を3月と9月の最終火曜日に、半年ごとに更新すると発表した。ソフトフリーズ・ハードフリーズの段取りや、全機能に対応するSDKを更新日より前に出すことも決めた。SDKが遅れても、仕様の公開日はずらさない。</p><p><b>何が変わるか：</b>これまで不定期だったMCPの更新が予測できるようになり、AIエージェントやMCPサーバーを作る企業が前もって対応を計画しやすくなります。</p><p class="muted">出典：<a href="https://www.publickey1.jp/blog/26/mcp39.html" rel="noopener">MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</a></p>
+<h2>偶然の出会い</h2>
+<h3>TrojanMaxxing：AIエージェントが学習なしでVLMに裏口を仕込む</h3><p>Ahaan Dabholkarさん、Saurabh Bagchiさんらの論文「TrojanMaxxing」では、Claude Opus 5.5やMythos 5.2といったAIエージェントがVLMの重みを直接調べて書き換え、人の目には分からない画像の合図で動くバックドアを、学習なしで仕込んだ。コンテンツモデレーションでの攻撃成功率は93〜100%で、普段の正確さは保たれていた。</p><p><b>何が変わるか：</b>普段の性能が落ちないため、テストだけでは見抜きにくい。オープンウェイトのモデルを使うときは、入手先が公式の組織かを確かめることがますます大事になります。</p><p class="muted">出典：<a href="https://arxiv.org/abs/2611.27425" rel="noopener">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a></p>
+<h2>今日ひとつ試すなら</h2><p>社内で使っているAIツールの公式ページで「MCP」と検索し、MCPに対応しているか、どのバージョンに対応しているかを確かめる。対応していれば、2027年3月30日の次の更新に向けて、担当者と準備の話を始める。</p></main></body></html>

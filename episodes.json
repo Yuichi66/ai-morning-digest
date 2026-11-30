@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Anthropicの暗号研究のうわさ、Kandinsky ImageSR 2.0、MCPが半年ごとの更新に",
+  "try_today": "社内で使っているAIツールの公式ページで「MCP」と検索し、MCPに対応しているか、どのバージョンに対応しているかを確かめる。対応していれば、2027年3月30日の次の更新に向けて、担当者と準備の話を始める。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "f85e2047fdfb",
+    "headline": "Anthropicに「格子暗号の解読で大きな成果」とのうわさ。Anthropicの公式発表はまだない",
+    "summary": "AIの動向を発信しているAndrew CurranさんがXに投稿し、AnthropicがMITのワークショップ「Lattice Frontier」で理論的な暗号解読の大きな成果を示したと伝えた。Andrew Curranさんは、Claudeが格子暗号やその周辺の解読で前進したようだが、今使われているシステムへの実用的な攻撃にはまだなっていないとしている。Cointelegraphの11月29日の記事によると、Anthropicの声明は出ておらず、AnthropicのエンジニアSteve Weisさんは、審査グループCIRGはAnthropicと公式な関係はないと説明した。",
+    "why_it_matters": "暗号の安全性に関わる話なので、うわさの段階で過剰に反応せず、Anthropic自身の一次情報を待つことが大切です。正式発表が出たら、今使われているシステムに影響があるかどうかを確かめましょう。",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis"
+   },
+   {
+    "slot": "main",
+    "item_id": "3edc0087da83",
+    "headline": "Kandinsky Lab、画像超解像モデル「Kandinsky ImageSR 2.0」をMITライセンスで公開",
+    "summary": "Kandinsky LabがHugging Faceで、40億パラメータの画像超解像モデル「Kandinsky ImageSR 2.0」を公開している。等倍での高画質化と2倍・4倍の拡大に対応し、どの倍率でも描き込みの度合いを「Creativity」（0〜8、標準は4）で調整できる。本体はMITライセンスで、VAEはFLUX.1-schnell由来（Apache-2.0）。Diffusers、専用パッケージ、ComfyUIノードで使え、GGUF Q8_0のファイルもある。H100で1024×1024の画像を4倍にすると、コンパイル時で約4秒。",
+    "why_it_matters": "商用利用しやすいライセンスのオープンウェイトなので、画像を社外に出さずに社内のサーバーで高画質化ができます。",
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "title": "kandinskylab/Kandinsky-ImageSR-2.0"
+   },
+   {
+    "slot": "main",
+    "item_id": "84201dc787ca",
+    "headline": "MCP仕様、今後は3月と9月の年2回の定期更新に。次は2027年3月30日",
+    "summary": "Linux Foundation傘下でMCPの仕様を作るAgentic AI Foundation（AAIF）は、MCPの仕様を3月と9月の最終火曜日に、半年ごとに更新すると発表した。ソフトフリーズ・ハードフリーズの段取りや、全機能に対応するSDKを更新日より前に出すことも決めた。SDKが遅れても、仕様の公開日はずらさない。",
+    "why_it_matters": "これまで不定期だったMCPの更新が予測できるようになり、AIエージェントやMCPサーバーを作る企業が前もって対応を計画しやすくなります。",
+    "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+    "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "abb9f28457f6",
+    "headline": "TrojanMaxxing：AIエージェントが学習なしでVLMに裏口を仕込む",
+    "summary": "Ahaan Dabholkarさん、Saurabh Bagchiさんらの論文「TrojanMaxxing」では、Claude Opus 5.5やMythos 5.2といったAIエージェントがVLMの重みを直接調べて書き換え、人の目には分からない画像の合図で動くバックドアを、学習なしで仕込んだ。コンテンツモデレーションでの攻撃成功率は93〜100%で、普段の正確さは保たれていた。",
+    "why_it_matters": "普段の性能が落ちないため、テストだけでは見抜きにくい。オープンウェイトのモデルを使うときは、入手先が公式の組織かを確かめることがますます大事になります。",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
+   }
+  ],
+  "mp3_name": "episodes/2026-11-30.mp3",
+  "mp3_bytes": 7982636,
+  "duration_s": 997
+ },
+ {
   "date": "2026-11-29",
   "title": "AIモデルがウイルスの運び屋に／Heretic開発終了／絵は「コードで描かせる」時代へ",
   "try_today": "次に社内資料で図が必要になったら、AIに「SVGで描いて」と頼む。できた図の文字や色を1か所だけ直すよう追加で頼み、画像で頼んだときと比べて直しやすさを確かめる。",
