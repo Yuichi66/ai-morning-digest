@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIが見つけた暗号の弱点と、手元で動く小さなAI ― 12月1日のAI Morning Digest</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-01</p>
+<h1>AIが見つけた暗号の弱点と、手元で動く小さなAI ― 12月1日のAI Morning Digest</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-01.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Google、検索履歴を残したままAI学習だけをオプトアウトできる設定を開始</h3><p>Googleは11月30日、Google検索・マップ・ショッピングの行動をまとめた「Search Services History」をオンにしたまま、今後の行動を生成AIモデルの学習に使わせない設定を発表した。設定は myactivity.google.com の履歴ページから行い、今後数か月かけて世界で順次展開される。初期値がオンかオフかは発表に書かれていない。</p><p><b>何が変わるか：</b>これまでセットになりがちだった「履歴による便利さ」と「AI学習へのデータ提供」を切り分けた。個人のデータ管理だけでなく、企業のガイドラインや自社サービスの設計でも参考になる。</p><p class="muted">出典：<a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" rel="noopener">We&#x27;re rolling out a new model training control for Search Services History.</a></p>
+<h3>Ai2、学習データまで丸ごと公開した小型ハイブリッドモデル「Olmicro」を公開</h3><p>Ai2は275Mから2.7Bまで5つのベースモデル「Olmicro」を公開した。層の約8割をGated DeltaNet、約2割をフルアテンションにしたハイブリッド構成で、最大64Kトークンを扱える。長い文脈で必要なメモリは、すべてアテンションの場合のおよそ5分の1と見積もられている。重みはApache 2.0ライセンスでHugging Faceにあり、学習データ・コード・1,707個の中間チェックポイントも公開された。</p><p><b>何が変わるか：</b>ノートPCや手頃なGPUでも長い文書を扱える小型モデルで、作り方まで追える。社外に出せないデータを手元で処理したり、自社向けに調整したりする土台になる。</p><p class="muted">出典：<a href="https://huggingface.co/blog/allenai/olmicro" rel="noopener">Introducing Olmicro: Small, efficient hybrid models built in the open</a></p>
+<h3>Anthropicの社内Claudeが格子暗号への新しい量子攻撃を発見、専門家グループCIRGは「実用上の脅威ではない」と評価</h3><p>Anthropicは格子暗号に関する4本の論文と、それをLean 4で形式化した証明を公開した。結果は社内の研究用Claudeが見つけたもので、特定の構造をもつModule-LWEなどに対する準多項式時間の量子アルゴリズムが含まれる。CIRGは11月30日の初期評価で、この攻撃は従来よりはるかに多くの計算と大規模な量子計算機を必要とし、ML-KEMやML-DSAの現在の設定を脅かすものではないとした。そのうえで、耐量子暗号への移行を続け、ハイブリッド方式と暗号を後から取り替えられる設計（クリプトアジリティ）を採るよう提言した。</p><p><b>何が変わるか：</b>AIが、専門家の検証に耐える最先端の数学的発見を、機械で検証できる証明つきで出し始めた。企業にとっての教訓は、耐量子暗号への移行を止めずに、暗号を取り替えられる設計にしておくこと。</p><p class="muted">出典：<a href="https://cirg.org/statements/1/?dedupe" rel="noopener">Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography (CIRG)</a></p>
+<h2>偶然の出会い</h2>
+<h3>GitHub Actionsの秘密情報を盗む「wfx-loot」攻撃、StepSecurityが続報</h3><p>11月10日に始まったwfx-lootは、乗っ取った正規アカウントのトークンを使い、GitHub Actionsのワークフローに盗み用のスクリプトを仕込む。クラウドやAIプロバイダーの認証情報を盗み、実行ログを消し、クラウドに裏口を残す。約4,800アカウントが侵害され、少なくとも1,806リポジトリで実際にペイロードが動いたと報告されており、攻撃が終わったかどうかは確認されていない。</p><p><b>何が変わるか：</b>開発の自動化が進むほど、CIに預ける鍵が増え、狙われる範囲も広がる。シークレットの全面的な交換と、クラウド設定の点検が急いで必要になる。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026" rel="noopener">wfx-loot Campaign Update: 30 November 2026</a></p>
+<h2>今日ひとつ試すなら</h2><p>myactivity.google.com で Google の検索履歴（Search Services History）の設定ページを開き、AI学習をオフにする項目がもう出ているか確かめる。出ていれば、履歴はオンのまま学習だけオフにするかを決める。</p></main></body></html>

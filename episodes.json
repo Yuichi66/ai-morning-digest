@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "AIが見つけた暗号の弱点と、手元で動く小さなAI ― 12月1日のAI Morning Digest",
+  "try_today": "myactivity.google.com で Google の検索履歴（Search Services History）の設定ページを開き、AI学習をオフにする項目がもう出ているか確かめる。出ていれば、履歴はオンのまま学習だけオフにするかを決める。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "35b69391322d",
+    "headline": "Google、検索履歴を残したままAI学習だけをオプトアウトできる設定を開始",
+    "summary": "Googleは11月30日、Google検索・マップ・ショッピングの行動をまとめた「Search Services History」をオンにしたまま、今後の行動を生成AIモデルの学習に使わせない設定を発表した。設定は myactivity.google.com の履歴ページから行い、今後数か月かけて世界で順次展開される。初期値がオンかオフかは発表に書かれていない。",
+    "why_it_matters": "これまでセットになりがちだった「履歴による便利さ」と「AI学習へのデータ提供」を切り分けた。個人のデータ管理だけでなく、企業のガイドラインや自社サービスの設計でも参考になる。",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "We're rolling out a new model training control for Search Services History."
+   },
+   {
+    "slot": "main",
+    "item_id": "4dbb5820bd85",
+    "headline": "Ai2、学習データまで丸ごと公開した小型ハイブリッドモデル「Olmicro」を公開",
+    "summary": "Ai2は275Mから2.7Bまで5つのベースモデル「Olmicro」を公開した。層の約8割をGated DeltaNet、約2割をフルアテンションにしたハイブリッド構成で、最大64Kトークンを扱える。長い文脈で必要なメモリは、すべてアテンションの場合のおよそ5分の1と見積もられている。重みはApache 2.0ライセンスでHugging Faceにあり、学習データ・コード・1,707個の中間チェックポイントも公開された。",
+    "why_it_matters": "ノートPCや手頃なGPUでも長い文書を扱える小型モデルで、作り方まで追える。社外に出せないデータを手元で処理したり、自社向けに調整したりする土台になる。",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
+   },
+   {
+    "slot": "main",
+    "item_id": "cca000f6b00f",
+    "headline": "Anthropicの社内Claudeが格子暗号への新しい量子攻撃を発見、専門家グループCIRGは「実用上の脅威ではない」と評価",
+    "summary": "Anthropicは格子暗号に関する4本の論文と、それをLean 4で形式化した証明を公開した。結果は社内の研究用Claudeが見つけたもので、特定の構造をもつModule-LWEなどに対する準多項式時間の量子アルゴリズムが含まれる。CIRGは11月30日の初期評価で、この攻撃は従来よりはるかに多くの計算と大規模な量子計算機を必要とし、ML-KEMやML-DSAの現在の設定を脅かすものではないとした。そのうえで、耐量子暗号への移行を続け、ハイブリッド方式と暗号を後から取り替えられる設計（クリプトアジリティ）を採るよう提言した。",
+    "why_it_matters": "AIが、専門家の検証に耐える最先端の数学的発見を、機械で検証できる証明つきで出し始めた。企業にとっての教訓は、耐量子暗号への移行を止めずに、暗号を取り替えられる設計にしておくこと。",
+    "url": "https://cirg.org/statements/1/?dedupe",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "5efb1f92c19d",
+    "headline": "GitHub Actionsの秘密情報を盗む「wfx-loot」攻撃、StepSecurityが続報",
+    "summary": "11月10日に始まったwfx-lootは、乗っ取った正規アカウントのトークンを使い、GitHub Actionsのワークフローに盗み用のスクリプトを仕込む。クラウドやAIプロバイダーの認証情報を盗み、実行ログを消し、クラウドに裏口を残す。約4,800アカウントが侵害され、少なくとも1,806リポジトリで実際にペイロードが動いたと報告されており、攻撃が終わったかどうかは確認されていない。",
+    "why_it_matters": "開発の自動化が進むほど、CIに預ける鍵が増え、狙われる範囲も広がる。シークレットの全面的な交換と、クラウド設定の点検が急いで必要になる。",
+    "url": "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026",
+    "title": "wfx-loot Campaign Update: 30 November 2026"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-01.mp3",
+  "mp3_bytes": 8629100,
+  "duration_s": 1078
+ },
+ {
   "date": "2026-11-30",
   "title": "Anthropicの暗号研究のうわさ、Kandinsky ImageSR 2.0、MCPが半年ごとの更新に",
   "try_today": "社内で使っているAIツールの公式ページで「MCP」と検索し、MCPに対応しているか、どのバージョンに対応しているかを確かめる。対応していれば、2027年3月30日の次の更新に向けて、担当者と準備の話を始める。",
