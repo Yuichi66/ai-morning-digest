@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OpenAIとAWSがサイバー防御で手を組む／Amazonのオープンウェイト「Amazon Ergo」／格子暗号は破られていない</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-02</p>
+<h1>OpenAIとAWSがサイバー防御で手を組む／Amazonのオープンウェイト「Amazon Ergo」／格子暗号は破られていない</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-02.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>OpenAIとAWSが提携拡大、サイバー防御向けモデルをAmazon Bedrockで提供</h3><p>OpenAIとAWSはAWS re:Inventで提携の拡大を発表しました。GPT-6 CyberなどOpenAIのサイバー向けモデルが、Daybreak RedとDaybreak Blueという枠でAmazon Bedrockに並びます。AWS Continuumが見つけた脆弱性をCodexに渡して修正を詰める連携と、最大2500万ドル分のAWSクレジットも打ち出しました。</p><p><b>何が変わるか：</b>AWSを使う企業が、OpenAIのモデルで脆弱性の発見から修正までを同じ場所で回せるようになります。セキュリティ部門がAIを本番の業務に組み込みやすくなります。</p><p class="muted">出典：<a href="https://openai.com/index/openai-aws-reinvent-2026" rel="noopener">OpenAI and AWS expand partnership at re:Invent</a></p>
+<h3>Amazon、オープンウェイトの推論モデル「Amazon Ergo」を公開</h3><p>Amazon Frontier Model Researchが、ソフトウェア開発とAIエージェント向けのオープンウェイトモデルAmazon Ergoを公開しました。全体で1.1兆パラメーター、一度に動かすのは550億のMixture of Expertsで、100万トークンまで読めます。Hugging FaceではAmazon-FMRの組織から、商用利用や改変を認める独自のAmazon Ergo Open-Weights Licenseで配布されています。</p><p><b>何が変わるか：</b>クラウド大手のAmazonが、自前の重みでオープンウェイトの競争に加わりました。データを外に出せない企業にとって、Amazon Bedrockで借りるか自社で動かすかを選べる新しい候補になります。</p><p class="muted">出典：<a href="https://www.aboutamazon.com/amazon-ergo" rel="noopener">Amazon Ergo: A fast, cost-effective open-weights model</a></p>
+<h3>Trail of Bits「Anthropicの格子暗号研究に実用的な攻撃はない」</h3><p>Anthropicが発表した、格子問題を解く量子アルゴリズムについて、Trail of BitsがFAQで解説しました。成果は途方もなく大きなサイズで効く理論の話で、ML-KEMやML-DSAへの実用的な攻撃は存在しないとしています。今動くシステムはすぐの対応は不要で、NISTの案内を見守り、暗号アジリティの準備を進めるようすすめています。</p><p><b>何が変わるか：</b>『量子で暗号が破られた』という見出しに慌てず、必要な準備を見極める材料になります。暗号の一覧づくりや入れ替えやすい設計は、今から始められる対策です。</p><p class="muted">出典：<a href="https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/" rel="noopener">Answering your questions about Anthropic&#x27;s lattice cryptography results</a></p>
+<h2>偶然の出会い</h2>
+<h3>Snyk「Evo Dependency Firewall」、悪意あるパッケージをインストール時に遮断</h3><p>Snykは、悪意あるオープンソースのパッケージを、開発者の手元やCI/CD、AIエージェントの作業場に届く前に止めるEvo Dependency Firewallを発表しました。npm、PyPI、Go、NuGetに対応し、新しいリリースを一定期間待たせる設定もできます。オープンプレビューは12月7日、Black Hat Europeで始まります。</p><p><b>何が変わるか：</b>コーディングエージェントが自分で部品を入れる時代に、人の目を通らないパッケージを入口で止める考え方は、ソフトウェアのサプライチェーン対策の要になります。</p><p class="muted">出典：<a href="https://snyk.io/blog/evo-dependency-firewall-open-preview/" rel="noopener">Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview</a></p>
+<h2>今日ひとつ試すなら</h2><p>Hugging FaceでAmazon Ergoのモデルページ（huggingface.co/Amazon-FMR/Ergo）を開き、ライセンスの条件と、Amazon Ergoが苦手なこと（画像を読めない、常に考えてから答える）の欄を5分で読んで、自社で使えそうかをメモする。</p></main></body></html>

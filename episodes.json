@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "OpenAIとAWSがサイバー防御で手を組む／Amazonのオープンウェイト「Amazon Ergo」／格子暗号は破られていない",
+  "try_today": "Hugging FaceでAmazon Ergoのモデルページ（huggingface.co/Amazon-FMR/Ergo）を開き、ライセンスの条件と、Amazon Ergoが苦手なこと（画像を読めない、常に考えてから答える）の欄を5分で読んで、自社で使えそうかをメモする。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "574d73863e27",
+    "headline": "OpenAIとAWSが提携拡大、サイバー防御向けモデルをAmazon Bedrockで提供",
+    "summary": "OpenAIとAWSはAWS re:Inventで提携の拡大を発表しました。GPT-6 CyberなどOpenAIのサイバー向けモデルが、Daybreak RedとDaybreak Blueという枠でAmazon Bedrockに並びます。AWS Continuumが見つけた脆弱性をCodexに渡して修正を詰める連携と、最大2500万ドル分のAWSクレジットも打ち出しました。",
+    "why_it_matters": "AWSを使う企業が、OpenAIのモデルで脆弱性の発見から修正までを同じ場所で回せるようになります。セキュリティ部門がAIを本番の業務に組み込みやすくなります。",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "title": "OpenAI and AWS expand partnership at re:Invent"
+   },
+   {
+    "slot": "main",
+    "item_id": "982c31265ae3",
+    "headline": "Amazon、オープンウェイトの推論モデル「Amazon Ergo」を公開",
+    "summary": "Amazon Frontier Model Researchが、ソフトウェア開発とAIエージェント向けのオープンウェイトモデルAmazon Ergoを公開しました。全体で1.1兆パラメーター、一度に動かすのは550億のMixture of Expertsで、100万トークンまで読めます。Hugging FaceではAmazon-FMRの組織から、商用利用や改変を認める独自のAmazon Ergo Open-Weights Licenseで配布されています。",
+    "why_it_matters": "クラウド大手のAmazonが、自前の重みでオープンウェイトの競争に加わりました。データを外に出せない企業にとって、Amazon Bedrockで借りるか自社で動かすかを選べる新しい候補になります。",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model"
+   },
+   {
+    "slot": "main",
+    "item_id": "06e17e27ea53",
+    "headline": "Trail of Bits「Anthropicの格子暗号研究に実用的な攻撃はない」",
+    "summary": "Anthropicが発表した、格子問題を解く量子アルゴリズムについて、Trail of BitsがFAQで解説しました。成果は途方もなく大きなサイズで効く理論の話で、ML-KEMやML-DSAへの実用的な攻撃は存在しないとしています。今動くシステムはすぐの対応は不要で、NISTの案内を見守り、暗号アジリティの準備を進めるようすすめています。",
+    "why_it_matters": "『量子で暗号が破られた』という見出しに慌てず、必要な準備を見極める材料になります。暗号の一覧づくりや入れ替えやすい設計は、今から始められる対策です。",
+    "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+    "title": "Answering your questions about Anthropic's lattice cryptography results"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "6e8b6b6fbbdb",
+    "headline": "Snyk「Evo Dependency Firewall」、悪意あるパッケージをインストール時に遮断",
+    "summary": "Snykは、悪意あるオープンソースのパッケージを、開発者の手元やCI/CD、AIエージェントの作業場に届く前に止めるEvo Dependency Firewallを発表しました。npm、PyPI、Go、NuGetに対応し、新しいリリースを一定期間待たせる設定もできます。オープンプレビューは12月7日、Black Hat Europeで始まります。",
+    "why_it_matters": "コーディングエージェントが自分で部品を入れる時代に、人の目を通らないパッケージを入口で止める考え方は、ソフトウェアのサプライチェーン対策の要になります。",
+    "url": "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
+    "title": "Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-02.mp3",
+  "mp3_bytes": 7580012,
+  "duration_s": 947
+ },
+ {
   "date": "2026-12-01",
   "title": "AIが見つけた暗号の弱点と、手元で動く小さなAI ― 12月1日のAI Morning Digest",
   "try_today": "myactivity.google.com で Google の検索履歴（Search Services History）の設定ページを開き、AI学習をオフにする項目がもう出ているか確かめる。出ていれば、履歴はオンのまま学習だけオフにするかを決める。",
