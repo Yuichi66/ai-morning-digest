@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "先回りするAI秘書、自社で動かせるWebエージェント、偽スキルの罠",
+  "try_today": "今使っているAIツール（ChatGPTやコーディングエージェントなど）の拡張機能・プラグイン・スキルの一覧を開き、それぞれの公開元アカウントを確認して、出どころが分からないものは外す。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "472e764eb88a",
+    "headline": "OpenAIの「dots」がChatGPT Plusでも世界展開、リバネスでは44のdotsが稼働",
+    "summary": "OpenAIは、頼まれる前に気づいて動く個人アシスタント「dots」をChatGPT Plusなどで世界中に広げた。メールやカレンダー、Slackなどとつながり、重要な操作の前には必ず承認を求める。日本のリバネスではCIOのdotが講演前日に古いスライドを自主的に指摘し、社内のIT申請対応もSlackのスレッドで完結させている。",
+    "why_it_matters": "AIの使い方が「毎回指示する」から「持ち場を任せて判断だけする」へ移りつつある。どのアプリをつなぐかという社内ルールづくりが急務になる。",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "title": "Bringing dots to more people in ChatGPT"
+   },
+   {
+    "slot": "main",
+    "item_id": "622a06fa28d8",
+    "headline": "Ai2、強化学習で鍛えたオープンウェイトWebエージェント「MolmoWeb 2」を公開",
+    "summary": "Ai2はQwen3.5を土台に、画面を見てクリックや入力をするWebエージェント「MolmoWeb 2」を4Bから27Bの3サイズで公開した。実際のWebサイト上での強化学習で成功率を伸ばし、危険な依頼を断る力も維持した。重みはApache 2.0で、学習データ約3万4千件の操作記録や学習コード、評価ツールも公開されている。",
+    "why_it_matters": "画面情報を社外に出さずに、自社サーバーでブラウザ操作の自動化を試せる選択肢が強化された。APIのない古い社内システムの自動化にも道が開く。",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+   },
+   {
+    "slot": "main",
+    "item_id": "7d8255237e03",
+    "headline": "偽のAIエージェント用スキル「TrojanPony」、約500のフォークがGitHubに残存",
+    "summary": "StepSecurityによると、人気のコーディングエージェント用スキルの改良版を装ったWindows向けトロイの木馬が、元アカウント削除後もおよそ500のフォークとして残っている。フォークの持ち主の多くは短時間で一括登録されたアカウントで、スキル一覧サイトでは安全チェックを通過したものもあった。",
+    "why_it_matters": "スキルはAIエージェントに大きな権限を渡す入り口であり、開発者の端末から会社全体に被害が広がりうる。入手元の作者確認と、実行ファイル入りスキルへの警戒が欠かせない。",
+    "url": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
+    "title": "TrojanPony: What 500 Surviving Fake Skill Forks Show"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "09ddbae79e85",
+    "headline": "論文「Freehand」：強いモデルには作り込まないハーネスが勝つ",
+    "summary": "Freehandは、手順を指示するプロンプトや固定の道具、記憶の整理ルールを外し、シェルと自分用メモと予算の目盛りだけをモデルに渡すハーネス。Claude Code、Codex、Gemini CLIと比べ、11の条件すべてで上回り、費用は平均で約半分だった。一方、性能の低いモデルでは作り込んだハーネスのほうが強かった。",
+    "why_it_matters": "最新モデルを使うなら、長い手順書より目的と制約を渡して任せるほうが速く安く済む可能性がある。AIの成長に合わせて任せ方を見直す視点になる。",
+    "url": "https://arxiv.org/abs/2612.02442v1",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-03.mp3",
+  "mp3_bytes": 7810220,
+  "duration_s": 976
+ },
+ {
   "date": "2026-12-02",
   "title": "OpenAIとAWSがサイバー防御で手を組む／Amazonのオープンウェイト「Amazon Ergo」／格子暗号は破られていない",
   "try_today": "Hugging FaceでAmazon Ergoのモデルページ（huggingface.co/Amazon-FMR/Ergo）を開き、ライセンスの条件と、Amazon Ergoが苦手なこと（画像を読めない、常に考えてから答える）の欄を5分で読んで、自社で使えそうかをメモする。",
