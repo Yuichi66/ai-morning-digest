@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>会話の途中でAIのルールを変える／Qwen4が手元に／AIに読ませる文章と権限</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-04</p>
+<h1>会話の途中でAIのルールを変える／Qwen4が手元に／AIに読ませる文章と権限</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-04.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Gemini API、会話の途中でシステム指示とツールを変更できる新機能をプレビュー公開</h3><p>GoogleはGemini APIのInteractions APIに、会話の途中で system_input ステップを差し込める機能を公開プレビューとして追加した。Gemini 4の全モデルが対象。最初のシステム指示と同じ強さの指示を途中から足せて、added_tools／removed_toolsでツールの付け外しもできる。それまでのプロンプトキャッシュは無効にならない。</p><p><b>何が変わるか：</b>長時間動くAIエージェントで、権限やルールの切り替えを低コストで正式に行えるようになる。一方でGoogleは、これは安全の壁ではないとして、ツール実行の許可はバックエンドで必ず確認するよう求めている。</p><p class="muted">出典：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener">Introducing mid-conversation instructions in the Gemini API</a></p>
+<h3>Alibaba Qwen、オンデバイス向けのオープンウェイトモデル「Qwen4-35B-A3B」をApache 2.0で公開</h3><p>Qwen公式組織がHugging FaceでQwen4-35B-A3Bの重みを公開した。総パラメータは約35Bで、1トークンあたり約3Bが動くMoE。Gated DeltaNetとスパースアテンションを組み合わせたハイブリッド構成で、約100万トークンの文脈を扱い、画像と動画も入力できる。Hugging Faceは公開当日からTransformers、llama.cpp、MLX、vLLMなどに対応したことをブログで伝えた。</p><p><b>何が変わるか：</b>高性能なマルチモーダルモデルを、商用利用しやすいライセンスのまま手元の機械で試せるようになった。データを外に出せない業務でのAI活用の選択肢が広がる。</p><p class="muted">出典：<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener">Qwen/Qwen4-35B-A3B</a></p>
+<h3>Gemini CLIの古いissue自動仕分けワークフローにCVSS 10.0の脆弱性（CVE-2026-85259）</h3><p>Gemini CLIとrun-gemini-cliの古い自動仕分けワークフローでは、外部の人が書いたissueを使って、GitHub Actionsのランナー上でコマンドを実行したりファイルを読んだりできた。checkoutが.git/configに残した認証情報を、エージェントが読めてしまう問題もあった。修正は2026年5月に入っているが、依存関係スキャンでは見つからないため、古いワークフローを自分で点検し、秘密情報を作り直すよう呼びかけられている。</p><p><b>何が変わるか：</b>外部の文章をAIに読ませ、そのAIに権限を持たせる構成が、プロンプトインジェクションの典型的な入口になることを示した。GitHubに限らず、メールや問い合わせフォームをAIに処理させる仕組みにも同じ点検が要る。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions" rel="noopener">CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions</a></p>
+<h2>偶然の出会い</h2>
+<h3>Ai2、3D理解と位置特定に強いオープンな視覚言語モデル「Molmo 3」を公開</h3><p>Ai2はMolmo 3の4Bと8Bを、重み・学習データ・学習コードとともに公開した。奥行き、面の向き、別の視点から見えるかどうかを推定でき、言葉で指定した物を点、セグメンテーションマスク、3Dバウンディングボックスで示せる。ロボット制御の土台として使ったところ、空間的に難しいRoboTwin 2.0 Hardで同じくらいの大きさのQwenモデルを上回った。</p><p><b>何が変わるか：</b>ロボットやAR、現場作業の支援に必要な空間理解が、オープンなモデルで手に入るようになった。ただし学習データの一部は非商用の研究用に限られるため、業務で使う前に条件を確認する必要がある。</p><p class="muted">出典：<a href="https://huggingface.co/blog/allenai/molmo3" rel="noopener">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></p>
+<h2>今日ひとつ試すなら</h2><p>社内でAIに外部の文章（問い合わせメール、フォーム、GitHubのissueなど）を読ませている仕組みを一つ書き出し、その横にAIが持っている道具と権限を並べて書いて、危ない組み合わせがないか確かめる。</p></main></body></html>

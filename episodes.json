@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "会話の途中でAIのルールを変える／Qwen4が手元に／AIに読ませる文章と権限",
+  "try_today": "社内でAIに外部の文章（問い合わせメール、フォーム、GitHubのissueなど）を読ませている仕組みを一つ書き出し、その横にAIが持っている道具と権限を並べて書いて、危ない組み合わせがないか確かめる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "cc1f9018dde7",
+    "headline": "Gemini API、会話の途中でシステム指示とツールを変更できる新機能をプレビュー公開",
+    "summary": "GoogleはGemini APIのInteractions APIに、会話の途中で system_input ステップを差し込める機能を公開プレビューとして追加した。Gemini 4の全モデルが対象。最初のシステム指示と同じ強さの指示を途中から足せて、added_tools／removed_toolsでツールの付け外しもできる。それまでのプロンプトキャッシュは無効にならない。",
+    "why_it_matters": "長時間動くAIエージェントで、権限やルールの切り替えを低コストで正式に行えるようになる。一方でGoogleは、これは安全の壁ではないとして、ツール実行の許可はバックエンドで必ず確認するよう求めている。",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "title": "Introducing mid-conversation instructions in the Gemini API"
+   },
+   {
+    "slot": "main",
+    "item_id": "d7c31a933606",
+    "headline": "Alibaba Qwen、オンデバイス向けのオープンウェイトモデル「Qwen4-35B-A3B」をApache 2.0で公開",
+    "summary": "Qwen公式組織がHugging FaceでQwen4-35B-A3Bの重みを公開した。総パラメータは約35Bで、1トークンあたり約3Bが動くMoE。Gated DeltaNetとスパースアテンションを組み合わせたハイブリッド構成で、約100万トークンの文脈を扱い、画像と動画も入力できる。Hugging Faceは公開当日からTransformers、llama.cpp、MLX、vLLMなどに対応したことをブログで伝えた。",
+    "why_it_matters": "高性能なマルチモーダルモデルを、商用利用しやすいライセンスのまま手元の機械で試せるようになった。データを外に出せない業務でのAI活用の選択肢が広がる。",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "title": "Qwen/Qwen4-35B-A3B"
+   },
+   {
+    "slot": "main",
+    "item_id": "1b0648b0de04",
+    "headline": "Gemini CLIの古いissue自動仕分けワークフローにCVSS 10.0の脆弱性（CVE-2026-85259）",
+    "summary": "Gemini CLIとrun-gemini-cliの古い自動仕分けワークフローでは、外部の人が書いたissueを使って、GitHub Actionsのランナー上でコマンドを実行したりファイルを読んだりできた。checkoutが.git/configに残した認証情報を、エージェントが読めてしまう問題もあった。修正は2026年5月に入っているが、依存関係スキャンでは見つからないため、古いワークフローを自分で点検し、秘密情報を作り直すよう呼びかけられている。",
+    "why_it_matters": "外部の文章をAIに読ませ、そのAIに権限を持たせる構成が、プロンプトインジェクションの典型的な入口になることを示した。GitHubに限らず、メールや問い合わせフォームをAIに処理させる仕組みにも同じ点検が要る。",
+    "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+    "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "c794660dc50f",
+    "headline": "Ai2、3D理解と位置特定に強いオープンな視覚言語モデル「Molmo 3」を公開",
+    "summary": "Ai2はMolmo 3の4Bと8Bを、重み・学習データ・学習コードとともに公開した。奥行き、面の向き、別の視点から見えるかどうかを推定でき、言葉で指定した物を点、セグメンテーションマスク、3Dバウンディングボックスで示せる。ロボット制御の土台として使ったところ、空間的に難しいRoboTwin 2.0 Hardで同じくらいの大きさのQwenモデルを上回った。",
+    "why_it_matters": "ロボットやAR、現場作業の支援に必要な空間理解が、オープンなモデルで手に入るようになった。ただし学習データの一部は非商用の研究用に限られるため、業務で使う前に条件を確認する必要がある。",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-04.mp3",
+  "mp3_bytes": 8076908,
+  "duration_s": 1009
+ },
+ {
   "date": "2026-12-03",
   "title": "先回りするAI秘書、自社で動かせるWebエージェント、偽スキルの罠",
   "try_today": "今使っているAIツール（ChatGPTやコーディングエージェントなど）の拡張機能・プラグイン・スキルの一覧を開き、それぞれの公開元アカウントを確認して、出どころが分からないものは外す。",
