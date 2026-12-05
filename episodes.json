@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "AI Morning Digest 12月5日｜Codexがクラウドとつながる、Qwen4が手元で動く、暗号の棚卸しが始まる",
+  "try_today": "社内の情報システム担当者に「うちには使っている暗号の一覧（CBOM）がありますか？耐量子暗号への切り替えの予定はありますか？」と1通メッセージを送ってみる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "2482fc6b0749",
+    "headline": "OpenAI Codex 0.174.0：ターミナルからクラウド作業を始められるように、手元とクラウドのタスクを一覧で管理",
+    "summary": "OpenAIのコーディングエージェントCodexのCLIに新バージョンが出た。`codex --cloud`でクラウドでの会話を始められ、`codex resume --cloud`で再開できる。Agent Command Centerでは、ローカルとクラウドのタスクが一つの一覧に並ぶ。ほかに、/diffを会話の横に表示する機能、/statusのタブ表示（使用量、レート制限、許可の状況）、Vertex AIや独自ゲートウェイの案内付き設定が加わった。",
+    "why_it_matters": "AIへの仕事の任せ方は「一つ頼んで待つ」から「いくつも並べて任せる」に移りつつある。今回の更新で、並行して任せた作業を管理し確認する仕組みが整ってきた。",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "title": "Codex 0.174.0"
+   },
+   {
+    "slot": "main",
+    "item_id": "0bc5353ca2cc",
+    "headline": "AlibabaのQwen4-35B-A3Bが公開、Ollamaがすぐに対応して手元で動かせる形に",
+    "summary": "Alibabaの公式Hugging FaceリポジトリでQwen4-35B-A3Bが公開された。ライセンスはApache 2.0で、重みはsafetensors形式。総パラメーター350億のうち、推論時に使うのは約30億というMoE構成で、ネイティブのコンテキスト長は約100万トークン、画像入力にも対応する。12月4日にはOllama v0.40.21がこのモデルへの対応を発表し、`ollama run qwen4`で動かせるようになった。",
+    "why_it_matters": "最新のオープンウェイトモデルが、公開からほぼ1日で一般的なツールで動く形になった。社外に出せないデータを、自社の環境でAIに扱わせる選択肢が現実的になっている。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+    "title": "Ollama v0.40.21"
+   },
+   {
+    "slot": "main",
+    "item_id": "732f8d9da431",
+    "headline": "NSAが耐量子暗号への早急な移行を勧告、まずは「暗号の部品表（CBOM）」作りから",
+    "summary": "NSAは12月2日、国家安全保障システムに対して耐量子暗号への移行を急ぐよう求めた。理由として、現在使われている一部の暗号を弱める最近の発見と、今のうちに暗号化データを集めて後で解読する攻撃を挙げている。Snykは12月4日、最初の一歩となる暗号の棚卸し（CBOM）の始め方を解説した。コードの静的解析、外部エンドポイントの確認、コーディングエージェントを使ったコンテナイメージの調査を組み合わせる。P-256が破られたという噂も出ているが、詳細は公表されていない。",
+    "why_it_matters": "暗号は自社のコードだけでなく、取り込んだライブラリやランタイムの中にも入っている。切り替えには長い時間がかかるため、どこで何を使っているかを把握することが最初で最大の作業になる。",
+    "url": "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/",
+    "title": "NSA Advises Inventorying Your Cryptography First: Here's How to Start Today"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "294380d1fa5d",
+    "headline": "Multiverse ComputingのAsh：ロボット用モデルπ0.5を約60%圧縮し、エッジ機器で動かす",
+    "summary": "Multiverse Computingは、Physical Intelligenceのオープンなロボット用VLAモデルπ0.5を圧縮した「Ash」を公開した。モデルはAsh-Droid（15.1億パラメーター）とAsh-Libero（14.6億パラメーター）の2つ。元のモデルはJetson Orin Nano Super（8GB）のメモリーに収まらなかったが、Ashはこの上で1回の判断あたり約220〜230msで動く。同社自身のベンチマークでは、元のモデルを上回ったとしている。重みはHugging Faceで公開され、年間売上2千万ドル未満の組織は商用でも無料で使える。",
+    "why_it_matters": "ロボットの頭脳をクラウドに頼らず本体で動かせれば、通信が不安定な現場でも止まらずに動ける。モデルの圧縮技術は、ロボットが広く普及するための土台になる。",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-05.mp3",
+  "mp3_bytes": 7796012,
+  "duration_s": 974
+ },
+ {
   "date": "2026-12-04",
   "title": "会話の途中でAIのルールを変える／Qwen4が手元に／AIに読ませる文章と権限",
   "try_today": "社内でAIに外部の文章（問い合わせメール、フォーム、GitHubのissueなど）を読ませている仕組みを一つ書き出し、その横にAIが持っている道具と権限を並べて書いて、危ない組み合わせがないか確かめる。",
