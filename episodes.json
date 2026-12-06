@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-06",
+  "title": "AI Morning Digest 12月6日｜OpenAIとAnthropicが暗号の弱点を報告、Qwen4の改造モデル、偽MCPサーバーMIOU",
+  "try_today": "AIエージェント（Claude Desktop、Cursor、Clineなど）のMCP設定ファイルを開き、登録されているMCPサーバーを一つずつ見て、誰がどこで公開したものかを確かめる。心当たりのないものは外し、社内の担当者に相談する。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "819f28e69b8a",
+    "headline": "OpenAIとAnthropicが共同声明、暗号の弱点を報告し耐量子暗号への移行を急ぐよう呼びかけ",
+    "summary": "OpenAIとAnthropicの研究者が、未公開モデルのテスト中に、ネットを守る暗号の一部に数学上の弱点をそれぞれ独自に見つけた。両社はすぐにアメリカ政府へ報告し、NSAの12月2日の発表でも触れられている。NISTの耐量子暗号の規格には影響せず、両社は自社システムの移行を2027年前半までに前倒しする。",
+    "why_it_matters": "AIの力が社会の土台である暗号に届き始めた。耐量子暗号への移行は、もう遠い先の宿題ではない。",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+   },
+   {
+    "slot": "main",
+    "item_id": "f01895ac661b",
+    "headline": "AlibabaのQwen4-35B-A3B、安全装置を外した派生モデル「Uncensored-GGUF」がHugging Faceで人気",
+    "summary": "Alibabaの公式オープンウェイトモデルQwen4-35B-A3B（Apache 2.0、MoE、約100万トークンの文脈長）をもとに、Atomic Chatが断る傾向を弱めたGGUFモデルを公開し、12月5日に更新した。直近1か月のダウンロード数は約47万回。ページには品質の低下や、まだ試していない機能があることも書かれている。",
+    "why_it_matters": "オープンウェイトは自由に作り替えられるので、安全装置も外せてしまう。社内で使うなら、公式の配布元かどうかを確かめることが欠かせない。",
+    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+   },
+   {
+    "slot": "main",
+    "item_id": "894599149a9b",
+    "headline": "偽MCPサーバーのMIOU、公表後も910リポジトリに残り、紹介サイトの検索で1位にも",
+    "summary": "StepSecurityの続報によると、Apiiroが公表したマルウェア作戦MIOUの仕込みは、12月4日時点で910のGitHubリポジトリに残っていた。多くは削除済みリポジトリのコピーだった。偽のMCPサーバーはGlamaで検索1位になり、LobeHubにも載ったままだった。",
+    "why_it_matters": "MCPサーバーは、ユーザーが許可する前に起動する。スター数やランキングは操作されうるので、コーディングエージェントにつなぐ道具は検品が必要だ。",
+    "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+    "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "1200576a72c3",
+    "headline": "RoboLINE：話し手の方を向きながら歩く、人の一人称動画から学ぶヒューマノイド",
+    "summary": "Mingfei Chen氏、Koki Nagano氏らが、目的地へ向かいながら話し手の方を向く『インタラクションを意識したナビゲーション』の枠組みRoboLINEを発表した。一人称動画と空間オーディオから学び、『どこへ行くか』と『誰を見るか』を分けて扱う。",
+    "why_it_matters": "ヒューマノイドの物差しは、歩けるかどうかだけでなく、人と自然に関われるかどうかにも広がりつつある。",
+    "url": "https://arxiv.org/abs/2612.06297v1",
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-06.mp3",
+  "mp3_bytes": 8333804,
+  "duration_s": 1041
+ },
+ {
   "date": "2026-12-05",
   "title": "AI Morning Digest 12月5日｜Codexがクラウドとつながる、Qwen4が手元で動く、暗号の棚卸しが始まる",
   "try_today": "社内の情報システム担当者に「うちには使っている暗号の一覧（CBOM）がありますか？耐量子暗号への切り替えの予定はありますか？」と1通メッセージを送ってみる。",

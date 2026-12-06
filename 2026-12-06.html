@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Morning Digest 12月6日｜OpenAIとAnthropicが暗号の弱点を報告、Qwen4の改造モデル、偽MCPサーバーMIOU</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-06</p>
+<h1>AI Morning Digest 12月6日｜OpenAIとAnthropicが暗号の弱点を報告、Qwen4の改造モデル、偽MCPサーバーMIOU</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-06.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>OpenAIとAnthropicが共同声明、暗号の弱点を報告し耐量子暗号への移行を急ぐよう呼びかけ</h3><p>OpenAIとAnthropicの研究者が、未公開モデルのテスト中に、ネットを守る暗号の一部に数学上の弱点をそれぞれ独自に見つけた。両社はすぐにアメリカ政府へ報告し、NSAの12月2日の発表でも触れられている。NISTの耐量子暗号の規格には影響せず、両社は自社システムの移行を2027年前半までに前倒しする。</p><p><b>何が変わるか：</b>AIの力が社会の土台である暗号に届き始めた。耐量子暗号への移行は、もう遠い先の宿題ではない。</p><p class="muted">出典：<a href="https://openai.com/index/joint-statement-recent-advances-cryptography" rel="noopener">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></p>
+<h3>AlibabaのQwen4-35B-A3B、安全装置を外した派生モデル「Uncensored-GGUF」がHugging Faceで人気</h3><p>Alibabaの公式オープンウェイトモデルQwen4-35B-A3B（Apache 2.0、MoE、約100万トークンの文脈長）をもとに、Atomic Chatが断る傾向を弱めたGGUFモデルを公開し、12月5日に更新した。直近1か月のダウンロード数は約47万回。ページには品質の低下や、まだ試していない機能があることも書かれている。</p><p><b>何が変わるか：</b>オープンウェイトは自由に作り替えられるので、安全装置も外せてしまう。社内で使うなら、公式の配布元かどうかを確かめることが欠かせない。</p><p class="muted">出典：<a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" rel="noopener">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a></p>
+<h3>偽MCPサーバーのMIOU、公表後も910リポジトリに残り、紹介サイトの検索で1位にも</h3><p>StepSecurityの続報によると、Apiiroが公表したマルウェア作戦MIOUの仕込みは、12月4日時点で910のGitHubリポジトリに残っていた。多くは削除済みリポジトリのコピーだった。偽のMCPサーバーはGlamaで検索1位になり、LobeHubにも載ったままだった。</p><p><b>何が変わるか：</b>MCPサーバーは、ユーザーが許可する前に起動する。スター数やランキングは操作されうるので、コーディングエージェントにつなぐ道具は検品が必要だ。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure" rel="noopener">MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment</a></p>
+<h2>偶然の出会い</h2>
+<h3>RoboLINE：話し手の方を向きながら歩く、人の一人称動画から学ぶヒューマノイド</h3><p>Mingfei Chen氏、Koki Nagano氏らが、目的地へ向かいながら話し手の方を向く『インタラクションを意識したナビゲーション』の枠組みRoboLINEを発表した。一人称動画と空間オーディオから学び、『どこへ行くか』と『誰を見るか』を分けて扱う。</p><p><b>何が変わるか：</b>ヒューマノイドの物差しは、歩けるかどうかだけでなく、人と自然に関われるかどうかにも広がりつつある。</p><p class="muted">出典：<a href="https://arxiv.org/abs/2612.06297v1" rel="noopener">RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos</a></p>
+<h2>今日ひとつ試すなら</h2><p>AIエージェント（Claude Desktop、Cursor、Clineなど）のMCP設定ファイルを開き、登録されているMCPサーバーを一つずつ見て、誰がどこで公開したものかを確かめる。心当たりのないものは外し、社内の担当者に相談する。</p></main></body></html>
