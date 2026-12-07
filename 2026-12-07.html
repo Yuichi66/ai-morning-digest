@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qwen4が手元で動く日、Next.jsはGo言語へ、エージェントの成績は「周り」で変わる</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-07</p>
+<h1>Qwen4が手元で動く日、Next.jsはGo言語へ、エージェントの成績は「周り」で変わる</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-07.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>アリババのQwen4-35B-A3B、FP8形式の重みがHugging Faceで注目</h3><p>アリババのQwenチームが、Qwen4-35B-A3BのFP8形式の重みをHugging Faceの公式アカウントで公開しており、注目を集めている。全体350億パラメータのうち一度に働くのは30億だけのMoE構成で、画像も読み取れ、約100万トークンの長い文脈に対応する。ライセンスはApache 2.0で、vLLMやSGLangなどで動かせる。</p><p><b>何が変わるか：</b>高性能なモデルを自社の環境で、比較的軽い計算で動かせる選択肢が広がる。データを社外に出せない業務でもAIを使いやすくなる。</p><p class="muted">出典：<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8" rel="noopener">Qwen/Qwen4-35B-A3B-FP8</a></p>
+<h3>IST AustriaのISTA-DASLab、Qwen4-35B-A3Bを約3ビットに圧縮したGGUFを公開</h3><p>IST Austriaの研究室ISTA-DASLabが、独自の量子化手法GSQとRCOでQwen4-35B-A3Bを圧縮したGGUFファイルを公開した。約3ビットのIQ3_XXS（約15.5GB）は、研究室のテストで元のBF16モデルとほぼ同じ成績を示したという。別途n-gramの表のファイルが必要で、llama.cppのQwen4対応が前提になる。</p><p><b>何が変わるか：</b>公開されたオープンウェイトモデルを、すぐに手元のパソコンで動く大きさにする動きが進んでいる。機密データを扱う業務や通信が制限された現場でのAI活用が現実的になる。</p><p class="muted">出典：<a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" rel="noopener">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</a></p>
+<h3>Next.js 16.5、Go言語のサポートを実験的に開始</h3><p>VercelがNext.js 16.5をリリースし、APIの処理をGo言語で書けるroute.goを実験的に導入した。Vercelの測定では、TypeScriptに比べてCPU時間が約5分の1になったという。Turbopackの高速化や、デプロイ間でキャッシュを再利用する改良も入った。</p><p><b>何が変わるか：</b>AIエージェントがさまざまな言語でコードを書ける時代になり、書きやすさより実行効率で言語を選ぶ流れが生まれている。サーバー費用や開発体制の見直しにもつながる。</p><p class="muted">出典：<a href="https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html" rel="noopener">Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</a></p>
+<h2>偶然の出会い</h2>
+<h3>エージェントの成績は「ハーネス」次第で変わる。arXiv論文がHSAを提案</h3><p>arXivの論文「What Are We Actually Measuring?」は、エージェントを包むハーネスの設定を一つずつ変えて成績の変化を調べる手順HSAを提案した。5系統11モデルで19種類の変更を試したところ、効き方はモデルごとに異なった。ダミーの道具で成功率が下がり、調べ直しのルールや「分からない」と答える選択肢が誤答を減らした。</p><p><b>何が変わるか：</b>ベンチマークの点数だけでエージェントを選ぶのは危うく、自社の環境で試すことが欠かせない。小さな設定の工夫で信頼性を高められる。</p><p class="muted">出典：<a href="https://arxiv.org/abs/2612.06911v1" rel="noopener">What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks</a></p>
+<h2>今日ひとつ試すなら</h2><p>いつも使っているAIへの質問の最後に「分からないときは、推測せずに分からないと答えてください」と一文を足し、足す前と足した後の答えを同じ質問で比べてみる。</p></main></body></html>

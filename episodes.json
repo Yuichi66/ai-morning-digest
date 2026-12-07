@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Qwen4が手元で動く日、Next.jsはGo言語へ、エージェントの成績は「周り」で変わる",
+  "try_today": "いつも使っているAIへの質問の最後に「分からないときは、推測せずに分からないと答えてください」と一文を足し、足す前と足した後の答えを同じ質問で比べてみる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "97303a965cd6",
+    "headline": "アリババのQwen4-35B-A3B、FP8形式の重みがHugging Faceで注目",
+    "summary": "アリババのQwenチームが、Qwen4-35B-A3BのFP8形式の重みをHugging Faceの公式アカウントで公開しており、注目を集めている。全体350億パラメータのうち一度に働くのは30億だけのMoE構成で、画像も読み取れ、約100万トークンの長い文脈に対応する。ライセンスはApache 2.0で、vLLMやSGLangなどで動かせる。",
+    "why_it_matters": "高性能なモデルを自社の環境で、比較的軽い計算で動かせる選択肢が広がる。データを社外に出せない業務でもAIを使いやすくなる。",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "title": "Qwen/Qwen4-35B-A3B-FP8"
+   },
+   {
+    "slot": "main",
+    "item_id": "a7cb6d0d3c84",
+    "headline": "IST AustriaのISTA-DASLab、Qwen4-35B-A3Bを約3ビットに圧縮したGGUFを公開",
+    "summary": "IST Austriaの研究室ISTA-DASLabが、独自の量子化手法GSQとRCOでQwen4-35B-A3Bを圧縮したGGUFファイルを公開した。約3ビットのIQ3_XXS（約15.5GB）は、研究室のテストで元のBF16モデルとほぼ同じ成績を示したという。別途n-gramの表のファイルが必要で、llama.cppのQwen4対応が前提になる。",
+    "why_it_matters": "公開されたオープンウェイトモデルを、すぐに手元のパソコンで動く大きさにする動きが進んでいる。機密データを扱う業務や通信が制限された現場でのAI活用が現実的になる。",
+    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+   },
+   {
+    "slot": "main",
+    "item_id": "8b641ee2db8c",
+    "headline": "Next.js 16.5、Go言語のサポートを実験的に開始",
+    "summary": "VercelがNext.js 16.5をリリースし、APIの処理をGo言語で書けるroute.goを実験的に導入した。Vercelの測定では、TypeScriptに比べてCPU時間が約5分の1になったという。Turbopackの高速化や、デプロイ間でキャッシュを再利用する改良も入った。",
+    "why_it_matters": "AIエージェントがさまざまな言語でコードを書ける時代になり、書きやすさより実行効率で言語を選ぶ流れが生まれている。サーバー費用や開発体制の見直しにもつながる。",
+    "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+    "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "ea0fe08ac67a",
+    "headline": "エージェントの成績は「ハーネス」次第で変わる。arXiv論文がHSAを提案",
+    "summary": "arXivの論文「What Are We Actually Measuring?」は、エージェントを包むハーネスの設定を一つずつ変えて成績の変化を調べる手順HSAを提案した。5系統11モデルで19種類の変更を試したところ、効き方はモデルごとに異なった。ダミーの道具で成功率が下がり、調べ直しのルールや「分からない」と答える選択肢が誤答を減らした。",
+    "why_it_matters": "ベンチマークの点数だけでエージェントを選ぶのは危うく、自社の環境で試すことが欠かせない。小さな設定の工夫で信頼性を高められる。",
+    "url": "https://arxiv.org/abs/2612.06911v1",
+    "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-07.mp3",
+  "mp3_bytes": 7782380,
+  "duration_s": 972
+ },
+ {
   "date": "2026-12-06",
   "title": "AI Morning Digest 12月6日｜OpenAIとAnthropicが暗号の弱点を報告、Qwen4の改造モデル、偽MCPサーバーMIOU",
   "try_today": "AIエージェント（Claude Desktop、Cursor、Clineなど）のMCP設定ファイルを開き、登録されているMCPサーバーを一つずつ見て、誰がどこで公開したものかを確かめる。心当たりのないものは外し、社内の担当者に相談する。",
