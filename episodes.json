@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "AIがAIを選ぶ時代へ：Copilot Fusion、Cohere Transcribe 2、Pipedream漏えい",
+  "try_today": "自分の部署で使っている自動化ツールやAIエージェントに預けているAPIキーを書き出し、誰が管理しているか、いつ作ったかを一覧にする。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "0d5f0719e6b2",
+    "headline": "GitHub「Copilot Fusion」正式提供、モデル選びをAIが自動化",
+    "summary": "GitHubは12月7日、コーディングエージェントの各ターンで使うモデル、作業の流れ、推論の深さを自動で選ぶCopilot Fusionを正式に提供した。Artificial Analysis Coding Agent Index v2.1では、Fusion Maxが17エージェント中1位（スコア60）となり、1タスクあたりの費用は4.13ドル。比較相手のClaude Code（Opus 5.5 max）より約67%安かった。全Copilotプランで使え、管理者は使ってよいモデルを制限できる。",
+    "why_it_matters": "作業の難しさに応じてモデルを使い分けることが製品の機能になり、AIの費用と品質のバランスを自動で取れるようになった。",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+   },
+   {
+    "slot": "main",
+    "item_id": "a309e17eedca",
+    "headline": "Cohere、オープンウェイトの音声認識「Transcribe 2」をApache 2.0で公開",
+    "summary": "Cohereは12月7日、約2Bパラメータの音声認識モデルTranscribe 2と、約450MのNanoをHugging Faceで公開した。ライセンスはApache 2.0で、日本語を含む14言語に対応し、単語ごとのタイムスタンプや言語の自動判別も使える。Simon Willison氏は、話の切れ目ごとに録音を文字起こしし直すことで、ほぼリアルタイムに文字起こしするWebアプリを作って試した。",
+    "why_it_matters": "会議や通話の音声を外部に送らずに、自社の環境で高精度に文字起こしできる選択肢が増えた。",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition"
+   },
+   {
+    "slot": "main",
+    "item_id": "f6af938cac62",
+    "headline": "自動化サービスPipedreamで侵害、APIキーが盗まれ全面停止",
+    "summary": "12月2日に攻撃者がPipedreamの開発環境に入り込み、翌日にはワークスペース招待の仕組みの欠陥を突いて、顧客のワークスペースから静的APIキーを盗んだ。Pipedreamは12月4日にサービスを停止した。StepSecurityは、Pipedreamに預けたキーをすべて作り直し、12月2日以降のログを確認するよう勧めている。",
+    "why_it_matters": "AIエージェントや業務自動化を支える連携サービスは多くの鍵をまとめて預かっており、一か所が破られると被害が連携先へ一気に広がる。",
+    "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
+    "title": "Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "3a490db002fa",
+    "headline": "PFN、翻訳特化LLM「PLaMo 3 Translate」を低価格APIで提供開始",
+    "summary": "Preferred Networksは12月8日、53言語に対応する翻訳特化LLM、PLaMo 3 Translate（8B）のAPI提供を始めた。料金は入力100万トークンあたり66円、出力は275円（税込）。国内のサーバーで処理し、入力データは学習に使わない。2027年1月31日まで一定量を無料で使える。0.8B〜31Bの4サイズのオープンウェイトモデルも公開されている。",
+    "why_it_matters": "外に出しにくい文書を翻訳するとき、国内で処理するAPIと自社運用の両方を選べる国産の選択肢になる。",
+    "url": "https://www.preferred.jp/ja/news/pr20261208",
+    "title": "PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質なAI翻訳APIとして提供開始"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-08.mp3",
+  "mp3_bytes": 6862508,
+  "duration_s": 857
+ },
+ {
   "date": "2026-12-07",
   "title": "Qwen4が手元で動く日、Next.jsはGo言語へ、エージェントの成績は「周り」で変わる",
   "try_today": "いつも使っているAIへの質問の最後に「分からないときは、推測せずに分からないと答えてください」と一文を足し、足す前と足した後の答えを同じ質問で比べてみる。",

@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIがAIを選ぶ時代へ：Copilot Fusion、Cohere Transcribe 2、Pipedream漏えい</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-08</p>
+<h1>AIがAIを選ぶ時代へ：Copilot Fusion、Cohere Transcribe 2、Pipedream漏えい</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-08.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>GitHub「Copilot Fusion」正式提供、モデル選びをAIが自動化</h3><p>GitHubは12月7日、コーディングエージェントの各ターンで使うモデル、作業の流れ、推論の深さを自動で選ぶCopilot Fusionを正式に提供した。Artificial Analysis Coding Agent Index v2.1では、Fusion Maxが17エージェント中1位（スコア60）となり、1タスクあたりの費用は4.13ドル。比較相手のClaude Code（Opus 5.5 max）より約67%安かった。全Copilotプランで使え、管理者は使ってよいモデルを制限できる。</p><p><b>何が変わるか：</b>作業の難しさに応じてモデルを使い分けることが製品の機能になり、AIの費用と品質のバランスを自動で取れるようになった。</p><p class="muted">出典：<a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener">Copilot Fusion: #1 among coding agents, at one-third the cost</a></p>
+<h3>Cohere、オープンウェイトの音声認識「Transcribe 2」をApache 2.0で公開</h3><p>Cohereは12月7日、約2Bパラメータの音声認識モデルTranscribe 2と、約450MのNanoをHugging Faceで公開した。ライセンスはApache 2.0で、日本語を含む14言語に対応し、単語ごとのタイムスタンプや言語の自動判別も使える。Simon Willison氏は、話の切れ目ごとに録音を文字起こしし直すことで、ほぼリアルタイムに文字起こしするWebアプリを作って試した。</p><p><b>何が変わるか：</b>会議や通話の音声を外部に送らずに、自社の環境で高精度に文字起こしできる選択肢が増えた。</p><p class="muted">出典：<a href="https://cohere.com/blog/transcribe-2" rel="noopener">Cohere Transcribe 2: Open-Weight Speech Recognition</a></p>
+<h3>自動化サービスPipedreamで侵害、APIキーが盗まれ全面停止</h3><p>12月2日に攻撃者がPipedreamの開発環境に入り込み、翌日にはワークスペース招待の仕組みの欠陥を突いて、顧客のワークスペースから静的APIキーを盗んだ。Pipedreamは12月4日にサービスを停止した。StepSecurityは、Pipedreamに預けたキーをすべて作り直し、12月2日以降のログを確認するよう勧めている。</p><p><b>何が変わるか：</b>AIエージェントや業務自動化を支える連携サービスは多くの鍵をまとめて預かっており、一か所が破られると被害が連携先へ一気に広がる。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/pipedream-security-incident" rel="noopener">Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown</a></p>
+<h2>偶然の出会い</h2>
+<h3>PFN、翻訳特化LLM「PLaMo 3 Translate」を低価格APIで提供開始</h3><p>Preferred Networksは12月8日、53言語に対応する翻訳特化LLM、PLaMo 3 Translate（8B）のAPI提供を始めた。料金は入力100万トークンあたり66円、出力は275円（税込）。国内のサーバーで処理し、入力データは学習に使わない。2027年1月31日まで一定量を無料で使える。0.8B〜31Bの4サイズのオープンウェイトモデルも公開されている。</p><p><b>何が変わるか：</b>外に出しにくい文書を翻訳するとき、国内で処理するAPIと自社運用の両方を選べる国産の選択肢になる。</p><p class="muted">出典：<a href="https://www.preferred.jp/ja/news/pr20261208" rel="noopener">PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質なAI翻訳APIとして提供開始</a></p>
+<h2>今日ひとつ試すなら</h2><p>自分の部署で使っている自動化ツールやAIエージェントに預けているAPIキーを書き出し、誰が管理しているか、いつ作ったかを一覧にする。</p></main></body></html>
