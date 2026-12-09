@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>画像AIは「手直し」の時代へ、論文検索のオープンモデル、AIツールを狙う盗み屋</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-09</p>
+<h1>画像AIは「手直し」の時代へ、論文検索のオープンモデル、AIツールを狙う盗み屋</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-09.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Google、画像モデル「Nano Banana 3」を公開　狙った部分だけを編集可能に</h3><p>Googleは12月8日、画像の生成と編集のモデルNano Banana 3を発表し、世界で順次提供を始めた。物を一つだけ選んで直す機能、背景・物・文字を層に分ける機能、カラーコードやフォント名での指定、透明背景、画像内の文字の翻訳などに対応する。Geminiアプリ、Google検索、Gemini API、AdobeやFigma Weaveなどから使え、生成画像にはSynthIDの透かしとC2PAの来歴情報が付く。</p><p><b>何が変わるか：</b>画像AIが「全体を作り直す」道具から「部分を手直しする」道具に近づき、資料作りやマーケティング素材の仕上げにも使いやすくなる。</p><p class="muted">出典：<a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" rel="noopener">Nano Banana 3 brings precise creative control to your images</a></p>
+<h3>Ai2、論文・特許検索向けの埋め込みモデル「SPECTER3」をオープンウェイトで公開</h3><p>Allen Institute for AI（Ai2）は、科学論文と特許の検索に特化した埋め込みモデル群SPECTER3を公開した。small・base・large・lateの4モデルで、baseは0.6BパラメーターのApache 2.0ライセンス。研究者の実際の検索や引用データ、特許データで学習し、Ai2の評価ベンチマークSPECTER-Benchで、前のモデルSPECTER2を上回ったとしている。</p><p><b>何が変わるか：</b>小さく商用利用しやすいモデルのため、社外にデータを出さずに論文検索や特許の先行技術調査の仕組みを自前で作れる。</p><p class="muted">出典：<a href="https://huggingface.co/blog/allenai/specter3" rel="noopener">SPECTER3: Embeddings for scientific search and patent retrieval</a></p>
+<h3>Mops Stealer、3500超の偽GitHubリポジトリで拡散　AIコーディングツールの設定も盗む</h3><p>Socketは、ゲームのチートや有料ソフトの無料提供を装う3500を超える偽GitHubリポジトリから、Windows向けの情報窃取ウイルスMops Stealerが配られていたと報告した。StepSecurityによると、このウイルスは.claude、.codex、.geminiフォルダーを丸ごと持ち出し、偽のClaude Code用拡張機能も感染の入り口になった。StepSecurityは、拡張機能の点検と、感染時の鍵の作り直しを勧めている。</p><p><b>何が変わるか：</b>AIコーディングツールの作業環境が、クラウドやGitHubの鍵と並ぶ攻撃者の新たな標的になっている。</p><p class="muted">出典：<a href="https://socket.dev/blog/github-mops-stealer?utm_medium=feed" rel="noopener">Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads</a></p>
+<h2>偶然の出会い</h2>
+<h3>Trail of Bits、AIエージェントで脆弱性修正を速く通す手引きを公開</h3><p>Trail of Bitsは、PHPやOpenSSLなどで500件超の修正を取り込ませた取り組みPatch the Planetの経験から、修正作業の手引きを公開した。脅威モデルの用意、バグの再現と修正の確認、別の不具合のチェック、確認しやすい形への整理という4段階で、Codexで使うプラグインも出した。</p><p><b>何が変わるか：</b>AIで攻撃が速くなるなか、修正を「確かめてから」素早く取り込む仕組みが防御の要になる。</p><p class="muted">出典：<a href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/" rel="noopener">A patching playbook built from 500+ merged fixes</a></p>
+<h2>今日ひとつ試すなら</h2><p>自分のパソコンに入れたAIコーディングツールの拡張機能やプラグインの一覧を開いて、入れた覚えのないものや出どころの分からないもの、実行ファイルを含むものがないか確認する。見つけたら外して、社内の担当者に相談する。</p></main></body></html>

@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "画像AIは「手直し」の時代へ、論文検索のオープンモデル、AIツールを狙う盗み屋",
+  "try_today": "自分のパソコンに入れたAIコーディングツールの拡張機能やプラグインの一覧を開いて、入れた覚えのないものや出どころの分からないもの、実行ファイルを含むものがないか確認する。見つけたら外して、社内の担当者に相談する。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "00e8920eed20",
+    "headline": "Google、画像モデル「Nano Banana 3」を公開　狙った部分だけを編集可能に",
+    "summary": "Googleは12月8日、画像の生成と編集のモデルNano Banana 3を発表し、世界で順次提供を始めた。物を一つだけ選んで直す機能、背景・物・文字を層に分ける機能、カラーコードやフォント名での指定、透明背景、画像内の文字の翻訳などに対応する。Geminiアプリ、Google検索、Gemini API、AdobeやFigma Weaveなどから使え、生成画像にはSynthIDの透かしとC2PAの来歴情報が付く。",
+    "why_it_matters": "画像AIが「全体を作り直す」道具から「部分を手直しする」道具に近づき、資料作りやマーケティング素材の仕上げにも使いやすくなる。",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "title": "Nano Banana 3 brings precise creative control to your images"
+   },
+   {
+    "slot": "main",
+    "item_id": "7f54199f24ce",
+    "headline": "Ai2、論文・特許検索向けの埋め込みモデル「SPECTER3」をオープンウェイトで公開",
+    "summary": "Allen Institute for AI（Ai2）は、科学論文と特許の検索に特化した埋め込みモデル群SPECTER3を公開した。small・base・large・lateの4モデルで、baseは0.6BパラメーターのApache 2.0ライセンス。研究者の実際の検索や引用データ、特許データで学習し、Ai2の評価ベンチマークSPECTER-Benchで、前のモデルSPECTER2を上回ったとしている。",
+    "why_it_matters": "小さく商用利用しやすいモデルのため、社外にデータを出さずに論文検索や特許の先行技術調査の仕組みを自前で作れる。",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval"
+   },
+   {
+    "slot": "main",
+    "item_id": "26210de9672d",
+    "headline": "Mops Stealer、3500超の偽GitHubリポジトリで拡散　AIコーディングツールの設定も盗む",
+    "summary": "Socketは、ゲームのチートや有料ソフトの無料提供を装う3500を超える偽GitHubリポジトリから、Windows向けの情報窃取ウイルスMops Stealerが配られていたと報告した。StepSecurityによると、このウイルスは.claude、.codex、.geminiフォルダーを丸ごと持ち出し、偽のClaude Code用拡張機能も感染の入り口になった。StepSecurityは、拡張機能の点検と、感染時の鍵の作り直しを勧めている。",
+    "why_it_matters": "AIコーディングツールの作業環境が、クラウドやGitHubの鍵と並ぶ攻撃者の新たな標的になっている。",
+    "url": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
+    "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "eb316ccd805e",
+    "headline": "Trail of Bits、AIエージェントで脆弱性修正を速く通す手引きを公開",
+    "summary": "Trail of Bitsは、PHPやOpenSSLなどで500件超の修正を取り込ませた取り組みPatch the Planetの経験から、修正作業の手引きを公開した。脅威モデルの用意、バグの再現と修正の確認、別の不具合のチェック、確認しやすい形への整理という4段階で、Codexで使うプラグインも出した。",
+    "why_it_matters": "AIで攻撃が速くなるなか、修正を「確かめてから」素早く取り込む仕組みが防御の要になる。",
+    "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+    "title": "A patching playbook built from 500+ merged fixes"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-09.mp3",
+  "mp3_bytes": 6798572,
+  "duration_s": 849
+ },
+ {
   "date": "2026-12-08",
   "title": "AIがAIを選ぶ時代へ：Copilot Fusion、Cohere Transcribe 2、Pipedream漏えい",
   "try_today": "自分の部署で使っている自動化ツールやAIエージェントに預けているAPIキーを書き出し、誰が管理しているか、いつ作ったかを一覧にする。",
