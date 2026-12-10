@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "Geminiが外の道具へ、PFNの金融向けPLaMo、AIの電気と水",
+  "try_today": "ChatGPTに「短い質問」と「長い資料の要約」をそれぞれ頼み、返ってくるまでの時間の差を比べてみる。軽い作業と重い作業でAIの負荷が違うことを体感し、目的に合った使い分けを考えるきっかけにする。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "ede7fc8631d5",
+    "headline": "Google AI Ultra契約者、外部のコーディングエージェントでGemini 4を利用可能に",
+    "summary": "Googleは2026年12月9日から2027年1月9日まで、Google AI Ultraの個人契約者がAmp、OpenCode、Vercelのfxなど7つの外部コーディングエージェントでGemini 4系モデルを使える試験提供を始めた。外部向けには月ごとの専用枠が付き、Geminiアプリなどの利用枠とは別に数えられる。接続は推論だけに限られ、GmailやDriveには触れない。",
+    "why_it_matters": "モデルと道具を別々に選べる流れが主要各社にも広がりつつある。一方で、Workspaceや法人向けの契約は対象外なので、仕事で使う前に契約の種類を確認する必要がある。",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "title": "Try your Google AI Ultra plan in eligible coding agents"
+   },
+   {
+    "slot": "main",
+    "item_id": "81abc996c364",
+    "headline": "PFN、画像と音声も読める金融向けオープンウェイト「PLaMo 3 Fin Omni」を試験公開",
+    "summary": "Preferred Networksは、金融向けに調整したPLaMo 3の8Bモデルに画像と音声の部品を足した実験モデルを、約80億パラメーターと約10億パラメーターの2サイズでHugging Faceに公開した。ライセンスはPLaMo Community Licenseで、商用で使うには申し込みが必要。テストは日本語だけで、事実や数字の誤りに注意するよう明記されている。",
+    "why_it_matters": "顧客情報を外に出しにくい金融業界で、日本語に強いマルチモーダルなモデルを社内の環境で試せる。汎用の大きなAIから業界特化の小さなAIへという流れを示す動き。",
+    "url": "https://huggingface.co/pfnet/plamo-3-8b-fin-omni-exp1",
+    "title": "pfnet/plamo-3-8b-fin-omni-exp1"
+   },
+   {
+    "slot": "main",
+    "item_id": "e76431827bf2",
+    "headline": "OpenAI、ChatGPTとCodexへの質問1回あたりの電気・水・排出量の推計を公表",
+    "summary": "OpenAIは2026年7月の実際のデータセンターの記録をもとに、質問1回あたりの電気・水・CO2排出量を推計した。中央値の質問の電気はテレビを約15秒つける程度で、平均の電気は春から夏にかけて約3割減った。ただし対象は設備の一部と1か月だけで、学習や施設の建設、半導体の製造は含まれていない。",
+    "why_it_matters": "AIの環境負荷について、会社自身が実際のデータで数字を出した点に意味がある。社内外への説明には使えるが、平均と中央値の差や推計の範囲も一緒に伝える必要がある。",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "title": "How much water and electricity does AI use?"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "c2d5580b6f7a",
+    "headline": "FivetranのTerraform providerのCIから秘密情報が流出、署名鍵も漏れた可能性",
+    "summary": "StepSecurityの分析によると、書き込み権限を持つ3つのアカウントが12月8〜9日にFivetranのリポジトリへ秘密情報を盗むコードを送り込んだ。盗んだ情報は暗号化され、外部のサーバーには送られず、GitHubのコミットやジョブのログに残された。リリース署名鍵も漏れた可能性がある。",
+    "why_it_matters": "CIが攻撃の入り口になり、外部への怪しい通信を見張るだけでは見つけにくい手口だった。署名鍵の置き場所やテスト用トークンの権限の見直しが急がれる。",
+    "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
+    "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-10.mp3",
+  "mp3_bytes": 6695660,
+  "duration_s": 836
+ },
+ {
   "date": "2026-12-09",
   "title": "画像AIは「手直し」の時代へ、論文検索のオープンモデル、AIツールを狙う盗み屋",
   "try_today": "自分のパソコンに入れたAIコーディングツールの拡張機能やプラグインの一覧を開いて、入れた覚えのないものや出どころの分からないもの、実行ファイルを含むものがないか確認する。見つけたら外して、社内の担当者に相談する。",
