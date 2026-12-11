@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Googleの新しい「耳」Gemini Transcribe 1、Nemotronが学習データを公開、未修正のorjson脆弱性</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-11</p>
+<h1>Googleの新しい「耳」Gemini Transcribe 1、Nemotronが学習データを公開、未修正のorjson脆弱性</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-11.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Google、文字起こし専用モデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開</h3><p>Googleは録音済み音声向けのGemini Transcribe 1と、リアルタイム向けのGemini Transcribe Live 1を発表した。Transcribe 1は93言語に対応し、最長8時間の音声を扱える。話者の聞き分け、単語ごとのタイムスタンプ、最大1,000語のカスタム語彙、言語の自動判定にも対応する。Gemini API、Google AI Studio、Gemini for business、Geminiアプリ、YouTubeの自動字幕で使える。</p><p><b>何が変わるか：</b>社名や専門用語の聞き間違いが減ると、議事録やコールセンター、多言語会議でAIを実務に使いやすくなる。Googleの多くの製品で、音声認識がまとめて新しくなる。</p><p class="muted">出典：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" rel="noopener">Gemini Transcribe 1</a></p>
+<h3>NVIDIA、Nemotronモデルの学習データの公開状況を解説</h3><p>NVIDIAはHugging FaceのブログでNemotron 3と3.5のモデル群について、事前学習・事後学習・強化学習のデータの公開状況をまとめた。学習には72の公開データセットが使われ、合成データの一部はDeepSeek、Qwen、Kimi、GLM、gpt-oss、Mistralなどのオープンウェイトモデルで作られている。公開されたのは学習データの一部で、ライセンスはデータセットごとに異なる。</p><p><b>何が変わるか：</b>重みに加えて学習データまで公開するオープンウェイトモデルはまだ少ない。自社での導入時に中身を説明しやすくなり、追加学習の手本にもなる。</p><p class="muted">出典：<a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" rel="noopener">The Open Data Behind Nemotron Models</a></p>
+<h3>Pythonの人気JSONライブラリorjsonに未修正の深刻な脆弱性、Trail of BitsとOpenAIが公表</h3><p>Trail of BitsとOpenAIはそれぞれ独自に、orjsonで任意コード実行やデータのすり替えにつながる脆弱性を見つけた。直接の依存パッケージは約3,000、間接的なものを含めると約17,000にのぼる。作者は報告に応じておらず、修正されたバージョンはない。標準のjsonなどへの移行か、2027年5月末までセキュリティ修正が続くフォーク「meteorjson」の利用が勧められている。</p><p><b>何が変わるか：</b>修正が出ないため、使う側が自分で対応する必要がある。AIで脆弱性を見つけるスピードが、オープンソースの保守の手を上回り始めている。</p><p class="muted">出典：<a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/" rel="noopener">Unpatched critical vulnerabilities in orjson</a></p>
+<h2>偶然の出会い</h2>
+<h3>MCPサーバー「zotero-mcp-server」が乗っ取られ、正規の手順で不正なバージョンが公開される</h3><p>zotero-mcp-serverの0.18.1と0.18.2に、macOSとWindowsで外部のプログラムを呼び込むドロッパーが仕込まれていた。0.18.1はプロジェクト自身のリリースワークフローで公開されたため、正規のprovenance（出所の証明）が付いていた。安全なのは0.18.0で、使っていた場合はAPIキーなどの認証情報を変えるよう勧められている。</p><p><b>何が変わるか：</b>AIエージェントにつなぐ道具も、ソフトウェアのサプライチェーン攻撃の入口になる。出所の証明が正しくても安全とは限らない。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised" rel="noopener">zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users</a></p>
+<h2>今日ひとつ試すなら</h2><p>開発チームに頼んで、自社のPythonプロジェクトで `uv tree` か `pip show orjson` を実行し、orjsonが直接または間接的に入っていないか確認してもらう。入っていれば、標準のjsonかmeteorjsonへの切り替えを検討する。</p></main></body></html>

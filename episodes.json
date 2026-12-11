@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "Googleの新しい「耳」Gemini Transcribe 1、Nemotronが学習データを公開、未修正のorjson脆弱性",
+  "try_today": "開発チームに頼んで、自社のPythonプロジェクトで `uv tree` か `pip show orjson` を実行し、orjsonが直接または間接的に入っていないか確認してもらう。入っていれば、標準のjsonかmeteorjsonへの切り替えを検討する。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "5c32d3a91dda",
+    "headline": "Google、文字起こし専用モデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開",
+    "summary": "Googleは録音済み音声向けのGemini Transcribe 1と、リアルタイム向けのGemini Transcribe Live 1を発表した。Transcribe 1は93言語に対応し、最長8時間の音声を扱える。話者の聞き分け、単語ごとのタイムスタンプ、最大1,000語のカスタム語彙、言語の自動判定にも対応する。Gemini API、Google AI Studio、Gemini for business、Geminiアプリ、YouTubeの自動字幕で使える。",
+    "why_it_matters": "社名や専門用語の聞き間違いが減ると、議事録やコールセンター、多言語会議でAIを実務に使いやすくなる。Googleの多くの製品で、音声認識がまとめて新しくなる。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Gemini Transcribe 1"
+   },
+   {
+    "slot": "main",
+    "item_id": "d144f5d457de",
+    "headline": "NVIDIA、Nemotronモデルの学習データの公開状況を解説",
+    "summary": "NVIDIAはHugging FaceのブログでNemotron 3と3.5のモデル群について、事前学習・事後学習・強化学習のデータの公開状況をまとめた。学習には72の公開データセットが使われ、合成データの一部はDeepSeek、Qwen、Kimi、GLM、gpt-oss、Mistralなどのオープンウェイトモデルで作られている。公開されたのは学習データの一部で、ライセンスはデータセットごとに異なる。",
+    "why_it_matters": "重みに加えて学習データまで公開するオープンウェイトモデルはまだ少ない。自社での導入時に中身を説明しやすくなり、追加学習の手本にもなる。",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "The Open Data Behind Nemotron Models"
+   },
+   {
+    "slot": "main",
+    "item_id": "63c0daa01b74",
+    "headline": "Pythonの人気JSONライブラリorjsonに未修正の深刻な脆弱性、Trail of BitsとOpenAIが公表",
+    "summary": "Trail of BitsとOpenAIはそれぞれ独自に、orjsonで任意コード実行やデータのすり替えにつながる脆弱性を見つけた。直接の依存パッケージは約3,000、間接的なものを含めると約17,000にのぼる。作者は報告に応じておらず、修正されたバージョンはない。標準のjsonなどへの移行か、2027年5月末までセキュリティ修正が続くフォーク「meteorjson」の利用が勧められている。",
+    "why_it_matters": "修正が出ないため、使う側が自分で対応する必要がある。AIで脆弱性を見つけるスピードが、オープンソースの保守の手を上回り始めている。",
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "title": "Unpatched critical vulnerabilities in orjson"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "8efd85fa754c",
+    "headline": "MCPサーバー「zotero-mcp-server」が乗っ取られ、正規の手順で不正なバージョンが公開される",
+    "summary": "zotero-mcp-serverの0.18.1と0.18.2に、macOSとWindowsで外部のプログラムを呼び込むドロッパーが仕込まれていた。0.18.1はプロジェクト自身のリリースワークフローで公開されたため、正規のprovenance（出所の証明）が付いていた。安全なのは0.18.0で、使っていた場合はAPIキーなどの認証情報を変えるよう勧められている。",
+    "why_it_matters": "AIエージェントにつなぐ道具も、ソフトウェアのサプライチェーン攻撃の入口になる。出所の証明が正しくても安全とは限らない。",
+    "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+    "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-11.mp3",
+  "mp3_bytes": 6972140,
+  "duration_s": 871
+ },
+ {
   "date": "2026-12-10",
   "title": "Geminiが外の道具へ、PFNの金融向けPLaMo、AIの電気と水",
   "try_today": "ChatGPTに「短い質問」と「長い資料の要約」をそれぞれ頼み、返ってくるまでの時間の差を比べてみる。軽い作業と重い作業でAIの負荷が違うことを体感し、目的に合った使い分けを考えるきっかけにする。",
