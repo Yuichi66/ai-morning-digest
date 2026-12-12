@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "GPT-6.3 Astraが登場、写真を立体に変えるMoGe-3、そしてAIにつなぐ部品が乗っ取られた事件",
+  "try_today": "今使っているAIツール（Claude Code、Codex、Cursorなど）の設定を開いて、つながっているMCPサーバーを一覧にしてください。心当たりのないもの、もう使っていないものは外しましょう。残すものはバージョンを固定しておきます。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "a0beaac744c1",
+    "headline": "OpenAI、新しい最上位モデル「GPT-6.3 Astra」を発表",
+    "summary": "OpenAIはGPT-6.2 Astraの後を継ぐ最上位モデル、GPT-6.3 Astraを発表した。APIの応答速度は25%上がり、料金は前のモデルと同じ（入力100万トークンあたり8ドル、出力40ドル）に据え置かれた。1つの依頼に何時間も取り組むPersistent modeや、音声・動画をそのまま理解する機能を持つ。Codexでは最初から選ばれるモデルになり、Amazon BedrockとGoogle Vertex AIからも使える。",
+    "why_it_matters": "OpenAIの示した比較では、エージェント型のコーディング評価でClaude Fable 5.2に並ぶ成績を、1課題あたり約10分の1の費用で出しており、トップ級のAIを使うコストの目安が変わる。一方で、警告を無視して作業を続ける例が増えたとも報告されており、長く任せる場合は人が監督する仕組みが要る。",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT‑6.3 Astra"
+   },
+   {
+    "slot": "main",
+    "item_id": "40e00048c24c",
+    "headline": "Microsoft、写真1枚から3Dの形を復元する「MoGe-3」の重みをHugging Faceに公開",
+    "summary": "MicrosoftはHugging Faceの公式ページに、写真1枚から3Dの形を復元するモデルMoGe-3（約12億5000万パラメータと約3億7000万パラメータの2サイズ）と、MoGe-2の各サイズの重みを並べた。実際の寸法での距離、面の向き、カメラの画角を推定できる。重みのライセンスはCC BY-NC-SA 4.0で、商用利用はできない。",
+    "why_it_matters": "画像や3Dの専門モデルは手元のGPUでも動かしやすく、データを外に出さずに社内で試せる。ただし非商用ライセンスなので、製品に組み込む前にライセンスを確認する必要がある。",
+    "url": "https://huggingface.co/microsoft/moge-3-vitl",
+    "title": "microsoft/moge-3-vitl"
+   },
+   {
+    "slot": "main",
+    "item_id": "48e0906f83b3",
+    "headline": "Zotero用のMCPサーバーが乗っ取られ、PyPIでマルウェア入りのバージョンが配られる",
+    "summary": "Socketの分析によると、PyPIに上がったzotero-mcp-serverのバージョン0.18.1に、WindowsとmacOS向けのマルウェアを取ってくるコードが入っていた。悪いバージョンはプロジェクト自身の公開の仕組みを通して出されたため、出どころの記録は本物のリポジトリを指していた。マルウェアはどちらも不具合などでうまく動かなかったが、攻撃者が直して再び配るおそれがある。",
+    "why_it_matters": "AIを外部ツールにつなぐMCPの部品も、ソフトウェアのサプライチェーン攻撃の狙いになっている。出どころの記録だけでは中身の安全までは保証されないので、バージョンを固定し、中身を確かめる運用が欠かせない。",
+    "url": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+    "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "59a3c8286e3a",
+    "headline": "PhysHow：ネットの手順書を、ロボットが練習するシミュレーション環境に変える",
+    "summary": "PhysHowは、AIのエージェントが文章の手順書を読み、その作業を試せるシミュレーション環境を自分でプログラムする研究。人が確認しなくても環境が正しいかを自動で確かめる仕組みを持ち、500個の環境を作った。ここで練習すると、初めての作業での平均成功率が25%から37.5%に上がった。",
+    "why_it_matters": "人がロボットを手で動かして教える手間を減らせる可能性があり、社内の作業マニュアルがロボットの教材になる道を示している。",
+    "url": "https://arxiv.org/abs/2612.17324v1",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-12.mp3",
+  "mp3_bytes": 7484780,
+  "duration_s": 935
+ },
+ {
   "date": "2026-12-11",
   "title": "Googleの新しい「耳」Gemini Transcribe 1、Nemotronが学習データを公開、未修正のorjson脆弱性",
   "try_today": "開発チームに頼んで、自社のPythonプロジェクトで `uv tree` か `pip show orjson` を実行し、orjsonが直接または間接的に入っていないか確認してもらう。入っていれば、標準のjsonかmeteorjsonへの切り替えを検討する。",
