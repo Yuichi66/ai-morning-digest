@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "AIはリーマン予想を解いたのか／作曲AIが手元のパソコンに／MediaTekのWi-Fiに大量の弱点",
+  "try_today": "昼休みに職場のWi-Fiルーターのメーカーと型番を確かめ、メーカーのサイトで新しいファームウェアが出ていないか、管理画面で自動更新が有効になっているかを確認する。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "05e71a1c0e21",
+    "headline": "OpenAIの社内モデル、拡張リーマン予想の証明を主張　Leanの検証をすべて通過",
+    "summary": "OpenAIは12月12日、公開リポジトリ「openai/math」に12本の原稿を追加した。その中には、すべての数体についてデデキントのゼータ関数の拡張リーマン予想を証明したとする原稿と、abc予想に関わる数の組に明示的な上限を与える原稿が含まれる。MIT数学科のサイトで公開された検証報告によると、約20万行のLeanによる証明は、ネットワークから切り離した環境での組み立て直しと複数の独立したカーネルチェッカーをすべて通過した。",
+    "why_it_matters": "本当なら数学史に残る成果で、AIの出力を機械で検証する流れを象徴する出来事でもある。ただし、Leanで書いた命題が論文の主張と同じ意味かどうかは検証されておらず、数学者による確認はこれからだ。",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+   },
+   {
+    "slot": "main",
+    "item_id": "e1a81779045a",
+    "headline": "ACE Music V1 Flash公開　Qwen3.5を土台に、歌入りの曲を手元で作るオープンウェイトモデル",
+    "summary": "ACE MusicがHugging Faceの公式組織アカウントで、歌詞と説明文から歌入りの曲を作るACE Music V1 Flashの重みを公開した。Qwen3.5の2Bベースモデルを、同じ層を繰り返し使うループ型に改造した点が特徴。公開元は8GBクラスのノートパソコン用GPUでも動き、最長約10分の曲を作れるとしている。重みはACE Music独自のコミュニティライセンス、コードはApache 2.0で提供されている。",
+    "why_it_matters": "中国のオープンウェイトモデルが、音楽生成のような別分野の土台として使われ始めている例だ。社外にデータを出さずに作曲AIを自社の環境で動かせる選択肢が広がる。",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "title": "ACE-Music/ACE-Music-V1-Flash"
+   },
+   {
+    "slot": "main",
+    "item_id": "3b0b58cb76cb",
+    "headline": "MediaTekのWi-Fi APドライバーにWPA2/WPA3認証すり抜けなど多数の弱点、メーカーと事前調整なしで公開",
+    "summary": "セキュリティ研究者のMohammed al-Ramadany氏がoss-securityで、GL.iNet、ASUS、Xiaomi、TP-Linkなどの標準ファームウェアに入っているMediaTekのmt_wifiドライバーの弱点を報告した。主な8件の中には、認証のすり抜け、推測しやすい乱数による鍵の復元、接続前のサービス妨害が含まれる。ほかに47件の問題も挙げられている。調べた製品イメージでは、主な問題の多くが修正されていない。",
+    "why_it_matters": "メーカーとの事前調整なしで公開されたため、利用者の側で早めに手を打つ必要がある。小さなオフィスや店舗で家庭用ルーターを使っている場合は、機種と更新状況を確かめたい。",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "65227f76a483",
+    "headline": "推論モデルが考えるのをやめる「思考の崩壊」は慣れによる自動化だった：OPSDの研究",
+    "summary": "on-policy self-distillation（OPSD）では、正解などのヒントを渡した自分のコピーを先生役にして学ぶ。そのため推論が短くなり、ときに正答率が急に落ちる。Tommaso Green氏らは、ヒントが長く答えに近いほど、特にモデル自身が書いた解答をヒントにしたときに崩壊が起きやすいことを示し、人間が練習で身につける自動化になぞらえて説明した。",
+    "why_it_matters": "速く答えるモデルほど難しい問題で失敗しやすくなるおそれを示している。また、生徒役が先生役のヒントを信じる癖まで受け継ぐため、悪意のあるヒントで誤った方向に育てられやすいというセキュリティ上の論点も挙げている。",
+    "url": "https://arxiv.org/abs/2612.17319v1",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-13.mp3",
+  "mp3_bytes": 8547308,
+  "duration_s": 1068
+ },
+ {
   "date": "2026-12-12",
   "title": "GPT-6.3 Astraが登場、写真を立体に変えるMoGe-3、そしてAIにつなぐ部品が乗っ取られた事件",
   "try_today": "今使っているAIツール（Claude Code、Codex、Cursorなど）の設定を開いて、つながっているMCPサーバーを一覧にしてください。心当たりのないもの、もう使っていないものは外しましょう。残すものはバージョンを固定しておきます。",
