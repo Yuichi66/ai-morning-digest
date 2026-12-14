@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "AI Morning Digest 12月14日：GPT-6.3 Astraはプログラムで映像を作る、監視特化のオープンウェイトモデル、開発システムを狙った不正アクセス",
+  "try_today": "ChatGPTのメモリ設定を開いて、何が保存されているかを確かめてください。仕事に関係のない情報や、出したくない情報があれば消しておきましょう。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "ae819e39d3f5",
+    "headline": "OpenAIのGPT-6.3 Astra、動画と3Dはプログラムを書いて作る",
+    "summary": "一般公開から約48時間で、OpenAIのGPT-6.3 Astraが2Dアニメや3Dモデリングを得意とすることがはっきりしてきました。Simon Willison氏が試したところ、Astraは参考画像を作ったあと、約1,635行のC++でアニメーションエンジンを自作し、30秒の動画を仕上げました。Blenderでのカカポの3D動画では、羽の質感が見事だった一方、動きの不自然さや脚の欠落といった限界も見えました。",
+    "why_it_matters": "映像がコードとして残るので、あとから直したり作り直したりしやすくなります。一方で、画風が似通いやすいことや、ChatGPTのメモリ機能が頼んでいない情報を持ち込むことには注意が必要です。",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+   },
+   {
+    "slot": "main",
+    "item_id": "81a68e9e8b5e",
+    "headline": "Grafana Labs、監視作業に特化したオープンウェイトモデル「Grafana O11y-1 Flash」を公開",
+    "summary": "Grafana Labsは、AlibabaのQwen3.8-27BをLoRAで追加学習したGrafana O11y-1 Flashを、Apache 2.0ライセンスでHugging Faceに公開しました。BF16とFP8の2種類があります。Grafana MCPサーバー経由で、ダッシュボードの作成、インシデントの調査、クエリの作成と説明をこなします。o11y-benchでは、20〜100倍大きいオープンウェイトモデルと同等の成績とされています。",
+    "why_it_matters": "医療や金融のように監視データを外部のAIサービスに送れない組織でも、自社の環境でAIによる調査支援を使えるようになります。中国発のオープンウェイトモデルを専門分野向けに作り直す流れを示す例でもあります。",
+    "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+    "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開"
+   },
+   {
+    "slot": "main",
+    "item_id": "e500068b225f",
+    "headline": "HashiCorp、社内CIシステムとHCP Terraformへの不正アクセスを公表",
+    "summary": "IBM傘下のHashiCorpは、ビルド・テスト・署名に使う社内CIシステムで悪意ある活動を見つけたこと、そしてHCP Terraformへの不正アクセスを発表しました。今のところ、署名鍵の漏洩やリリース済みソフトの改ざんの証拠は見つかっていません。ユーザーには、ログの確認、自動アップグレードの一時停止、公式配布元からのプロバイダー取得、dependency lock fileでの依存関係の固定を勧めています。",
+    "why_it_matters": "ソフトを作る工程そのものが狙われるサプライチェーン攻撃の典型例です。Terraformを使う組織は、推奨された対応をすぐに確かめる必要があります。",
+    "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+    "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "15ca86ee3007",
+    "headline": "Preferred Networks、不正アクセスの第2報　PFCPとプリロカは提供を一時停止",
+    "summary": "Preferred Networksは、開発者向けシステムのアカウントが不正に取得され、そこから侵入されたと第2報で明らかにしました。お客様情報を含むソースコードやファイルの一部が漏れた可能性があります。侵入が確認されたPFCPとプリロカは、提供を一時停止しています。",
+    "why_it_matters": "HashiCorpの件と同じく、開発用のシステムが入り口や標的になりました。開発者アカウントの管理を見直すきっかけになります。",
+    "url": "https://www.preferred.jp/ja/news/pr20261214",
+    "title": "当社システムへの不正アクセスに関するお知らせ（第２報）"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-14.mp3",
+  "mp3_bytes": 7882220,
+  "duration_s": 985
+ },
+ {
   "date": "2026-12-13",
   "title": "AIはリーマン予想を解いたのか／作曲AIが手元のパソコンに／MediaTekのWi-Fiに大量の弱点",
   "try_today": "昼休みに職場のWi-Fiルーターのメーカーと型番を確かめ、メーカーのサイトで新しいファームウェアが出ていないか、管理画面で自動更新が有効になっているかを確認する。",
