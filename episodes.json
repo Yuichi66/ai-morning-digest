@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "AIが「手を動かす」時代へ：Skydive、DeepSeek新モデル、Claude Codeの安全柵",
+  "try_today": "ブラウザの拡張機能の一覧（Firefoxならabout:addons、Chromeならchrome://extensions）を5分だけ開き、入れた覚えのないものや使っていないものを削除する。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "250fe17bbcbb",
+    "headline": "OpenAI「Skydive」：ChatGPTがMacをリアルタイムで操作",
+    "summary": "OpenAIはChatGPTのMac向けデスクトップアプリに、画面を見ながらクリックや入力を代行する「Skydive」を追加しました。スクリーンショットを繰り返し撮る方式ではなく画面を動画として流し続けて見るため、従来のコンピューター操作より10倍以上速いとしています。2026年12月14日から、ProとBusiness Premiumの利用者へ順次提供されています。",
+    "why_it_matters": "AIが「答える道具」から「実際に作業を代行する相棒」へと進み、任せた方が早い定型業務が大きく増えます。送信や削除の前に一時停止する仕組みなど、人が主導権を持ち続けるための設計も含まれています。",
+    "url": "https://openai.com/index/meet-skydive",
+    "title": "Meet Skydive"
+   },
+   {
+    "slot": "main",
+    "item_id": "6dd2adaed787",
+    "headline": "DeepSeek-V4.1-Flash-1214公開：並列ツール呼び出しで作業が速く",
+    "summary": "中国のDeepSeekが、7630億パラメーター・100万トークン文脈のオープンウェイトモデル「DeepSeek-V4.1-Flash-1214」をMITライセンスでHugging Faceに公開しました。複数のツールを同時に呼び出せるようになり、やり取りの往復が減って作業全体の時間が短くなったとしています。Terminal-Benchなど実務寄りの評価で前回の1017から大きくスコアを伸ばしました。",
+    "why_it_matters": "「作業するAI」の力が、自社環境で動かせる形で無料公開されました。機密データを外に出さずに使う選択肢や、有料サービスとのコスト比較の材料になります。",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   },
+   {
+    "slot": "main",
+    "item_id": "cdc4b529722d",
+    "headline": "Claude Code v2.1.347：危険な削除の拒否とレビュー効果の検証機能",
+    "summary": "AnthropicのコーディングエージェントClaude Codeが更新され、ホームフォルダやディスク全体を消す命令を拒否するチェックが入りました。オートモードが止めた操作を人が許可できるプロンプトや、過去のプルリクエストでコードレビューの効果を試す/eval-builder（ベータ）も追加されています。",
+    "why_it_matters": "AIに任せる範囲を広げるほど、取り返しのつかない失敗を防ぐ仕組みが重要になります。「やらせないこと」を先に決め、効果を実データで測るという考え方は、AI導入全般に応用できます。",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "title": "Claude Code v2.1.347"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "0c3acb00c174",
+    "headline": "銀行サポートを装う悪意あるFirefox拡張19件、Socketが報告",
+    "summary": "Socketは、Banco do Brasilの法人顧客を狙い、銀行の「診断ツール」を装ってパスワードやセッション情報、ワンタイムコードを盗むFirefox拡張19件を報告しました。サポートに頼まれたと思わせ、6桁の有効化コードで本物らしく見せる手口で、報告時点ですべて公式ストアに残っていました。",
+    "why_it_matters": "公式ストアにあることは安全の保証になりません。AIにプラグインや拡張を足す場面が増える今、許可する拡張を組織で決めておくことが重要です。",
+    "url": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed",
+    "title": "19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-15.mp3",
+  "mp3_bytes": 6335276,
+  "duration_s": 791
+ },
+ {
   "date": "2026-12-14",
   "title": "AI Morning Digest 12月14日：GPT-6.3 Astraはプログラムで映像を作る、監視特化のオープンウェイトモデル、開発システムを狙った不正アクセス",
   "try_today": "ChatGPTのメモリ設定を開いて、何が保存されているかを確かめてください。仕事に関係のない情報や、出したくない情報があれば消しておきましょう。",
