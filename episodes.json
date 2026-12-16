@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "Gemini Decision 2の「判断するAI」、小さな音声AI「Phonon」、Viteの脆弱性でAIツールの鍵が狙われる",
+  "try_today": "エンジニアのチームに、使っているViteのバージョン（Vite 7なら7.3.8以降か）と、開発サーバーを「--host」で外部公開していないかを今日確認してもらう。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "ff2380d1c077",
+    "headline": "Google DeepMind、文章を書かずに判断だけを返す「Gemini Decision 2」を発表",
+    "summary": "Google DeepMindは12月15日、テキスト・画像・音声・動画・PDFを入力に、はい/いいえ、選択肢、ルーブリック採点などの確率を一度に返す決定モデル「Gemini Decision 2」を発表した。API応答時間は120〜170ミリ秒で、料金は入力100万トークンあたり0.10ドル、出力は無料。Artificial Analysis Decision Indexで首位タイとしており、Google AI Studioで提供、Google Cloudではパブリックプレビュー。",
+    "why_it_matters": "問い合わせの振り分けや文書チェック、エージェントのルーティングなど「仕分け」業務を、生成AIより速く安く自動化できる選択肢が増えた。数字はGoogle自身の発表なので、自社データでの検証が必要。",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "title": "Gemini Decision 2: A frontier decision model"
+   },
+   {
+    "slot": "main",
+    "item_id": "a914997cff1f",
+    "headline": "Gradium、11.5MBから使える超小型の音声合成モデル「Phonon」3種をオープンウェイトで公開",
+    "summary": "Gradiumは英語専用のTTSモデルPhonon 4.5M、6.8M、13MをHugging Faceで公開した。最小モデルはダウンロード約11.5MBで、10月の前モデルより5倍以上小さく、Raspberry Pi 5やiPhone、ブラウザでも動作する。ライセンスはCC BY-NC 4.0で商用利用は不可。",
+    "why_it_matters": "通信なしで機器がその場でしゃべれるため、家電・車・おもちゃなどへの音声機能の組み込みやプライバシー面で選択肢が広がる。商用利用には別途Gradiumの企業向けモデルが必要。",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
+   },
+   {
+    "slot": "main",
+    "item_id": "ba501c9cb628",
+    "headline": "Viteの開発サーバーに悪用中の脆弱性、Claude CodeやCodexのログイン情報が標的に",
+    "summary": "StepSecurityによると、Viteの開発サーバーを--hostなどで外部公開していると、認証なしでファイル読み取りとコード実行が可能になる脆弱性CVE-2026-140097が実際に悪用されている。CISAは12月11日に既知の悪用脆弱性一覧に追加。攻撃はClaude Code、Codex、AntigravityなどAIコーディングツールの認証情報やSSH鍵、クラウド設定を狙う。",
+    "why_it_matters": "AIコーディングツールのログイン情報が新たな高価値の標的になっている。Vite 6.4.6/7.3.8以降などへの更新、--hostの見直し、露出していた場合の認証情報の作り直しが必要。",
+    "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+    "title": "Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "ba2aeecae33d",
+    "headline": "Multiverse ComputingのAsh、8GBのJetsonで実機ロボットアームを操作 学習はシミュレーションのみ",
+    "summary": "Multiverse Computingは、π0.5を約58%小型化したロボット向けモデルAshを、NVIDIA Jetson Orin Nano Super（8GB）上で動かし、SO-101アームでペンをマグに入れる作業や人へのスナック受け渡しをこなした。実機でのお手本はなく、MuJoCoのデジタルツインとNVIDIA Cosmosによる映像の描き直しでデータを作った。成功率は今後測定予定。",
+    "why_it_matters": "安価な基板とアームで、クラウドなし・実機デモなしでロボットに作業を覚えさせる道筋を示しており、現場導入のコストを下げる可能性がある。",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-16.mp3",
+  "mp3_bytes": 7971884,
+  "duration_s": 996
+ },
+ {
   "date": "2026-12-15",
   "title": "AIが「手を動かす」時代へ：Skydive、DeepSeek新モデル、Claude Codeの安全柵",
   "try_today": "ブラウザの拡張機能の一覧（Firefoxならabout:addons、Chromeならchrome://extensions）を5分だけ開き、入れた覚えのないものや使っていないものを削除する。",
