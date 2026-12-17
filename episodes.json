@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "AI Morning Digest 12月17日｜割り込めるGoogleの音声AI、Ai2の気候エミュレーター、防御専用のGemini Titanium",
+  "try_today": "Google AI StudioでGemini Live Duplex 1に英語で数分話しかけてみる。途中でわざと言い間違えて、相づちを打ったり割り込んで直したりする様子を自分の耳で確かめる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "1b0d3f6ab7d7",
+    "headline": "Google、聞きながら話せる全二重モデル「Gemini Live Duplex 1」と音声エージェント向け「Gemini Live 1」を発表",
+    "summary": "Googleは12月16日、声と映像でリアルタイムに会話するモデルを2つ発表した。Gemini Live 1は世界規模で使う音声エージェント向けの本番用モデルで、70以上の言語と2,000以上の声に対応する。Gemini Live Duplex 1はGoogle初の全二重モデルで、相づちを打ち、途中で割り込み、話しながらカメラの映像も見続ける。Artificial Analysisの音声対話の指標では総合1位。キャッシュされた入力は95%割引になる。",
+    "why_it_matters": "音声AIが、相手が話し終わるのを待つ形から、同時に聞いて話す形に進んだ。問い合わせ窓口や企画の壁打ちなど、声で使うAIの体験が大きく変わる可能性がある。",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+   },
+   {
+    "slot": "main",
+    "item_id": "d997c1ce2dcd",
+    "headline": "Ai2、大気・海・海氷をまとめて扱う気候エミュレーター「SamudrACE2-CM4」をApache 2.0で公開",
+    "summary": "Ai2（Allen Institute for AI）は、GFDLの気候モデルCM4.0をまねる気候エミュレーターSamudrACE2-CM4をHugging Faceで公開した。大気と陸はACE2.5、海と海氷はSamudraがもとになっていて、重みのファイルと推論用の設定が付いている。GPU1枚で動き、二酸化炭素が増える想定では最長139年分を計算できる。",
+    "why_it_matters": "オープンウェイトの公開がチャットのAIだけでなく科学の計算にも広がっていて、重い気候計算の代わりを手元で試せる。ただしAi2は研究用の道具だとしていて、業務の気候予測には使わないよう明記している。",
+    "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+    "title": "allenai/SamudrACE2-CM4"
+   },
+   {
+    "slot": "main",
+    "item_id": "49d14c1f92e5",
+    "headline": "Google、サイバー防御向けの最先端モデル「Gemini Titanium」を審査を通った相手だけに提供",
+    "summary": "Googleは12月16日、サイバーセキュリティに特化したGemini Titaniumを発表した。提供先は、サイバー防御プログラムFairwindの新しい枠Beaconで審査を通った重要インフラの運営者や同盟国の政府などに限られる。ChromeのチームはCodeMender経由で未知の弱点を140件見つけ、WizはRed Agentで手がかりから認証の突破まで15分でたどり着いた。",
+    "why_it_matters": "攻撃にも使えるほど強い防御用のAIを、使う相手を絞って届けるという提供の形を示している。プロンプトインジェクションへの耐性も評価項目に入っていて、AIエージェントを作る会社にとっても参考になる。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "9187144daec8",
+    "headline": "Redis、GitHub Actionsへの攻撃で秘密情報と顧客バックアップの一部が流出。署名の鍵も交換",
+    "summary": "12月14日、盗まれたGitHubの鍵を使って、Redisのリポジトリに秘密の鍵を抜き出すワークフローが加えられた。StepSecurityによると、エンジニア2人のアカウントが使われ、9つの公開リポジトリが狙われた。Redisは、入門向けの26のデータベースから8.4MBのバックアップが持ち出されたことを認めた。packages.redis.ioの署名の鍵は交換済みで、署名はAWS KMSで行う形に変えた。",
+    "why_it_matters": "開発を自動化するCIそのものが、サプライチェーン攻撃の入り口になった。GitHub Actionsを使う組織は、鍵の置き場所と承認のルールを見直す必要がある。",
+    "url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+    "title": "Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-17.mp3",
+  "mp3_bytes": 7387820,
+  "duration_s": 923
+ },
+ {
   "date": "2026-12-16",
   "title": "Gemini Decision 2の「判断するAI」、小さな音声AI「Phonon」、Viteの脆弱性でAIツールの鍵が狙われる",
   "try_today": "エンジニアのチームに、使っているViteのバージョン（Vite 7なら7.3.8以降か）と、開発サーバーを「--host」で外部公開していないかを今日確認してもらう。",
