@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "AIが出す「予想」、欧州発オープンウェイトMistral 5、Node.jsの緊急更新",
+  "try_today": "開発チームか委託先に「本番環境でNode.js 26系を使っているか」を確認し、使っていればNode.js 26.15.1以降への更新とコンテナの再ビルドを年末休み前に済ませる段取りを決める。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "98485e87b11c",
+    "headline": "Anthropic、Claudeが見つけた生物学の「予想」カタログ「Claude Conjectures」を公開",
+    "summary": "Anthropicは、Claudeのエージェントが公開ゲノムデータを分析して導いた、数百件の生物学的発見の候補を「Claude Conjectures」として公開した。各予想には主張・根拠・意義・研究の方向性が付き、社内の研究室では4件に予備的な裏付けが得られたという。あわせて最大1億ドルの助成プログラムを用意し、学術・非営利機関の研究者による検証を募る。",
+    "why_it_matters": "AIが根拠付きで仮説を大量に出し、人間が実験で確かめるという研究の分業を示した。失敗も含めた結果の公開を条件にしており、AIの仮説がどこまで当たるかを外部で測る材料にもなる。",
+    "url": "https://www.anthropic.com/conjectures",
+    "title": "Claude Conjectures"
+   },
+   {
+    "slot": "main",
+    "item_id": "ec20de4376ee",
+    "headline": "Mistral AI、NVIDIAと共同開発したオープンウェイト「Mistral 5 Nano / Flash」をプレビュー公開",
+    "summary": "Mistral AIは、MoE構成のオープンウェイトモデル「Mistral 5 Nano」（総パラメータ950億・アクティブ約70億）と「Mistral 5 Flash」（4220億・240億）をプレビューとして公開した。事前学習はNVIDIAのNemotronチームと共同で行い、Nanoは1枚のHopper世代GPUで動くとしている。ライセンスはMITを改変した独自のもので、MaaS事業や年間売上10億ドル超の組織は別途契約が必要。",
+    "why_it_matters": "米中以外から強力なオープンウェイトの選択肢が増え、機密データを自社環境で扱いたい企業の選択肢が広がる。一方、ライセンスの条件は事前の確認が必須。",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5 Nano and Flash"
+   },
+   {
+    "slot": "main",
+    "item_id": "4b80c21ffb61",
+    "headline": "Node.jsのJSON.parse()に重大な脆弱性、26系は26.15.1以降への更新を",
+    "summary": "Node.js 26系で、深く入れ子になった不正なJSONを読み込むとV8のパーサーでメモリ破壊が起き、認証なしにクラッシュや条件次第でリモートコード実行が可能になる脆弱性（CVSS 9.8）が修正された。研究者のTyler Nighswander氏がClaudeとAnthropic Researchと協力して報告した。npm依存関係の更新では直らず、ランタイム本体の更新とコンテナの再ビルドが必要。",
+    "why_it_matters": "日常的なJSONの受信処理が攻撃の入り口になるため、影響範囲が広い。AIを使った脆弱性発見が進むなか、パッチを当てる速さが防御力を左右する。",
+    "url": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+    "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "320a6dba163a",
+    "headline": "Claude Code v2.1.352、MCPツールの引数単位で許可ルールを設定可能に",
+    "summary": "Claude Codeの新バージョンでは、MCPツールの特定の引数に対してdenyやaskのルールを設定ファイルに書けるようになった。組織がプラグインを自社管理のマーケットプレイスにある確認済みのコピーへ切り替えられるpluginRedirects設定や、スタックされた複数ブランチをまとめてレビューする/code-review --stackも追加された。",
+    "why_it_matters": "コーディングエージェントに任せる範囲を、全部か無しかではなく細かく線引きできるようになり、企業で安全に使いやすくなる。",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "title": "Claude Code v2.1.352"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-18.mp3",
+  "mp3_bytes": 7195436,
+  "duration_s": 899
+ },
+ {
   "date": "2026-12-17",
   "title": "AI Morning Digest 12月17日｜割り込めるGoogleの音声AI、Ai2の気候エミュレーター、防御専用のGemini Titanium",
   "try_today": "Google AI StudioでGemini Live Duplex 1に英語で数分話しかけてみる。途中でわざと言い間違えて、相づちを打ったり割り込んで直したりする様子を自分の耳で確かめる。",
