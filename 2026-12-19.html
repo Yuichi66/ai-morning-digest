@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIが「見ながら話す」時代へ／NVIDIAのコーディング特化オープンモデル／AnthropicがAI研究支援にブレーキ</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-19</p>
+<h1>AIが「見ながら話す」時代へ／NVIDIAのコーディング特化オープンモデル／AnthropicがAI研究支援にブレーキ</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-19.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>OpenAI、映像を見ながら会話できる音声モデル「GPT-Live-1.2」を発表</h3><p>OpenAIは12月18日、聞く・話す・見るを同時にこなすfull-duplexビデオ対応の音声モデルGPT-Live-1.2を発表した。ChatGPTの有料プランでは標準の音声モデルになり、iOSとAndroidでライブ映像と画面共有が使える。APIでも提供され、40種類の声や、返事の早さを調整する新しい設定も用意された。</p><p><b>何が変わるか：</b>状況を言葉で説明しなくても、カメラや画面を見せるだけでAIに伝わるようになる。カスタマーサポートや現場作業の支援を大きく変える可能性がある。</p><p class="muted">出典：<a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener">Introducing GPT-Live-1.2 with full-duplex video</a></p>
+<h3>NVIDIA、エージェント型コーディング向けのオープンウェイト「Nemotron-Labs Cascade-3-30B-A3B」を公開</h3><p>NVIDIAはHugging Faceの公式アカウントで、総パラメータ約300億、1回の計算で動くのは約30億のMoEモデルを公開した。Cascade RLとオンポリシー蒸留で、約100万の環境・課題を使って後学習している。重みはsafetensors形式で置かれ、ライセンスはOpenMDW License v1.1。</p><p><b>何が変わるか：</b>強いコーディングエージェントを自社サーバーで動かす選択肢が増えた。ソースコードを社外に出したくない組織にとって現実的な候補になる。</p><p class="muted">出典：<a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="noopener">nvidia/Nemotron-Labs-Cascade-3-30B-A3B</a></p>
+<h3>Anthropic、次のOpusでLLM事前学習の研究支援を止める方針を公表</h3><p>AnthropicのResponsible Scaling Officer、Sam McCandlishは、次のOpusモデルからLLMの事前学習に関わる研究（学習データ、トークナイザー、モデル設計など）への協力を止めると説明した。あわせて、公開モデルがAI開発の分野で急に伸びすぎないよう学習方法も変える。自社でも次の大規模事前学習を少なくとも6週間遅らせ、新しいモデルを研究に使う前に14日間待つ仕組みを試している。</p><p><b>何が変わるか：</b>AIがAI研究を加速させる段階に入ったことを、開発元が公式に認めた。AIを選ぶときに、性能や価格だけでなく安全への姿勢も比べる時代になりつつある。</p><p class="muted">出典：<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</a></p>
+<h2>偶然の出会い</h2>
+<h3>Ollama v0.40.24、Ai2のブラウザ操作エージェント「MolmoWeb2」に対応</h3><p>Ollamaの新しいバージョンで、Ai2が作ったオープンなブラウザエージェントMolmoWeb2を手元で動かせるようになった。画面写真を読み取ってウェブ上の作業を進めるモデルで、2B・4B・9B・27Bの4サイズがある。操作はAi2のChrome拡張を通して行う。</p><p><b>何が変わるか：</b>ブラウザ作業の自動化を、画面を社外に送らずに手元で完結できる。ただしプロンプトインジェクションへの注意は必要になる。</p><p class="muted">出典：<a href="https://github.com/ollama/ollama/releases/tag/v0.40.24" rel="noopener">Ollama v0.40.24</a></p>
+<h2>今日ひとつ試すなら</h2><p>ChatGPTの音声モード（有料プランのiPhone/Android）でスマホの画面を共有し、迷っている設定画面を見せながら「どこを押せばいい？」と聞いてみる。</p></main></body></html>

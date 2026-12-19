@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "AIが「見ながら話す」時代へ／NVIDIAのコーディング特化オープンモデル／AnthropicがAI研究支援にブレーキ",
+  "try_today": "ChatGPTの音声モード（有料プランのiPhone/Android）でスマホの画面を共有し、迷っている設定画面を見せながら「どこを押せばいい？」と聞いてみる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "3aeade938fba",
+    "headline": "OpenAI、映像を見ながら会話できる音声モデル「GPT-Live-1.2」を発表",
+    "summary": "OpenAIは12月18日、聞く・話す・見るを同時にこなすfull-duplexビデオ対応の音声モデルGPT-Live-1.2を発表した。ChatGPTの有料プランでは標準の音声モデルになり、iOSとAndroidでライブ映像と画面共有が使える。APIでも提供され、40種類の声や、返事の早さを調整する新しい設定も用意された。",
+    "why_it_matters": "状況を言葉で説明しなくても、カメラや画面を見せるだけでAIに伝わるようになる。カスタマーサポートや現場作業の支援を大きく変える可能性がある。",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video"
+   },
+   {
+    "slot": "main",
+    "item_id": "034013e7bb1d",
+    "headline": "NVIDIA、エージェント型コーディング向けのオープンウェイト「Nemotron-Labs Cascade-3-30B-A3B」を公開",
+    "summary": "NVIDIAはHugging Faceの公式アカウントで、総パラメータ約300億、1回の計算で動くのは約30億のMoEモデルを公開した。Cascade RLとオンポリシー蒸留で、約100万の環境・課題を使って後学習している。重みはsafetensors形式で置かれ、ライセンスはOpenMDW License v1.1。",
+    "why_it_matters": "強いコーディングエージェントを自社サーバーで動かす選択肢が増えた。ソースコードを社外に出したくない組織にとって現実的な候補になる。",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+   },
+   {
+    "slot": "main",
+    "item_id": "1e81f7a864f1",
+    "headline": "Anthropic、次のOpusでLLM事前学習の研究支援を止める方針を公表",
+    "summary": "AnthropicのResponsible Scaling Officer、Sam McCandlishは、次のOpusモデルからLLMの事前学習に関わる研究（学習データ、トークナイザー、モデル設計など）への協力を止めると説明した。あわせて、公開モデルがAI開発の分野で急に伸びすぎないよう学習方法も変える。自社でも次の大規模事前学習を少なくとも6週間遅らせ、新しいモデルを研究に使う前に14日間待つ仕組みを試している。",
+    "why_it_matters": "AIがAI研究を加速させる段階に入ったことを、開発元が公式に認めた。AIを選ぶときに、性能や価格だけでなく安全への姿勢も比べる時代になりつつある。",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "f6d284ec76f0",
+    "headline": "Ollama v0.40.24、Ai2のブラウザ操作エージェント「MolmoWeb2」に対応",
+    "summary": "Ollamaの新しいバージョンで、Ai2が作ったオープンなブラウザエージェントMolmoWeb2を手元で動かせるようになった。画面写真を読み取ってウェブ上の作業を進めるモデルで、2B・4B・9B・27Bの4サイズがある。操作はAi2のChrome拡張を通して行う。",
+    "why_it_matters": "ブラウザ作業の自動化を、画面を社外に送らずに手元で完結できる。ただしプロンプトインジェクションへの注意は必要になる。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "title": "Ollama v0.40.24"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-19.mp3",
+  "mp3_bytes": 6930092,
+  "duration_s": 866
+ },
+ {
   "date": "2026-12-18",
   "title": "AIが出す「予想」、欧州発オープンウェイトMistral 5、Node.jsの緊急更新",
   "try_today": "開発チームか委託先に「本番環境でNode.js 26系を使っているか」を確認し、使っていればNode.js 26.15.1以降への更新とコンテナの再ビルドを年末休み前に済ませる段取りを決める。",
