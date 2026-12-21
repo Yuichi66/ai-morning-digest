@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mistral 5の衝撃、DeepSeekの裏方技術、そして開発現場を狙った攻撃</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-21</p>
+<h1>Mistral 5の衝撃、DeepSeekの裏方技術、そして開発現場を狙った攻撃</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-21.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Mistral 5 FlashとNanoがオープンウェイトで登場、100万トークンをGPU1枚で</h3><p>フランスのMistral AIが、NVIDIAと共同で事前学習したMistral 5シリーズの先行バージョン（Flash：総パラメータ約422B、Nano：約95B）をHugging Faceで公開した。Sebastian Raschka氏の解説によると、大半の層に線形アテンション（Gated DeltaProduct）を使い、そこにMoEを組み合わせることで、100万トークンの文脈を少ない計算量で扱えるという。ライセンスはMITをもとにした独自ライセンスで、年商10億ドルを超える企業やAIをサービスとして提供する事業者は、別途契約が必要になる。</p><p><b>何が変わるか：</b>NanoはH100 1枚で動く設計で、社外に出せない長い資料を自社環境のAIで扱う現実的な選択肢になる。ただし先行バージョンなので、ライセンス条件も含めて慎重に評価したい。</p><p class="muted">出典：<a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" rel="noopener">Mistral 5 Architecture Notes</a></p>
+<h3>DeepSeekの分散ファイルシステム3FS、KVキャッシュ専用の仕組みを次の開発ブランチで追加</h3><p>DeepSeekがMITライセンスで公開している分散ファイルシステム3FS（Fire-Flyer File System）が、改めて注目を集めている。開発中のvnextブランチでは、イレイジャーコーディングとKVキャッシュ専用クライアントが加わった。約300ノードの構成で約100PiBのKVキャッシュを保存し、DeepSeek-V4-Flashではキャッシュのヒット率が平均約95%に達するという。</p><p><b>何が変わるか：</b>AIの速さと費用は、モデルそのものだけでなく、データを出し入れする基盤で大きく変わる。オープンウェイトモデルを自社で安く速く動かすための裏方技術が、誰でも見られる形で公開されている。</p><p class="muted">出典：<a href="https://github.com/deepseek-ai/3fs" rel="noopener">3FS: High Performance Distributed Filesystem</a></p>
+<h3>1つのアカウントが20件のプルリクエストでgemini-cliのCIやVercel・Netlifyのプレビューに侵入</h3><p>StepSecurityによると、massimotest2028というアカウントが11のプロジェクトに20件のプルリクエストを出した。gemini-cliとgenesis-worldでは、workflow_runの設定を通じて攻撃コードが実行され、GEMINI_API_KEYなどが暗号化されたうえで公開アーティファクトに置かれた。supabaseやnodejs.orgなどのプレビュービルドでも、攻撃コードが動いたとみられる。</p><p><b>何が変わるか：</b>外部から届く提案を自動でテストする仕組みが、そのまま秘密情報を盗む通り道になった。AIエージェントを含む自動化の権限を絞り、鍵を作り直すことが急務になる。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack" rel="noopener">Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli&#x27;s CI and in Vercel and Netlify Preview Builds</a></p>
+<h2>偶然の出会い</h2>
+<h3>Geminiのチャットタイトルが、ログインなしで他人に見えていた</h3><p>セキュリティ研究者のPaul Koeck氏は、Geminiのリアルタイム更新の仕組みを使うと、ログインしなくても他のユーザーのチャットタイトルや仮名IDを受け取れたと報告した。会話の本文やGeminiの回答は含まれていなかった。Googleはすでに修正しており、31,337ドルの報奨金を支払った。</p><p><b>何が変わるか：</b>タイトルだけでも、相談の中身や仕事の機密は推測できてしまう。会社の機密は、会社が認めたAIサービスだけで扱うのが基本だ。</p><p class="muted">出典：<a href="https://paul.koeck.dev/writeups/gemini-chat-titles" rel="noopener">I got a live feed of everyone&#x27;s Gemini chat titles</a></p>
+<h2>今日ひとつ試すなら</h2><p>年末年始の休みに入る前に、自社のGitHubで外部のプルリクエストをきっかけに動くCIやプレビュービルドを一覧にしましょう。そのうえで、そこから秘密の鍵（APIキーなど）が使えないかを担当者に確認してください。</p></main></body></html>

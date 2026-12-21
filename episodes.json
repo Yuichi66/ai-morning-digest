@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Mistral 5の衝撃、DeepSeekの裏方技術、そして開発現場を狙った攻撃",
+  "try_today": "年末年始の休みに入る前に、自社のGitHubで外部のプルリクエストをきっかけに動くCIやプレビュービルドを一覧にしましょう。そのうえで、そこから秘密の鍵（APIキーなど）が使えないかを担当者に確認してください。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "a219fa2fe888",
+    "headline": "Mistral 5 FlashとNanoがオープンウェイトで登場、100万トークンをGPU1枚で",
+    "summary": "フランスのMistral AIが、NVIDIAと共同で事前学習したMistral 5シリーズの先行バージョン（Flash：総パラメータ約422B、Nano：約95B）をHugging Faceで公開した。Sebastian Raschka氏の解説によると、大半の層に線形アテンション（Gated DeltaProduct）を使い、そこにMoEを組み合わせることで、100万トークンの文脈を少ない計算量で扱えるという。ライセンスはMITをもとにした独自ライセンスで、年商10億ドルを超える企業やAIをサービスとして提供する事業者は、別途契約が必要になる。",
+    "why_it_matters": "NanoはH100 1枚で動く設計で、社外に出せない長い資料を自社環境のAIで扱う現実的な選択肢になる。ただし先行バージョンなので、ライセンス条件も含めて慎重に評価したい。",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "title": "Mistral 5 Architecture Notes"
+   },
+   {
+    "slot": "main",
+    "item_id": "dc955f0de454",
+    "headline": "DeepSeekの分散ファイルシステム3FS、KVキャッシュ専用の仕組みを次の開発ブランチで追加",
+    "summary": "DeepSeekがMITライセンスで公開している分散ファイルシステム3FS（Fire-Flyer File System）が、改めて注目を集めている。開発中のvnextブランチでは、イレイジャーコーディングとKVキャッシュ専用クライアントが加わった。約300ノードの構成で約100PiBのKVキャッシュを保存し、DeepSeek-V4-Flashではキャッシュのヒット率が平均約95%に達するという。",
+    "why_it_matters": "AIの速さと費用は、モデルそのものだけでなく、データを出し入れする基盤で大きく変わる。オープンウェイトモデルを自社で安く速く動かすための裏方技術が、誰でも見られる形で公開されている。",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "title": "3FS: High Performance Distributed Filesystem"
+   },
+   {
+    "slot": "main",
+    "item_id": "9b8486ecb5e0",
+    "headline": "1つのアカウントが20件のプルリクエストでgemini-cliのCIやVercel・Netlifyのプレビューに侵入",
+    "summary": "StepSecurityによると、massimotest2028というアカウントが11のプロジェクトに20件のプルリクエストを出した。gemini-cliとgenesis-worldでは、workflow_runの設定を通じて攻撃コードが実行され、GEMINI_API_KEYなどが暗号化されたうえで公開アーティファクトに置かれた。supabaseやnodejs.orgなどのプレビュービルドでも、攻撃コードが動いたとみられる。",
+    "why_it_matters": "外部から届く提案を自動でテストする仕組みが、そのまま秘密情報を盗む通り道になった。AIエージェントを含む自動化の権限を絞り、鍵を作り直すことが急務になる。",
+    "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+    "title": "Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli's CI and in Vercel and Netlify Preview Builds"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "a0e914825c36",
+    "headline": "Geminiのチャットタイトルが、ログインなしで他人に見えていた",
+    "summary": "セキュリティ研究者のPaul Koeck氏は、Geminiのリアルタイム更新の仕組みを使うと、ログインしなくても他のユーザーのチャットタイトルや仮名IDを受け取れたと報告した。会話の本文やGeminiの回答は含まれていなかった。Googleはすでに修正しており、31,337ドルの報奨金を支払った。",
+    "why_it_matters": "タイトルだけでも、相談の中身や仕事の機密は推測できてしまう。会社の機密は、会社が認めたAIサービスだけで扱うのが基本だ。",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "title": "I got a live feed of everyone's Gemini chat titles"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-21.mp3",
+  "mp3_bytes": 6463340,
+  "duration_s": 807
+ },
+ {
   "date": "2026-12-20",
   "title": "Metaの「手元で動くAI」Muse Glimmer 1.5、Ollamaが即対応、1Passwordが偽面接から侵入された事件",
   "try_today": "Ollamaの公式サイトのモデル一覧を開いて、自分のパソコン（MacやGPU付きPC）で動かせそうなモデルを一つ探してみる。たとえばMuse Glimmer 1.5を選び、そのライセンスのページも確認する。",
