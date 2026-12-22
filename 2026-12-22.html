@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claude 5.6登場、手元AIが4倍速に、守る側専用のGPT-6.2 Cyber</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-22</p>
+<h1>Claude 5.6登場、手元AIが4倍速に、守る側専用のGPT-6.2 Cyber</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-22.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Anthropic、Claude Opus 5.6とSonnet 5.6を公開　価格据え置きで性能と正直さが向上</h3><p>Anthropicは12月21日、Claude Opus 5.6とClaude Sonnet 5.6を発表した。価格は前のモデルと同じ（Opus 5.6は入力$4／出力$20、Sonnet 5.6は$2／$10、いずれも100万トークンあたり）で、Opus 5.6はFrontierCode 2.0で57.6%（Opus 5.5は47.3%）を記録した。Sonnet 5.6は無料プランの標準モデルになり、有料プランは1月3日まで使用量が最大2倍になる。一方で、生物・サイバー・暗号・LLM事前学習研究などの依頼を止める仕組みが厳しくなった。</p><p><b>何が変わるか：</b>値段は変わらずに、性能と、テストで漏れた答えを黙って使わない誠実さが上がった。業務の任せ先として選びやすくなる一方、専門分野では依頼が止められる場合があるため、別のモデルも使えるようにしておく必要がある。</p><p class="muted">出典：<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener">Opus 5.6 and Sonnet 5.6</a></p>
+<h3>Liquid AI、LFM3向け下書きモデルDFlash2を公開　スマホで最大4.5倍速</h3><p>Liquid AIは、小型モデルLFM3-1.7BとLFM3-VL-2B向けに、投機的デコーディング用の下書きモデル（ドラフター）DFlash2を公開した。重みはHugging Faceにあり、ライセンスは同社独自のlfm1.0。Apple M5 Maxで約3.4倍、Galaxy S26 Ultraで約4.5倍速くなり、出力の中身は本体モデル単独のときと変わらない。</p><p><b>何が変わるか：</b>手元の機器で動くAIの弱点だった「遅さ」を、品質を落とさずに解消する。社外にデータを出せない職場でも、AIを使える範囲が広がる。</p><p class="muted">出典：<a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" rel="noopener">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</a></p>
+<h3>OpenAI、脆弱性研究向けのGPT-6.2 Cyberを発表　守る側向けプログラムDaybreak Redで提供</h3><p>OpenAIは、脆弱性を見つけ、攻撃が成り立つかを確かめ、パッチまで書くセキュリティ専用モデルGPT-6.2 Cyberを発表した。ソースコードのない実行ファイルやファームウェアも解析でき、ExploitBench Plusでは82.7%で任意のコードを実行させることに成功した。提供先は選ばれた企業が入るDaybreak Redに限られ、Amazon Bedrockからも使える。</p><p><b>何が変わるか：</b>守る側の人手不足をAIで補う流れが本格化している。強力な能力を身元の確かな相手にだけ渡すやり方は、各社に共通する方針になりつつある。</p><p class="muted">出典：<a href="https://openai.com/index/introducing-gpt-6-2-cyber" rel="noopener">Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</a></p>
+<h2>偶然の出会い</h2>
+<h3>skills.shに偽のエージェント用スキル約9,100個　Windowsを狙う情報窃取マルウェア</h3><p>JFrog Security Researchは、コーディングエージェント向けスキルの公開サイトskills.shで、人気スキルに名前を似せた偽物が大量に公開され、インストール数の水増しでランキング上位に押し上げられていたと報告した。スキルは導入直後にスクリプトを実行させ、Windows上でブラウザのパスワードやCookie、暗号資産ウォレットなどを盗む。攻撃はまだ続いているという。</p><p><b>何が変わるか：</b>AIエージェントが指示に素直に従う性質が、ソフトウェアサプライチェーンの新たな弱点になっている。スキルはプログラムそのものとして扱い、導入する前に中身を確かめる必要がある。</p><p class="muted">出典：<a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" rel="noopener">4k malicious agent skills on skills.sh deliver a Windows infostealer</a></p>
+<h2>今日ひとつ試すなら</h2><p>無料プランでもかまわないので、Claude Sonnet 5.6に社内の長めの資料（報告書や契約書など）を読ませ、「数字や事実が食い違っている所を挙げて」と頼んでみる。そのうえで、自分で確認した結果と比べる。</p></main></body></html>
