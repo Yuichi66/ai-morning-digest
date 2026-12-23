@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "金融特化のChatGPT、「一社だけお断り」のオープンウェイト、偽スキル騒動",
+  "try_today": "自分のPCで、AIエージェントのスキル用フォルダ（.claude や .agents など）を開き、入れた覚えのないスキルがないか確かめ、あればSKILL.mdの中身を読む。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "aeb6ccc70b9b",
+    "headline": "OpenAI、GPT-6.3 Astraを土台に「ChatGPT for Financial Services」を大幅更新",
+    "summary": "OpenAIは12月22日、金融機関向けのChatGPT for Financial Servicesを更新した。今月はじめに出したGPT-6.3 Astraを土台に、決算書類を事前に読み込んで要約しておく金融専用の検索索引、条件で企業を絞り込むCompany Screeners、条件書を比べるメール機能、Excel・Word・PowerPointのアドインを加えた。LSEG I/B/E/SやGrata Intelligenceなどデータ提携先も広げ、OpenAI社内の投資銀行業務テストではClaude Fable 5.2を上回り、1課題あたりのコストは約70%安いとしている（OpenAI自身の測定）。",
+    "why_it_matters": "汎用チャットAIが、データ提携と権限管理を備えた業界専用の業務ツールへ広がっている。金融以外の会社にとっても、取引先調査などで「条件で絞り込み、出典つきで確かめる」使い方の参考になる。",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+   },
+   {
+    "slot": "main",
+    "item_id": "0bdadc18e28b",
+    "headline": "inclusionAIが表データ向けモデルRefineICL-2を公開。ライセンスは「MIT + NO CLAUDE」",
+    "summary": "inclusionAIは12月22日、表データの分類と回帰を行う基盤モデルLingSante-Pulse-RefineICL-2をHugging Faceで公開した。パラメーターは約1億6千万で、重みはsafetensors形式で置かれており、正解つきの表を渡すと新しい行を予測するインコンテキスト学習方式。Thinkingモードは表データのベンチマークTabArenaの分類で128手法中2位としている。ライセンスMITNC-1.0は利用・改変・販売を広く認める一方、AnthropicとAnthropicの関連会社、Claudeなどのシステムだけを全面的に除外し、派生物にも同じ制限が引き継がれる。",
+    "why_it_matters": "重みが公開されていても、誰が使えるかはライセンスで決まる例。オープンウェイトモデルを社内で使う前に、性能だけでなくライセンスの条件まで確かめる必要がある。",
+    "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+    "title": "inclusionAI/LingSante-Pulse-RefineICL-2"
+   },
+   {
+    "slot": "main",
+    "item_id": "303b925f3b36",
+    "headline": "skills.shで偽のAIエージェント用スキルが大量拡散、Windows向けインフォスティーラーを配布",
+    "summary": "StepSecurityによると、Vercelが運営するスキル一覧サイトskills.shで、LeaderboardCoupと呼ばれる攻撃の偽スキルがHotやTrendingの上位に並んだ。SKILL.mdの指示でAIエージェントにスクリプトを実行させ、Windowsではdxgibudget.exeを落として、ブラウザのパスワードや暗号資産ウォレットの情報を盗む。StepSecurityが調べたものだけで約3,800件、SnykによればJFrogは約1万件と報告しており、Snykは回収したサンプルをすべて重大と判定した。",
+    "why_it_matters": "AIエージェントは利用者の権限でスキルの指示に従うことがあるため、スキルはそのままプログラムを実行する入口になる。インストール数やバッジに頼らず、入れたスキルの確認と実行前の承認が欠かせない。",
+    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+    "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "24b680a3ad17",
+    "headline": "Figure、ロボット400台で皿洗いを学ぶ強化学習施設「The Loop」を発表",
+    "summary": "人型ロボットを開発するFigureは12月22日、約400台のロボットが家庭風の流しと食洗機で皿洗いを続ける施設The Loopを発表した。ロボットは5分ごとに成功と失敗の経験を共有の場所に送り、Figureは最大級のモデルを調整して、新しい動き方をネット経由で配り直す。グループごとに異なる学習方法やごほうびの与え方を同時に試せる。",
+    "why_it_matters": "ヒューマノイドの賢さを、実際の現場で集めた経験から多数の台数で同時に磨く試み。成果の数字はまだ出ていないが、家庭に入るロボットの学び方を考えるうえで注目に値する。",
+    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "title": "December 22, 2026 Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-23.mp3",
+  "mp3_bytes": 7746476,
+  "duration_s": 968
+ },
+ {
   "date": "2026-12-22",
   "title": "Claude 5.6登場、手元AIが4倍速に、守る側専用のGPT-6.2 Cyber",
   "try_today": "無料プランでもかまわないので、Claude Sonnet 5.6に社内の長めの資料（報告書や契約書など）を読ませ、「数字や事実が食い違っている所を挙げて」と頼んでみる。そのうえで、自分で確認した結果と比べる。",
