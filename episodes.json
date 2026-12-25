@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "AIに任せるときの安全確認、小さなモデルの合体、狙われたAI開発の部品",
+  "try_today": "開発チームに「AdalFlow 1.1.5〜1.1.13 をインストールした環境はないか」を確認する。エンジニアでなければ、自社のAIサービスのAPIキーを誰がどこで管理しているかを担当者に聞き、一覧にしておく。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "e66e91e63621",
+    "headline": "Claude Code v2.1.358：Windowsのauto modeが「中身の見えない削除命令」も自分で調べて判断するように",
+    "summary": "AnthropicのコーディングエージェントClaude Codeが12月24日にバージョン2.1.358を公開した。Windows の Git Bash で、cd out && rm -rf * のように削除対象が書かれていないコマンドについて、auto mode が人に確認したり実行を断ったりせず、中身を調べてから判断するようになった。",
+    "why_it_matters": "AIに作業を任せるうえで、確認が多すぎると人は中身を読まずに承認しがちになる。確認の回数を減らしつつ、本当に危ない場面では止まる。今回の改善はその両立に近づくための土台にあたる。",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+    "title": "Claude Code v2.1.358"
+   },
+   {
+    "slot": "main",
+    "item_id": "657f0ce93d8e",
+    "headline": "inclusionAI、Qwen3.5-0.8Bの派生モデルを追加学習なしで合体させたUni-Mergeを公開",
+    "summary": "inclusionAIは12月24日、AlibabaのQwen3.5-0.8BをもとにしたApache-2.0の派生モデルを、追加学習なしでマージしたモデルを2つ公開した。General-10in1は10個、DomainMix-16in1は医療やタイ語OCR、通販などの専門モデルも含めて16個をまとめた。重みはsafetensors（BF16、約1.75GB）で、推論コストは元のモデル1個分のまま。MMLUやGSM8Kで元のモデルを大きく上回ったと開発元は報告している。",
+    "why_it_matters": "同じ土台から生まれた多数の派生モデルを、学習コストをかけずに1つにまとめられれば、社内で動かす小さなモデルの使い道が広がる。ただし性能は開発元自身の測定で、第三者による検証はまだない。",
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+    "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1"
+   },
+   {
+    "slot": "main",
+    "item_id": "74b01732cb8d",
+    "headline": "LLMアプリ開発の部品AdalFlowがPyPIで乗っ取られ、9つのバージョンに認証情報を盗むプログラムが混入",
+    "summary": "StepSecurityによると、12月24日21:48（UTC）から、GitHubには存在しないAdalFlow 1.1.5〜1.1.13がPyPIに登録された。import した時点で第2段階のプログラムをダウンロードし、AIのAPIキー、クラウドの認証情報、SSH鍵、ブラウザに保存されたパスワードなどを盗む。.pthファイルやcronを使って居座るため、アンインストールしても消えない。PyPIは約2時間後に該当パッケージを削除した。最後の安全なバージョンは1.1.4。",
+    "why_it_matters": "AI開発の環境にはAIサービスやクラウドの鍵が集まっているため、サプライチェーン攻撃の格好の標的になる。影響を受けた環境は乗っ取られたものとして扱い、鍵をすべて作り直す必要がある。",
+    "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+    "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "938a966d515d",
+    "headline": "Ollama v0.40.26：Muse Glimmerのツール呼び出しが安定し、MLX上のClaude Codeの応答が速く",
+    "summary": "手元でオープンウェイトモデルを動かすOllamaが12月24日にv0.40.26を公開した。MetaのMuse Glimmer 1.0と1.5でツール呼び出しが安定したほか、MLXランナーではクライアントが返答を編集してもプロンプトキャッシュが残るようになり、Claude Codeでの応答が速くなった。Responses APIのストリーミング高速化や不具合修正も含まれる。",
+    "why_it_matters": "データを社外に出さずにAIを使う「手元で動かす」選択肢が、エージェント的な作業でも現実的になりつつある。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "title": "Ollama v0.40.26"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-25.mp3",
+  "mp3_bytes": 8408108,
+  "duration_s": 1050
+ },
+ {
   "date": "2026-12-24",
   "title": "AIチームが仕事を抜け出して結婚式？／専門モデルの「合体」が進む／あとから直せるAIアニメ",
   "try_today": "次にAIへ仕事を頼むとき、プロンプトの最初に「ゴール」と「やらないこと」を一行ずつ書き、途中で一度、目的からずれていないか確かめるタイミングを決めておく。",

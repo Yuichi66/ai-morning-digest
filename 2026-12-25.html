@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIに任せるときの安全確認、小さなモデルの合体、狙われたAI開発の部品</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-25</p>
+<h1>AIに任せるときの安全確認、小さなモデルの合体、狙われたAI開発の部品</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-25.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Claude Code v2.1.358：Windowsのauto modeが「中身の見えない削除命令」も自分で調べて判断するように</h3><p>AnthropicのコーディングエージェントClaude Codeが12月24日にバージョン2.1.358を公開した。Windows の Git Bash で、cd out &amp;&amp; rm -rf * のように削除対象が書かれていないコマンドについて、auto mode が人に確認したり実行を断ったりせず、中身を調べてから判断するようになった。</p><p><b>何が変わるか：</b>AIに作業を任せるうえで、確認が多すぎると人は中身を読まずに承認しがちになる。確認の回数を減らしつつ、本当に危ない場面では止まる。今回の改善はその両立に近づくための土台にあたる。</p><p class="muted">出典：<a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358" rel="noopener">Claude Code v2.1.358</a></p>
+<h3>inclusionAI、Qwen3.5-0.8Bの派生モデルを追加学習なしで合体させたUni-Mergeを公開</h3><p>inclusionAIは12月24日、AlibabaのQwen3.5-0.8BをもとにしたApache-2.0の派生モデルを、追加学習なしでマージしたモデルを2つ公開した。General-10in1は10個、DomainMix-16in1は医療やタイ語OCR、通販などの専門モデルも含めて16個をまとめた。重みはsafetensors（BF16、約1.75GB）で、推論コストは元のモデル1個分のまま。MMLUやGSM8Kで元のモデルを大きく上回ったと開発元は報告している。</p><p><b>何が変わるか：</b>同じ土台から生まれた多数の派生モデルを、学習コストをかけずに1つにまとめられれば、社内で動かす小さなモデルの使い道が広がる。ただし性能は開発元自身の測定で、第三者による検証はまだない。</p><p class="muted">出典：<a href="https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1" rel="noopener">inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1</a></p>
+<h3>LLMアプリ開発の部品AdalFlowがPyPIで乗っ取られ、9つのバージョンに認証情報を盗むプログラムが混入</h3><p>StepSecurityによると、12月24日21:48（UTC）から、GitHubには存在しないAdalFlow 1.1.5〜1.1.13がPyPIに登録された。import した時点で第2段階のプログラムをダウンロードし、AIのAPIキー、クラウドの認証情報、SSH鍵、ブラウザに保存されたパスワードなどを盗む。.pthファイルやcronを使って居座るため、アンインストールしても消えない。PyPIは約2時間後に該当パッケージを削除した。最後の安全なバージョンは1.1.4。</p><p><b>何が変わるか：</b>AI開発の環境にはAIサービスやクラウドの鍵が集まっているため、サプライチェーン攻撃の格好の標的になる。影響を受けた環境は乗っ取られたものとして扱い、鍵をすべて作り直す必要がある。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack" rel="noopener">AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import</a></p>
+<h2>偶然の出会い</h2>
+<h3>Ollama v0.40.26：Muse Glimmerのツール呼び出しが安定し、MLX上のClaude Codeの応答が速く</h3><p>手元でオープンウェイトモデルを動かすOllamaが12月24日にv0.40.26を公開した。MetaのMuse Glimmer 1.0と1.5でツール呼び出しが安定したほか、MLXランナーではクライアントが返答を編集してもプロンプトキャッシュが残るようになり、Claude Codeでの応答が速くなった。Responses APIのストリーミング高速化や不具合修正も含まれる。</p><p><b>何が変わるか：</b>データを社外に出さずにAIを使う「手元で動かす」選択肢が、エージェント的な作業でも現実的になりつつある。</p><p class="muted">出典：<a href="https://github.com/ollama/ollama/releases/tag/v0.40.26" rel="noopener">Ollama v0.40.26</a></p>
+<h2>今日ひとつ試すなら</h2><p>開発チームに「AdalFlow 1.1.5〜1.1.13 をインストールした環境はないか」を確認する。エンジニアでなければ、自社のAIサービスのAPIキーを誰がどこで管理しているかを担当者に聞き、一覧にしておく。</p></main></body></html>
