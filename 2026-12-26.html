@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>巨大でも軽い中国発Ling-3.3-flash、DeepSeekが画像検索、Proxmoxの深刻な穴</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-26</p>
+<h1>巨大でも軽い中国発Ling-3.3-flash、DeepSeekが画像検索、Proxmoxの深刻な穴</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-26.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>inclusionAI、文字も画像も動画も読むオープンウェイト大型モデル「Ling-3.3-flash」をMITライセンスで公開</h3><p>中国のinclusionAIが、MoE構成で総パラメータ5600億・1トークンあたり約250億だけが動くマルチモーダルモデルLing-3.3-flashをHugging Faceで公開した。扱える文脈は100万トークンで、考えてから答えるモードは初期設定でオン、リクエストごとにオフにもできる。返事を速くする投機的デコーディング用の補助モデルLing-3.3-flash-dsparkも同時に公開され、SGLangとvLLMで動かせる。</p><p><b>何が変わるか：</b>商用でも自由に使えるMITライセンスで、画像も読める大型モデルを自社環境で動かすという選択肢が増えた。外部サービスに社外秘のデータを出したくない企業には、現実的な候補になる。</p><p class="muted">出典：<a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" rel="noopener">inclusionAI/Ling-3.3-flash</a></p>
+<h3>DeepSeek、検索APIに画像検索を追加　文章からも画像からも探せて料金は文章検索と同じ</h3><p>DeepSeekは12月25日、自社製検索エンジンを外部から使える検索APIに画像検索を加えた。文章で画像を探すやり方と、画像を渡して似た画像を探すやり方があり、画像の一部分だけを指定して探すこともできる。結果は画像と文章の両方で返り、料金は文章検索と同じ。</p><p><b>何が変わるか：</b>AIエージェントが写真や図から調べものを始められるようになり、DeepSeekはモデルだけでなく周辺の道具も揃える方向へ進んでいる。</p><p class="muted">出典：<a href="https://api-docs.deepseek.com/updates/" rel="noopener">DeepSeek API の更新</a></p>
+<h3>Proxmox VEのコンソール部品spicetermに深刻な穴　コンテナ1つの利用者がホストをrootで操作できるおそれ</h3><p>StepSecurityによると、spicetermが画面サイズの値をきちんと確かめていなかったため、ヒープバッファオーバーフローが起きる。コンテナ1つのコンソール権限を持つ利用者が、ホストでroot権限のコードを実行できるおそれがある。VulnCheckの評価はCVSS 9.9で、spiceterm 3.4.3で修正済みだが、Proxmox VE 8と7では修正済みの部品が見つかっていない。</p><p><b>何が変わるか：</b>1台のサーバーを複数の部署や顧客で共有している環境では、1人の利用者から全体へ被害が広がりかねない。AIを自社で動かす土台の守りとして、年末年始のうちに更新と権限の見直しをしておきたい。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root" rel="noopener">Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host</a></p>
+<h2>偶然の出会い</h2>
+<h3>条件をそろえて比べると、動画モデルを土台にしたロボットAI（WAM）が言語モデル土台（VLA）に多くの課題で勝つ</h3><p>Qwen3-VL-8BとWan2.2-TI2V-5Bの上に、まったく同じ作りの動作担当を載せ、同じデータで学習させて比べた。動画を土台にしたW-WAMは114課題のうち62課題で勝ち、条件を崩したテストや実機の試験でも上回った。強さの源は、学習中に先の映像を予想する練習にあった。</p><p><b>何が変わるか：</b>ロボットの頭脳を選ぶとき、「先読みの練習」が効くという手がかりになる。工場や倉庫での導入を考えるときの物差しになる。</p><p class="muted">出典：<a href="https://arxiv.org/abs/2612.41454v1" rel="noopener">WAM Beats VLA on Most Tasks in a Controlled Comparison</a></p>
+<h2>今日ひとつ試すなら</h2><p>身の回りにある名前の分からない物を1つスマートフォンで撮って、画像検索にかけてみる。文字で探すときとの違いを体験し、AIに画像検索を任せられそうな仕事を1つ考えてみる。</p></main></body></html>
