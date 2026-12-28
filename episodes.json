@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Geminiに「暗号破り禁止」の安全対策、LLM-jpの科学特化モデル、TelegramのTinyASR",
+  "try_today": "社内で使っているAIツール（GeminiやChatGPTなど）の利用規約にある「禁止されている使い方」の一覧を5分読み、自分の業務に関わる制限がないか確かめる。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "7ae5d5093d75",
+    "headline": "Google DeepMind、Geminiに暗号解読を手伝わせない専用の安全対策",
+    "summary": "Google DeepMindは12月27日、最新のGeminiモデル（CarbonとNeon）に、広く使われている暗号方式の解読や、暗号の前提となる数学的仮定を崩す手助けを止める安全対策を入れると発表した。生成AI禁止利用ポリシーにも明記する。一方で、耐量子暗号への移行、セキュリティレビュー、教育、証明の検証といった防御や研究の用途は引き続き使える。",
+    "why_it_matters": "AIを使った暗号解読が進み、今の暗号は想定より早く弱くなるおそれがある。企業は耐量子暗号への移行計画を立てるとともに、セキュリティ業務でAIを使うときは、ツールによって断られる範囲が違う点を前提にしておく必要がある。",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "title": "Dedicated cryptanalysis safeguards for Gemini"
+   },
+   {
+    "slot": "main",
+    "item_id": "d178ad92c55f",
+    "headline": "LLM-jp、科学・数学・医療に強い推論モデル sci-llm-jp-4-8b-thinking をApache 2.0で公開",
+    "summary": "国立情報学研究所の大規模言語モデル研究開発センターが中心となるLLM-jpが、llm-jp-4-8b-baseを土台に約1500億トークンの日英の学術テキストで継続事前学習し、SFTと強化学習を2段階ずつ重ねた8B規模の推論モデルを公開した。SciBench v1.1の平均は65.8で、Qwen3-8B（thinking）の60.6を上回るが、Qwen3.5-9Bの73.7には届かない。GPQA Diamondは英語68.5、日本語68.6。重みはBF16のsafetensorsで公開されている。",
+    "why_it_matters": "日本の公的研究機関による、商用でも使いやすいライセンスの研究向けモデルで、社外に出せない研究資料を自社の環境で扱える。日本語の科学問題でも英語とほぼ同じ性能が出ている点も大きい。",
+    "url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+    "title": "llm-jp/sci-llm-jp-4-8b-thinking"
+   },
+   {
+    "slot": "main",
+    "item_id": "a165e9e9cd9a",
+    "headline": "Telegram、端末だけで動く多言語音声認識 TinyASR をHugging Faceで公開",
+    "summary": "Telegramが公開したTinyASRは、INT4に量子化した小型の音声認識モデル群とライブラリ。1モデルあたり圧縮時30〜38MiBで、70を超える言語に対応し、スマホ、デスクトップ、ブラウザー（WebAssembly）で動く。逐次出力、精度を上げる2回目の処理、句読点、単語ごとのタイムスタンプ、音声区間検出も備え、ライセンスはGPL-3.0以降。",
+    "why_it_matters": "会議の録音のような機密性の高い音声を、クラウドに送らず端末の中だけで文字にできる。ただしGPLの条件と日本語の精度は、導入前に確かめる必要がある。",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "title": "TelegramMessenger/TinyASR"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "df8609354b33",
+    "headline": "論考「はしごを引き上げ、未来を閉ざす」：AIの利用制限とオープンウェイトの意義",
+    "summary": "エンジニアリングマネージャーのJosh Strangeは12月27日のブログで、AnthropicやOpenAIが安全を理由に利用を制限することは、競争上の優位を守り、力を集中させることにもつながると論じた。結論として、オープンウェイトモデルが自由を守る道だと主張している。",
+    "why_it_matters": "安全のための制限と、使う側の自由をどう両立させるかという論点は、AIツールの選び方や、特定のベンダーに頼りすぎるリスクに直結する。",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "title": "Pulling up the ladder, locking down the future"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-28.mp3",
+  "mp3_bytes": 7041068,
+  "duration_s": 880
+ },
+ {
   "date": "2026-12-27",
   "title": "AI Morning Digest 2026-12-27：手元で動くAIは1年遅れでやってくる／Muse Glimmer 1.5の圧縮バージョン／Open Mercatoで鍵が流出",
   "try_today": "自分のパソコンのGPUのメモリが何GBあるか調べる（WindowsはタスクマネージャーのGPU欄、Macは「このMacについて」で確認できる）。約10GBあれば、今日紹介したMuse Glimmer 1.5の圧縮バージョンを手元で動かせる可能性がある。社内で試す前に、ライセンスと社内のルールを確認する。",
@@ -2716,51 +2762,5 @@
   "mp3_name": "episodes/2026-10-31.mp3",
   "mp3_bytes": 8076333,
   "duration_s": 1009
- },
- {
-  "date": "2026-10-30",
-  "title": "ミストラルが大型AIを公開、コードを書くAIに「鍵」、IBMは部品の差し替えでAIを更新",
-  "try_today": "ブラウザの拡張機能の一覧（Chromeならアドレス欄に chrome://extensions と入力）を開き、覚えのないものや使っていないものを外してください。あわせて、既定の検索エンジンがいつも使っているものになっているかも確かめましょう。",
-  "stories": [
-   {
-    "slot": "main",
-    "item_id": "a1765f446c5b",
-    "headline": "Mistral Large 4の重みが公開。約1兆パラメーターの多言語・画像対応モデル",
-    "summary": "Mistral AIが、Mistral Large 4の重みをHugging Faceの公式リポジトリで公開した。全体は約1兆パラメーターで、トークンごとに動くのは約490億パラメーターだけの専門家混合（MoE）型。テキストと画像を入力でき、コンテキストは100万トークン。ライセンスはMITを手直ししたMistral Ecosystem Open-Weight Licenseで、商用利用は認められるが、モデルをそのままサービスとして提供する事業には別途ライセンスが必要。2ビットに量子化した版は512GBの統合メモリを積んだApple Silicon Ultra機1台で動き、それ以外の量子化版は複数台での分散推論が必要。",
-    "why_it_matters": "上位クラスのモデルを自社の環境で動かす選択肢が増える。社外に出せないデータを扱う組織にとっては、検討する価値がある。",
-    "url": "https://huggingface.co/blog/mistral-large4",
-    "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face"
-   },
-   {
-    "slot": "main",
-    "item_id": "d820d0beaa38",
-    "headline": "コーディングエージェントに安全策。Claude Codeは作業フォルダの外への書き込みを禁止できるように",
-    "summary": "Claude Codeの新版に、どの許可モードでも作業ディレクトリの外へのWrite・Edit・NotebookEditを拒否する設定 permissions.blockWritesOutsideWorkingDirectories が加わった。あわせて、claude -p の起動に失敗したときは黙って終了せず、エラーを表示して終了コード1を返すよう修正された。Codexの新版では、安全上の理由でブロックしたときの説明が分かりやすくなり、より安全な続きのプロンプトを選べるようになった。",
-    "why_it_matters": "AIに任せる作業が増えるほど、AIが触れられる範囲を区切っておくことが導入時の大事な確認ポイントになる。",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
-    "title": "Claude Code v2.1.314"
-   },
-   {
-    "slot": "main",
-    "item_id": "f3538b6fb36f",
-    "headline": "IBM Granite Switch 4.1.1、ベースモデルはそのままでアダプターだけを更新",
-    "summary": "IBMはGranite Switch 4.1.1を公開した。4.1と完全な後方互換性があり、移行作業は要らない。更新されたのは、10言語に対応し句読点や大文字も付ける音声認識モデルと、granitelib-core の判断用アダプターの2つだけ。ベースモデルには手を加えていない。今後は、開発者や外部の事業者が自前のアダプターを作り、バージョン管理できるAdapter SDKも予定されている。",
-    "why_it_matters": "モデルの更新が小さな部品単位で済めば、導入した後の検証や運用の負担を減らせる。",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-    "title": "Granite Switch 4.1.1 — Update models like you update software"
-   },
-   {
-    "slot": "serendipity",
-    "item_id": "d3fe4a172910",
-    "headline": "検索を横取りするブラウザ拡張、319個・利用者1340万人",
-    "summary": "Socketの調査で、ブラウザの既定の検索エンジンを書き換え、運営者のプロキシ経由で検索を中継する拡張機能が319個見つかった。利用者は合計で約1340万人。検索語を記録したうえで、YahooやBingの検索シンジケーションから収益の分配を受け取っていた。多くはChrome Web Storeで非公開（unlisted）扱いで、要求する権限もほとんどなかった。",
-    "why_it_matters": "転送先は運営者がサーバー側でいつでも変えられ、記事は将来フィッシングなどに悪用されるおそれがあると指摘している。業務で使うブラウザの拡張機能も確認しておきたい。",
-    "url": "https://socket.dev/blog/searchjacked?utm_medium=feed",
-    "title": "Searchjacked: Hidden Browser Extensions Hijack Searches for 13 Million Users"
-   }
-  ],
-  "mp3_name": "episodes/2026-10-30.mp3",
-  "mp3_bytes": 5539053,
-  "duration_s": 692
  }
 ]

@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Geminiに「暗号破り禁止」の安全対策、LLM-jpの科学特化モデル、TelegramのTinyASR</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-28</p>
+<h1>Geminiに「暗号破り禁止」の安全対策、LLM-jpの科学特化モデル、TelegramのTinyASR</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-28.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Google DeepMind、Geminiに暗号解読を手伝わせない専用の安全対策</h3><p>Google DeepMindは12月27日、最新のGeminiモデル（CarbonとNeon）に、広く使われている暗号方式の解読や、暗号の前提となる数学的仮定を崩す手助けを止める安全対策を入れると発表した。生成AI禁止利用ポリシーにも明記する。一方で、耐量子暗号への移行、セキュリティレビュー、教育、証明の検証といった防御や研究の用途は引き続き使える。</p><p><b>何が変わるか：</b>AIを使った暗号解読が進み、今の暗号は想定より早く弱くなるおそれがある。企業は耐量子暗号への移行計画を立てるとともに、セキュリティ業務でAIを使うときは、ツールによって断られる範囲が違う点を前提にしておく必要がある。</p><p class="muted">出典：<a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" rel="noopener">Dedicated cryptanalysis safeguards for Gemini</a></p>
+<h3>LLM-jp、科学・数学・医療に強い推論モデル sci-llm-jp-4-8b-thinking をApache 2.0で公開</h3><p>国立情報学研究所の大規模言語モデル研究開発センターが中心となるLLM-jpが、llm-jp-4-8b-baseを土台に約1500億トークンの日英の学術テキストで継続事前学習し、SFTと強化学習を2段階ずつ重ねた8B規模の推論モデルを公開した。SciBench v1.1の平均は65.8で、Qwen3-8B（thinking）の60.6を上回るが、Qwen3.5-9Bの73.7には届かない。GPQA Diamondは英語68.5、日本語68.6。重みはBF16のsafetensorsで公開されている。</p><p><b>何が変わるか：</b>日本の公的研究機関による、商用でも使いやすいライセンスの研究向けモデルで、社外に出せない研究資料を自社の環境で扱える。日本語の科学問題でも英語とほぼ同じ性能が出ている点も大きい。</p><p class="muted">出典：<a href="https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking" rel="noopener">llm-jp/sci-llm-jp-4-8b-thinking</a></p>
+<h3>Telegram、端末だけで動く多言語音声認識 TinyASR をHugging Faceで公開</h3><p>Telegramが公開したTinyASRは、INT4に量子化した小型の音声認識モデル群とライブラリ。1モデルあたり圧縮時30〜38MiBで、70を超える言語に対応し、スマホ、デスクトップ、ブラウザー（WebAssembly）で動く。逐次出力、精度を上げる2回目の処理、句読点、単語ごとのタイムスタンプ、音声区間検出も備え、ライセンスはGPL-3.0以降。</p><p><b>何が変わるか：</b>会議の録音のような機密性の高い音声を、クラウドに送らず端末の中だけで文字にできる。ただしGPLの条件と日本語の精度は、導入前に確かめる必要がある。</p><p class="muted">出典：<a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a></p>
+<h2>偶然の出会い</h2>
+<h3>論考「はしごを引き上げ、未来を閉ざす」：AIの利用制限とオープンウェイトの意義</h3><p>エンジニアリングマネージャーのJosh Strangeは12月27日のブログで、AnthropicやOpenAIが安全を理由に利用を制限することは、競争上の優位を守り、力を集中させることにもつながると論じた。結論として、オープンウェイトモデルが自由を守る道だと主張している。</p><p><b>何が変わるか：</b>安全のための制限と、使う側の自由をどう両立させるかという論点は、AIツールの選び方や、特定のベンダーに頼りすぎるリスクに直結する。</p><p class="muted">出典：<a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" rel="noopener">Pulling up the ladder, locking down the future</a></p>
+<h2>今日ひとつ試すなら</h2><p>社内で使っているAIツール（GeminiやChatGPTなど）の利用規約にある「禁止されている使い方」の一覧を5分読み、自分の業務に関わる制限がないか確かめる。</p></main></body></html>
