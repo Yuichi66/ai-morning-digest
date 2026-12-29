@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GoogleのAI Modeで新年の目標、inclusionAIの小型OCR、Ansible Galaxy侵害</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-29</p>
+<h1>GoogleのAI Modeで新年の目標、inclusionAIの小型OCR、Ansible Galaxy侵害</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-29.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>Google、新年の目標づくりに検索のAI Modeを使う6つの方法を紹介</h3><p>Googleは12月28日の公式ブログで、2027年の目標を続けるための検索の使い方を6つ紹介した。AI ModeにGoogle WalletやカレンダーをPersonal Intelligenceでつなぐ家計の見直し（財布の連携は米国限定・任意）、Canvasでの運動計画や旅程づくり、カメラで料理を手伝うSearch Liveなどが並ぶ。</p><p><b>何が変わるか：</b>検索が個人のデータとつながり、計画から予約までを支える方向に進んでいる。便利さと引き換えに、どのデータを渡すかを使う側が選ぶ必要があり、企業にとってはAIに正しく紹介されることの重要性が増す。</p><p class="muted">出典：<a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" rel="noopener">6 ways to stick to your 2027 resolutions with Search</a></p>
+<h3>inclusionAI、約8億パラメータの書類読み取りモデルDT-OCR-1.0をApache 2.0で公開</h3><p>アント・グループ系のinclusionAIがHugging Faceで公開したDT-OCR-1.0は、Qwen3.5を土台にした小型の文書OCRモデル。文字、表の構造、数式（LaTeX）を読み取り、PP-DocLayoutV4と組み合わせてページ全体をMarkdownやJSONに変換できる。モデルページではOmniDocBench v1.6で比較中の首位とされ、重みはBF16のsafetensorsで公開。対応言語は英語と中国語。</p><p><b>何が変わるか：</b>社外に出しにくい請求書や契約書などを、社内のサーバーで読み取れる選択肢が増えた。日本語の精度は未記載のため、自社の書類で検証してから導入したい。</p><p class="muted">出典：<a href="https://huggingface.co/inclusionAI/DT-OCR-1.0" rel="noopener">inclusionAI/DT-OCR-1.0</a></p>
+<h3>Ansible Galaxyが侵害、StepSecurityが1,026バージョンを検証し点検方法を公開</h3><p>Ansibleの公式共有サイトGalaxyで12月7日から攻撃が続き、コミュニティが侵害を認めた。StepSecurityの分析では、取り込み時の説明書き生成処理で攻撃者のコードが実行され、Galaxyの認証情報や利用者のGitHub OAuthトークンが狙われた。7〜26日に公開された1,026バージョンを調べ、利用者が入れる部品に悪意ある変更は見つからなかったが、安全宣言ではないとしている。</p><p><b>何が変わるか：</b>公式の部品倉庫はソフトのサプライチェーンの要で、破られると多くの組織に影響が及ぶ。期間中にGalaxyから取得した組織は、キャッシュの保全、OAuth許可の取り消し、トークンの作り直しを検討すべきだ。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure" rel="noopener">Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure</a></p>
+<h2>偶然の出会い</h2>
+<h3>NeuphonicのNeuTTS Mini 1、端末だけで動く9言語対応の小型音声合成</h3><p>NeuphonicのNeuTTS Mini 1は、約80MBで、GPUなしのCPUやAppleのNeural Engineで動く音声合成モデル。日本語を含む9言語に対応し、数秒の音声から声を再現する機能も端末内で処理する。ライセンスは独自のNeuTTS Open License 1.1で、ダウンロードには規約への同意が必要。</p><p><b>何が変わるか：</b>声を外部に送らずに読み上げや声の再現ができ、慎重なデータを扱う現場でも使いやすい。一方で、なりすましを防ぐため本人の同意を取る運用が欠かせない。</p><p class="muted">出典：<a href="https://huggingface.co/neuphonic/neutts-mini-1" rel="noopener">neuphonic/neutts-mini-1</a></p>
+<h2>今日ひとつ試すなら</h2><p>社内のIT担当に「Ansibleを使っているか、12月7日以降にAnsible Galaxyからコレクションを取得したか」を確認し、該当すればキャッシュを消さずに残し、GalaxyのGitHub OAuth許可の取り消しとAPIトークンの作り直しを依頼する。</p></main></body></html>
