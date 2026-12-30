@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "AI Morning Digest 12月30日｜Gemini Helium、割り込める音声AI「LLaDA3.0-Live」、Googleのテスト環境への侵入",
+  "try_today": "社内のテスト用の環境やアカウントを1つ選び、使われていない社員IDや古いパスワード、不要な権限が残っていないかを5分で点検する。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "8f5e311dbe36",
+    "headline": "Google、12月の発表まとめ：Gemini Heliumは上位モデル並みの賢さで出力トークンを4割以上削減",
+    "summary": "Googleは12月29日に、12月のAI関連の発表をまとめて公開した。中心は新モデルのGemini Heliumで、Gemini Hydrogenと同じ知能スコアを保ちながら出力トークンを40%以上減らし、社内テストではコーディングの費用見積もりが20〜30%下がったという。ほかにセキュリティ専門のGemini Titanium、最長8時間の録音を処理できるGemini Transcribe 1、AnthropicやOpenAIのモデルも追加できる企業向けGemini agentなどが並んだ。",
+    "why_it_matters": "AIを比べる軸が「賢さ」から「賢さあたりの料金」に移っていることがはっきりした。社内のAIの費用や、使うモデルの選び方を見直すきっかけになる。",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026"
+   },
+   {
+    "slot": "main",
+    "item_id": "e2350a656950",
+    "headline": "inclusionAI、割り込める音声対音声モデル「LLaDA3.0-Live」をApache 2.0で公開",
+    "summary": "中国のinclusionAIが、中国語と英語に対応したフルデュプレックスの音声対音声モデルLLaDA3.0-LiveをHugging Faceで公開した。考える役のThinkerは全体79億パラメーターのMoEで、一度に使うのは13億パラメーター。途中で割り込まれても対応でき、相づちが入っても話し続けられるほか、会話中に外部のエージェントへ仕事を渡すこともできる。",
+    "why_it_matters": "自然に割り込める音声AIを、オープンウェイトとして自社のサーバーで動かせるようになった。ただしtrust_remote_codeが必要で、日本語には対応していない。",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+    "title": "inclusionAI/LLaDA3.0-Live"
+   },
+   {
+    "slot": "main",
+    "item_id": "4079601c7c4d",
+    "headline": "GoogleのGeminiテスト環境に侵入、Gemini 4 HydrogenとCarbonのコードが持ち出される",
+    "summary": "Googleは12月29日、12月24〜25日にGeminiのモデルを置いた独立したクラウドのテスト環境へ侵入があったと公表した。攻撃者は社員の認証情報に関わる弱点を突き、提供済みのGemini 4 HydrogenとGemini 4 Carbonのコードの写しを手に入れた。Googleは、顧客・ユーザー・学習データへの不正アクセスやモデル改ざんの兆候はないとし、法執行機関と協力している。",
+    "why_it_matters": "AIモデルそのものが盗まれる資産になったことを示す出来事。社員の認証情報やテスト環境の管理を見直すきっかけになる。",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Unauthorized exfiltration from a testing environment"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "1f1acd691f07",
+    "headline": "Simon Willisonさん、25本のアドベントカレンダー動画の編集をコーディングエージェントに任せる",
+    "summary": "DatasetteのSimon Willisonさんが、12月に毎日公開した機能紹介動画を振り返った。最終的な動画はClaude CodeとCodexが字幕の確認や動画ファイルの編集をこなし、音を聞けないClaude Opus 5.6は波形を画像にして判断した。Descriptが落ちたときは、Claude Codeがキャッシュから元の映像を取り戻した。",
+    "why_it_matters": "コーディングエージェントが、プログラム以外のファイル作業にも使えることを示す具体例。社内の説明動画づくりにも応用できる。",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "title": "Datasette video advent calendar retrospective"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-30.mp3",
+  "mp3_bytes": 7292012,
+  "duration_s": 911
+ },
+ {
   "date": "2026-12-29",
   "title": "GoogleのAI Modeで新年の目標、inclusionAIの小型OCR、Ansible Galaxy侵害",
   "try_today": "社内のIT担当に「Ansibleを使っているか、12月7日以降にAnsible Galaxyからコレクションを取得したか」を確認し、該当すればキャッシュを消さずに残し、GalaxyのGitHub OAuth許可の取り消しとAPIトークンの作り直しを依頼する。",
@@ -2716,51 +2762,5 @@
   "mp3_name": "episodes/2026-11-02.mp3",
   "mp3_bytes": 7416813,
   "duration_s": 927
- },
- {
-  "date": "2026-11-01",
-  "title": "共有リンクの落とし穴と、AIが見つけたLinuxの深刻な穴",
-  "try_today": "自社や部署で使っているLinuxサーバーが、CVE-2026-98432（IPv4 TCPの解放後使用の脆弱性）の修正版や一時的な対策をもう入れているか、情報システムの担当者にメッセージを一通送って確認する。",
-  "stories": [
-   {
-    "slot": "main",
-    "item_id": "52932c315a7b",
-    "headline": "xAI、Grokの言葉づかいを利用者側で調整できる「ガイドライン」機能を追加",
-    "summary": "xAIは開発者向けリリースノートの10月分で、Chat Completions/Responses APIのリクエストにguidelines配列を付け、nsfw・violence・profanityの3分野でGrokの振る舞いを指定できる機能を加えた。音声対話向けにgrok-voice-3.0が2.0と同じ価格で登場し、latestエイリアスは自動で移行。旧文字起こしモデルは提供終了となり、同価格で新モデルに振り替えられる。",
-    "why_it_matters": "AIを自社サービスに組み込む企業が、用途に合わせて表現の線引きを自分で決められるようになる。",
-    "url": "https://docs.x.ai/developers/release-notes",
-    "title": "xAI API の更新"
-   },
-   {
-    "slot": "main",
-    "item_id": "381223935ae3",
-    "headline": "ChatGPTの共有リンクを開くだけでアカウントを操れる脆弱性、OpenAIが修正",
-    "summary": "研究チームは、HTMLプレビューの隔離枠、送信元を確認しないグラフ表示用ライブラリ（MathLive）、CSPの抜け道を連鎖させ、公開共有された会話を開いた人のログイン状態で任意のJavaScriptを動かせることを示した。実証では他人の非公開会話を読み出した。10月18日に報告され、OpenAIは深刻度をP1に引き上げ、10月26日に修正して5,000ドルの報奨金を支払った。",
-    "why_it_matters": "個々は小さな不備でも、機能をつなぐと重大な侵入口になりうる。AIチャットに社内情報を入れる企業ほど共有リンクの扱いに注意が要る。",
-    "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-    "title": "Do the math: How we took over ChatGPT accounts"
-   },
-   {
-    "slot": "main",
-    "item_id": "6bd209feefbe",
-    "headline": "Linux IPv4 TCPに認証前から突ける解放後使用の脆弱性、AIが攻撃コードを作成",
-    "summary": "CVE-2026-98432はTCPハンドシェイク処理で保存したIPオプションをコピーせず渡し、別CPUが読んでいる間に解放してしまう不具合で、CVSS 9.8。Linux 4.4以降が対象で、上流修正は10月中旬に出たが、10月31日時点でUbuntuとRHELは未修正。報告者はAnthropicの研究者で、同社はClaudeが特定条件でroot権限を得る攻撃コードを書いたとしている（非公開）。",
-    "why_it_matters": "外部から認証前に到達できる重大な穴で、自社サーバーの対応確認が急務。AIが脆弱性の悪用手順まで作れる段階に来たことも示している。",
-    "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
-    "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8"
-   },
-   {
-    "slot": "serendipity",
-    "item_id": "92577cf84cf1",
-    "headline": "コーディングエージェントにロボット用シミュレーションを作らせる「Gym-Anything for Robotics」",
-    "summary": "米国のGDPデータで経済的価値の高い身体作業を選び、作成役と監査役を対立させるループで、コーディングエージェントにシミュレーションと課題を作らせる枠組み。25のシミュレーションを含むRoboWorldでは、最先端モデルもテスト課題をすべて失敗した（平均報酬0.06）。成績を上げる4つの手法も検証し、コードと環境を公開している。",
-    "why_it_matters": "ロボットAIの訓練で詰まりやすい「練習場づくり」をAIに任せる方向を示し、作る役と点検する役を分ける考え方は業務でのAI活用にも通じる。",
-    "url": "https://arxiv.org/abs/2610.40565v1",
-    "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents"
-   }
-  ],
-  "mp3_name": "episodes/2026-11-01.mp3",
-  "mp3_bytes": 7129773,
-  "duration_s": 891
  }
 ]
