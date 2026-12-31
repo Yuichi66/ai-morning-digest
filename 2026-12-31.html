@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大みそかのオープンウェイト特集：返事を速くするLLaDA3.0、9つを1つにまとめたロボット向けモデル、MCPの弱点</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2026-12-31</p>
+<h1>大みそかのオープンウェイト特集：返事を速くするLLaDA3.0、9つを1つにまとめたロボット向けモデル、MCPの弱点</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2026-12-31.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>inclusionAI、下書きと検算の二段構えで返事を速くする「LLaDA3.0-Air-Preview」を公開</h3><p>inclusionAIは、Ling-3.2-Air（総パラメーター1000億超、1トークンあたり約55億だけ動くMoE）を土台にしたLLaDA3.0-Air-PreviewをMITライセンスで公開した。ブロック拡散で数トークンをまとめて下書きし、自己回帰の1回のパスで確かめるSelf-Specという方式で、一般的なタスクでは自己回帰の生成より約3.27倍速いとしている。推論、コーディング、ツール利用、文書や図表の理解に対応する。</p><p><b>何が変わるか：</b>エージェントは1つの仕事で何度も文章を生成するため、生成速度がそのままコストと使い心地に響く。商用でも使いやすいMITライセンスなので、自社で動かすAIを選ぶときの有力な候補になる。</p><p class="muted">出典：<a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview" rel="noopener">inclusionAI/LLaDA3.0-Air-Preview</a></p>
+<h3>Qwen3.5-9Bの派生モデル9つを追加学習なしで統合、ロボット向け「Uni-Merge」</h3><p>inclusionAIは、Qwen3.5-9Bをもとにしたコミュニティのモデル9つを、追加学習のいらないCalibFlowという手法で1つにまとめたUni-Merge-Qwen3.5-9B-Embodied-9in1をApache-2.0で公開した。開発チーム自身の測定では、18種類のベンチマークの平均が65.90%から71.92%に上がり、特に空間の位置関係を問うテストで伸びが大きい。約6GBのGGUF（Q4_K_M）も付いている。</p><p><b>何が変わるか：</b>公開された改良モデルを部品として組み合わせ、学び直しの費用をかけずに強いモデルを作る、オープンウェイトならではの進み方を示している。手元のパソコンで空間を理解するAIを試せる大きさでもある。</p><p class="muted">出典：<a href="https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1" rel="noopener">inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1</a></p>
+<h3>ByteDance UI-TARSのMCPファイルシステムサーバー、シンボリックリンク経由で許可範囲の外に出られる</h3><p>StepSecurityの検証によると、ByteDanceの@agent-infra/mcp-server-filesystemは、シンボリックリンクをたどって許可されたフォルダーの外まで読み書きできてしまう。npmにある全72バージョン（最新の1.2.30まで）が該当し、修正バージョンはない。npm auditではこの問題が報告されない。</p><p><b>何が変わるか：</b>悪意のあるGitリポジトリを開いただけで、SSHキーを読まれたり、シェルの設定ファイルを書き換えられたりするおそれがある。公式の@modelcontextprotocol/server-filesystemに置き換え、バージョンを固定するよう勧められている。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape" rel="noopener">ByteDance MCP Filesystem Server: A Cloned Git Repo Can Read SSH Keys and Overwrite .zshrc</a></p>
+<h2>偶然の出会い</h2>
+<h3>AIワームに「トロイの木馬のワーカー」を潜り込ませて妨害できるか</h3><p>オープンウェイトのLLMを乗っ取った機器に分けて載せるAIワームに対し、守る側が途中の1層を担当するワーカーとして参加し、生成されるコードをこっそり壊せるかを試した論文。見張りによる検出はほぼ偶然と同じ水準までかわせ、コードも半分以上のタスクで変わったが、4B〜8Bのモデルでは全体の成功率は下がらなかった。</p><p><b>何が変わるか：</b>モデルの重みが公開されていることは悪用の入口にもなるが、守る側が手を打つ足がかりにもなる。オープンウェイトの安全性を考えるうえで両面を示している。</p><p class="muted">出典：<a href="https://arxiv.org/abs/2612.47153v1" rel="noopener">Trojan Workers in Decentralized LLM Inference</a></p>
+<h2>今日ひとつ試すなら</h2><p>社内で使っているMCPサーバーの一覧を開発チームに出してもらい、作った人（公式か第三者か）と最終更新日を確かめる。ByteDanceの@agent-infra/mcp-server-filesystemが入っていたら、バージョンを固定した公式の@modelcontextprotocol/server-filesystemに置き換える。</p></main></body></html>

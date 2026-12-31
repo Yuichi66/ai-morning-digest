@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "大みそかのオープンウェイト特集：返事を速くするLLaDA3.0、9つを1つにまとめたロボット向けモデル、MCPの弱点",
+  "try_today": "社内で使っているMCPサーバーの一覧を開発チームに出してもらい、作った人（公式か第三者か）と最終更新日を確かめる。ByteDanceの@agent-infra/mcp-server-filesystemが入っていたら、バージョンを固定した公式の@modelcontextprotocol/server-filesystemに置き換える。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "465242c1cf22",
+    "headline": "inclusionAI、下書きと検算の二段構えで返事を速くする「LLaDA3.0-Air-Preview」を公開",
+    "summary": "inclusionAIは、Ling-3.2-Air（総パラメーター1000億超、1トークンあたり約55億だけ動くMoE）を土台にしたLLaDA3.0-Air-PreviewをMITライセンスで公開した。ブロック拡散で数トークンをまとめて下書きし、自己回帰の1回のパスで確かめるSelf-Specという方式で、一般的なタスクでは自己回帰の生成より約3.27倍速いとしている。推論、コーディング、ツール利用、文書や図表の理解に対応する。",
+    "why_it_matters": "エージェントは1つの仕事で何度も文章を生成するため、生成速度がそのままコストと使い心地に響く。商用でも使いやすいMITライセンスなので、自社で動かすAIを選ぶときの有力な候補になる。",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "title": "inclusionAI/LLaDA3.0-Air-Preview"
+   },
+   {
+    "slot": "main",
+    "item_id": "7a0a4bcabfbc",
+    "headline": "Qwen3.5-9Bの派生モデル9つを追加学習なしで統合、ロボット向け「Uni-Merge」",
+    "summary": "inclusionAIは、Qwen3.5-9Bをもとにしたコミュニティのモデル9つを、追加学習のいらないCalibFlowという手法で1つにまとめたUni-Merge-Qwen3.5-9B-Embodied-9in1をApache-2.0で公開した。開発チーム自身の測定では、18種類のベンチマークの平均が65.90%から71.92%に上がり、特に空間の位置関係を問うテストで伸びが大きい。約6GBのGGUF（Q4_K_M）も付いている。",
+    "why_it_matters": "公開された改良モデルを部品として組み合わせ、学び直しの費用をかけずに強いモデルを作る、オープンウェイトならではの進み方を示している。手元のパソコンで空間を理解するAIを試せる大きさでもある。",
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+    "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1"
+   },
+   {
+    "slot": "main",
+    "item_id": "c6e2d6390314",
+    "headline": "ByteDance UI-TARSのMCPファイルシステムサーバー、シンボリックリンク経由で許可範囲の外に出られる",
+    "summary": "StepSecurityの検証によると、ByteDanceの@agent-infra/mcp-server-filesystemは、シンボリックリンクをたどって許可されたフォルダーの外まで読み書きできてしまう。npmにある全72バージョン（最新の1.2.30まで）が該当し、修正バージョンはない。npm auditではこの問題が報告されない。",
+    "why_it_matters": "悪意のあるGitリポジトリを開いただけで、SSHキーを読まれたり、シェルの設定ファイルを書き換えられたりするおそれがある。公式の@modelcontextprotocol/server-filesystemに置き換え、バージョンを固定するよう勧められている。",
+    "url": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
+    "title": "ByteDance MCP Filesystem Server: A Cloned Git Repo Can Read SSH Keys and Overwrite .zshrc"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "953ea3d9a919",
+    "headline": "AIワームに「トロイの木馬のワーカー」を潜り込ませて妨害できるか",
+    "summary": "オープンウェイトのLLMを乗っ取った機器に分けて載せるAIワームに対し、守る側が途中の1層を担当するワーカーとして参加し、生成されるコードをこっそり壊せるかを試した論文。見張りによる検出はほぼ偶然と同じ水準までかわせ、コードも半分以上のタスクで変わったが、4B〜8Bのモデルでは全体の成功率は下がらなかった。",
+    "why_it_matters": "モデルの重みが公開されていることは悪用の入口にもなるが、守る側が手を打つ足がかりにもなる。オープンウェイトの安全性を考えるうえで両面を示している。",
+    "url": "https://arxiv.org/abs/2612.47153v1",
+    "title": "Trojan Workers in Decentralized LLM Inference"
+   }
+  ],
+  "mp3_name": "episodes/2026-12-31.mp3",
+  "mp3_bytes": 7687532,
+  "duration_s": 960
+ },
+ {
   "date": "2026-12-30",
   "title": "AI Morning Digest 12月30日｜Gemini Helium、割り込める音声AI「LLaDA3.0-Live」、Googleのテスト環境への侵入",
   "try_today": "社内のテスト用の環境やアカウントを1つ選び、使われていない社員IDや古いパスワード、不要な権限が残っていないかを5分で点検する。",
@@ -2716,51 +2762,5 @@
   "mp3_name": "episodes/2026-11-03.mp3",
   "mp3_bytes": 7901229,
   "duration_s": 987
- },
- {
-  "date": "2026-11-02",
-  "title": "AIで数学が変わる日、AIの儲けはどこに？ 道具選びで変わるAI開発の費用",
-  "try_today": "最近AIで時間が短くなった作業を1つ選び、浮いた時間で何が増えたか（売上・件数・品質など）を一行でメモする。",
-  "stories": [
-   {
-    "slot": "main",
-    "item_id": "7bb043058a2d",
-    "headline": "「数学は変わった、それらしく振る舞おう」――AI時代の数学界に改革を呼びかける寄稿",
-    "summary": "テレンス・タオ氏のブログに11月1日、数学者フランク・カレガリ氏の寄稿が掲載された。10月6日にOpenAIが700本超の研究論文を公開したことを分岐点と位置づけ、AIによって証明そのものの価値が変わると指摘。論文評価・採用・学術誌・大学院教育の見直しと、AIの成果を人類の数学の遺産として引き受けることを提案している。",
-    "why_it_matters": "AIが「作業」を安くするとき、価値は問題の選び方と説明の力に移るという主張は、数学に限らず知的労働全般の評価の仕方に通じる。",
-    "url": "https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/",
-    "title": "Mathematics has changed. Let's act like it"
-   },
-   {
-    "slot": "main",
-    "item_id": "71334093a413",
-    "headline": "アポロのエコノミスト「テック以外の大企業でAIの財務的な見返りはゼロ」",
-    "summary": "Apollo Global Managementのチーフエコノミスト、トーステン・スロック氏は、S&P500から大手テック7社を除いた企業群で、利益率と従業員一人あたり売上が横ばいで、AIによる生産性向上の証拠は見られないとした。成功は判断・責任・信頼・文化・倫理に左右され、AIはそれを置き換えられないと説明。TechCrunchが10月25日に報じたが、分析期間や手法は示されていない。",
-    "why_it_matters": "AI導入の効果を「時間短縮」ではなく利益や売上で示せるかという問いを、企業に突きつけている。",
-    "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
-    "title": "AI delivers 'zero financial payoff' to most companies, Apollo economist says"
-   },
-   {
-    "slot": "main",
-    "item_id": "fe548f549737",
-    "headline": "AIにWebアプリを作らせると、フレームワーク次第で費用が約2倍変わる――ノーラン・ローソン氏の実験",
-    "summary": "ノーラン・ローソン氏は、同じ小規模なポケモン図鑑アプリを12のフレームワークでAIエージェントに複数回作らせ、費用・時間・トークン・コード量・Lighthouseスコアを比較した。最安(Hono+htmx)と最高(Angular)で費用は約2倍差があり、MPA型が表示速度で有利、素のViteより何らかのフレームワークを使う方が有利な面もあった。結果のばらつきが大きい点や、題材とAIが1種類に限られる点を注意として挙げている。",
-    "why_it_matters": "AIがコードを書く時代でも技術選定の結果は費用と保守性に返ってくるため、「なんとなく」ではなく計測に基づいて選ぶべきだと示した。",
-    "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
-    "title": "The AI cost of JavaScript frameworks"
-   },
-   {
-    "slot": "serendipity",
-    "item_id": "ee64b630519e",
-    "headline": "Pika、動画と音声を同時生成する「Pika H3 Flex」の重みをHugging Faceで公開",
-    "summary": "Pika LabsはMiniMax-H3を土台に追加学習したLoRAアダプターをHugging Faceで公開した。テキストや最初・最後のフレーム、参照ファイルから最長15秒の動画とステレオ音声を生成でき、1リクエストを1GPU(H100 80GBで動作確認)で実行可能。土台部品を含めて約210GBで、アダプターはMiniMax H3 Community Licenseに従う。",
-    "why_it_matters": "動画生成を自社のサーバーで試す選択肢が増えた一方、ハードウェア要件とライセンス条件の確認が欠かせない。",
-    "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
-    "title": "Pika-Labs/Pika-H3-Flex"
-   }
-  ],
-  "mp3_name": "episodes/2026-11-02.mp3",
-  "mp3_bytes": 7416813,
-  "duration_s": 927
  }
 ]
