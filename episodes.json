@@ -1,5 +1,51 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "大みそかの駆け込み発表：Grok 5と4人で作った巨大モデルRiver-1-Base",
+  "try_today": "普段使っているAIアプリのチャット履歴を開いて、題名を見直す。顧客名・案件名・健康の話など外に出したくない言葉が入っていたら、書き換えるか削除する（5分でできる）。",
+  "stories": [
+   {
+    "slot": "main",
+    "item_id": "bf63ea3e0bc6",
+    "headline": "SpaceX Super Intelligence、Grok 5をベータ公開",
+    "summary": "SpaceX Super Intelligence（旧SpaceXSI）が12月31日、Grok 5を申し込み制のベータとして発表した。1.8兆パラメータのループ型トランスフォーマーで、Artificial Analysisの評価はGemini 4 Neonと同等、OpenAIとAnthropicの最上位モデルのすぐ下。APIは入力100万トークンあたり2ドルで、ベータ期間中は半額。",
+    "why_it_matters": "xAIのGrok系統が最先端の集団に並んだ。半導体設計や飛行ソフトウェアなど工学分野に的を絞った売り込みだが、その強みを示す数字は自社のベンチマークによるもの。",
+    "url": "https://spacexsi.com/news/grok-5",
+    "title": "Grok 5"
+   },
+   {
+    "slot": "main",
+    "item_id": "90f724a692a3",
+    "headline": "River AI、2.66兆パラメータのオープンウェイトモデルRiver-1-Baseを公開",
+    "summary": "xAI共同創業者のIgor Babuschkin氏が率いるRiver AIが、2.66兆パラメータ（1トークンあたりの稼働は528億）のMoEベースモデル、River-1-BaseをHugging Faceで公開した。4人のチームが約60日で作ったという。ライセンスはRiver Open Model Licenseで商用利用・追加学習・再配布を認めるが、派生モデルの名前には「River」を入れる必要がある。",
+    "why_it_matters": "少人数でも超巨大なオープンウェイトモデルを作れることを、学習の計算量やコストまで公開したうえで示した。自社データで専用モデルを育てたい企業にとって新しい選択肢になる。",
+    "url": "https://river.ai/river-1-base",
+    "title": "River-1-Base: 2.66T-parameter open-weight model"
+   },
+   {
+    "slot": "main",
+    "item_id": "30ad3e9051d1",
+    "headline": "Claude Desktopがチャットの題名をSift Scienceに送信していたとの告発",
+    "summary": "GitHubアカウントDavidBellamyが公開したリポジトリによると、Mac用Claude Desktopは不正検知ツールのSift Scienceを、Anthropicのサブドメインに見せかける形（CNAMEクローキング）で読み込んでいた。その通信には、チャットの題名がアカウントIDや約75項目の端末情報と一緒に含まれていたという。メッセージ本文は含まれていなかったとしており、現時点では投稿者一人の主張。",
+    "why_it_matters": "チャットの題名だけでも、健康や業務などの敏感な情報が分かってしまうことがある。AIアプリの委託先と、何が送られているかを確かめる必要性が改めて浮かんだ。",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "title": "Claude Sift Beacon Evidence"
+   },
+   {
+    "slot": "serendipity",
+    "item_id": "ef033978f8a0",
+    "headline": "AnthroVLA：ヒューマノイドを人間のように滑らかに動かす",
+    "summary": "He Wang氏、Li Yi氏らの研究チームが、手首と足首の位置だけを予測する上位の方策と、全身の動きを作る追従役を組み合わせたAnthroVLAを発表した。動作の区切りで止まらないようにするA-RTCという工夫も入れ、UnitreeのG1で4つの作業を平均82.5%の成功率でこなした。",
+    "why_it_matters": "ヒューマノイドの評価軸が「できるか」から「自然に動けるか」へ広がりつつある。人と同じ場所で働くロボットを選ぶときの判断材料になる。",
+    "url": "https://arxiv.org/abs/2612.49157v1",
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"
+   }
+  ],
+  "mp3_name": "episodes/2027-01-01.mp3",
+  "mp3_bytes": 7399148,
+  "duration_s": 924
+ },
+ {
   "date": "2026-12-31",
   "title": "大みそかのオープンウェイト特集：返事を速くするLLaDA3.0、9つを1つにまとめたロボット向けモデル、MCPの弱点",
   "try_today": "社内で使っているMCPサーバーの一覧を開発チームに出してもらい、作った人（公式か第三者か）と最終更新日を確かめる。ByteDanceの@agent-infra/mcp-server-filesystemが入っていたら、バージョンを固定した公式の@modelcontextprotocol/server-filesystemに置き換える。",
@@ -2716,51 +2762,5 @@
   "mp3_name": "episodes/2026-11-04.mp3",
   "mp3_bytes": 7110573,
   "duration_s": 888
- },
- {
-  "date": "2026-11-03",
-  "title": "AIに任せる作業の「確認」と「止める」、そして数字の読み方",
-  "try_today": "資料で使っているAI利用率などの調査グラフを1つ選び、元の調査の質問文と、途中で聞き方が変わっていないかを確かめる。",
-  "stories": [
-   {
-    "slot": "main",
-    "item_id": "8491ebd6e665",
-    "headline": "Claude Code更新、AIに任せる作業へ確認・停止・通知の仕組みを追加",
-    "summary": "Claude Code v2.1.317では、クラウドの定期タスクに頼んでいないコネクタが付いたときの警告、ウェブやシェルのツールがアカウントのメールアドレスを外部に送る前の確認、Agent SDKのフックが失敗したら操作を止めるonFailure: \"block\"が加わった。組織の管理設定が読み込まれていないときのデスクトップでの通知や、開発者別・日別・IdPグループ別に過去の利用額を読める費用レポートAPIも追加された。",
-    "why_it_matters": "AIエージェントに任せる範囲が広がる中、人への確認、止める、知らせるという仕組みが増えた。導入する組織にとっては、運用で確かめられる点が増える。",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-    "title": "Claude Code v2.1.317"
-   },
-   {
-    "slot": "main",
-    "item_id": "6bf0704cb5e2",
-    "headline": "「大企業のAI導入が鈍化」は質問文の変更が原因だった、次は「スーパーインテリジェンス」へ改名",
-    "summary": "Simon Willisonが米国勢調査局のBTOS調査を見直したところ、2025年11月に質問が「商品・サービスの生産での利用」から「あらゆる業務での利用」に広がっており、新旧の数字は比べられないと分かった。従業員250人以上の企業は旧質問で約12%、新質問では2026年10月に約40%。2026年10月の調査からは、大統領令を理由に「AI」が「Super Intelligence（SI）」と呼び替えられた。",
-    "why_it_matters": "外部の調査グラフをAI導入の判断材料に使うときは、質問文がいつ変わったかを確かめないと読み違える。",
-    "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-    "title": "The U.S. Census Bureau and “Super Intelligence”"
-   },
-   {
-    "slot": "main",
-    "item_id": "bbd4c3a03fa0",
-    "headline": "Trail of Bits、Codexで古い安定版Linuxへのセキュリティ修正のバックポートを数日から数時間に",
-    "summary": "Trail of BitsはCodexを使い、足りない修正を探す、パッチを古い版に合わせる、検証材料を集める、テストする、提出資料を作るまでをエージェントに任せ、人のエンジニアがレビューして提出している。2026年10月29日までに149件のCVE修正を安定版Linuxカーネルに届け、FedoraやUbuntuのパッケージにも修正を送った。",
-    "why_it_matters": "安定性と安全性のどちらかを選ばされる状況を変える試みで、手間がかかり評価されにくい作業をAIの下準備で片付ける例にもなる。",
-    "url": "https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/",
-    "title": "Backporting security fixes at scale with Codex"
-   },
-   {
-    "slot": "serendipity",
-    "item_id": "3c51f6aa7437",
-    "headline": "AIが別のモデルの重みを直接読み書きする「Weight-Space Programming」の初期実験",
-    "summary": "MIT CSAILの研究者がブログで、LLMにネットワークの重みを読ませて性質を当てさせたり、重みを書き換えさせたりする実験を報告した。Qwen3.5-0.8Bの推論ループの原因を特定の方向に突き止め、重みの約0.016%を勾配学習なしで書き換えて、数学や指示追従のスコアを上げた。編集済みモデルはHugging Faceで公開されているが、ライセンスはページに書かれていない。",
-    "why_it_matters": "自社で動かす公開モデルの弱点を、学習し直さずに直せる可能性を示している。ただし査読前の初期結果で、Gemmaでは改善しなかった。",
-    "url": "https://rikiyat.github.io/blog/weight-space-programming/",
-    "title": "Astra can read and write weights to improve Qwen"
-   }
-  ],
-  "mp3_name": "episodes/2026-11-03.mp3",
-  "mp3_bytes": 7901229,
-  "duration_s": 987
  }
 ]
