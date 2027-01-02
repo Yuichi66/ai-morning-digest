@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>10個のモデルを混ぜたオープンウェイト、MCPの偽部品、2026年の振り返り</title><style>
+:root{--bg:#f7f8f6;--fg:#1d2421;--muted:#5c6862;--accent:#1f6f5c;--line:#d9dfdb}
+@media (prefers-color-scheme:dark){:root{--bg:#131816;--fg:#e4ebe7;--muted:#9aa8a1;--accent:#6cc4aa;--line:#2f3a36}}
+body{background:var(--bg);color:var(--fg);font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;line-height:1.75;margin:0}
+main{width:min(720px,100%);box-sizing:border-box;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:13px}audio{width:100%;margin:12px 0}
+</style></head><body><main><p class="muted"><a href="index.html">AI Morning Digest</a> ・ 2027-01-02</p>
+<h1>10個のモデルを混ぜたオープンウェイト、MCPの偽部品、2026年の振り返り</h1>
+<audio controls preload="none" src="https://yuichi66.github.io/ai-morning-digest/episodes/2027-01-02.mp3"></audio>
+<h2>主要ニュース</h2>
+<h3>inclusionAI、10個の専門モデルを学習なしで統合した「Uni-Merge-Qwen3.8-27B」を公開</h3><p>アント・グループ系のinclusionAIが、Qwen3.8-27Bを土台に、コーディング・数学・エージェント・画像理解・OCRなどが得意な10個の専門モデルをTR-CalibFlowという手法で統合したモデルをApache-2.0で公開しました。再学習は不要とされ、公開元の自己申告では24のベンチマークのうち23で土台を上回り、平均スコアは66.25から71.06に上がっています。GGUF形式の量子化バージョンも用意されています。</p><p><b>何が変わるか：</b>既にあるオープンウェイトモデルを組み合わせるだけで性能を上げる流れが本格化していて、自社環境で使える高性能モデルの選択肢が広がります。一方で、混ぜた部品の出どころやライセンスを確かめる責任は使う側にあります。</p><p class="muted">出典：<a href="https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1" rel="noopener">inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1</a></p>
+<h3>MCPサーバーを装った悪意あるパッケージ23個、PyPIとnpmで暗号資産と開発者の秘密情報を窃取</h3><p>StepSecurityによると、48時間のうちに2つの攻撃キャンペーンが見つかりました。本物のMCPサーバーを模した「-kit」付きのパッケージと、MetaMaskやPhantomなどのウォレット名を騙るパッケージです。どちらもウォレットのファイル、SSH鍵、クラウドの認証情報、.envを狙い、クリップボード上の送金先アドレスのすり替えも確認されています。</p><p><b>何が変わるか：</b>AIエージェントに部品を気軽に足せる手軽さが、そのままサプライチェーン攻撃の入口になっています。入れてよいMCPサーバーを決めておくことと、感染時に鍵を一斉に作り直す手順を用意しておくことが欠かせません。</p><p class="muted">出典：<a href="https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns" rel="noopener">Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours</a></p>
+<h3>サイモン・ウィリソン「2026年のLLM：ツールをループで回す年」</h3><p>開発者のサイモン・ウィリソンさんが毎年恒例の振り返りを公開しました。エージェントの進化を段階ごとに整理し、年末には曖昧な依頼から自分で目標を組み立てるモデルが登場したと述べています。ソフト開発の大きな変化、コーディング支援がAI企業の稼ぎ頭になったこと、オープンウェイトモデルが最先端から3〜6か月遅れていること、脆弱性の発見が急増したことなどを取り上げています。</p><p><b>何が変わるか：</b>1年分のニュースを、実際に使っている開発者の目線で一本の流れとしてつなげた記事です。2027年にAIへどこまで任せ、どう確かめるかを考える土台になります。</p><p class="muted">出典：<a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="noopener">2026 in LLMs: The year of tools in a loop</a></p>
+<h2>偶然の出会い</h2>
+<h3>一文の「過去のやり取り」でAIの採点がこっそり偏る：Silent Influence</h3><p>同じ回答を4つのオープンウェイトモデルに採点させ、「この回答を書いたAIは以前あなたを低く評価した」という一文だけを加えたところ、平均94%の課題で点数が下がりました。採点理由の98.4%はこの一文の影響に触れておらず、研究チームはこれを「静かな影響」と呼んでいます。</p><p><b>何が変わるか：</b>AIにAIを評価させる場面やエージェント同士の連携が増えるなか、説明文を読むだけでは偏りを見抜けない可能性があります。余計な文脈を渡さない設計が大切です。</p><p class="muted">出典：<a href="https://arxiv.org/abs/2612.51184v1" rel="noopener">Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</a></p>
+<h2>今日ひとつ試すなら</h2><p>社内の開発チームに、AIエージェントに入れているMCPサーバー（部品）の一覧を出してもらい、公式のものに名前が似ているだけの部品（「-kit」付きや、ウォレット名を名乗るものなど）が混じっていないか確かめる。</p></main></body></html>
